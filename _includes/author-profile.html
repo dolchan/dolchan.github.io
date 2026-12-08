@@ -10,7 +10,7 @@
     {% if author.avatar contains "://" %}
     	<img src="{{ author.avatar }}" alt="{{ author.name }}"  fetchpriority="high" />
     {% else %}
-    	<img src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" class="author__avatar" alt="{{ author.name }}"  fetchpriority="high" />
+    	<img src="{{ author.avatar | prepend: "/images/" | prepend: site.baseurl }}" class="author__avatar" alt="{{ author.name }}"  fetchpriority="high" />
     {% endif %}
   </div>
 
@@ -59,8 +59,8 @@
       {% if author.pubmed %}
         <li><a href="{{ author.pubmed }}"><i class="ai ai-pubmed ai-fw icon-pad-right" aria-hidden="true"></i>MyNCBI Bibliography</a></li>
       {% endif %}
-      <li><a href="{{ base_path }}/biosketch/"><i class="fas fa-fw fa-id-card icon-pad-right" aria-hidden="true"></i>ScienCV / Biosketch</a></li>
-      <li><a href="{{ base_path }}/files/Seungchan_Kim_CV.pdf"><i class="fas fa-fw fa-file-pdf icon-pad-right" aria-hidden="true"></i>Download CV (PDF)</a></li>
+      <li><a href="{{ site.baseurl }}/biosketch/"><i class="fas fa-fw fa-id-card icon-pad-right" aria-hidden="true"></i>ScienCV / Biosketch</a></li>
+      <li><a href="{{ site.baseurl }}/files/Seungchan_Kim_CV.pdf"><i class="fas fa-fw fa-file-pdf icon-pad-right" aria-hidden="true"></i>Download CV (PDF)</a></li>
       {% if author.researchgate %}
         <li><a href="{{ author.researchgate }}"><i class="fab fa-fw fa-researchgate icon-pad-right" aria-hidden="true"></i>ResearchGate</a></li>
       {% endif %}

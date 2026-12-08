@@ -12,10 +12,10 @@ author_profile: true
 {% assign completed_grants = site.data.grants | where: "status", "completed" %}
 
 <div class="hub-download-bar" role="navigation" aria-label="CV and Resume exports">
-  <a class="hub-btn hub-btn--primary" href="{{ base_path }}/files/Seungchan_Kim_CV.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download Full CV (PDF)</a>
-  <a class="hub-btn" href="{{ base_path }}/resume/"><i class="fas fa-id-badge" aria-hidden="true"></i> Executive 2-Page Resume</a>
-  <a class="hub-btn" href="{{ base_path }}/files/Seungchan_Kim_Resume.pdf"><i class="fas fa-download" aria-hidden="true"></i> Resume PDF</a>
-  <a class="hub-btn" href="{{ base_path }}/files/publications.bib"><i class="fas fa-book" aria-hidden="true"></i> BibTeX ({{ site.data.publications.size }})</a>
+  <a class="hub-btn hub-btn--primary" href="{{ site.baseurl }}/files/Seungchan_Kim_CV.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download Full CV (PDF)</a>
+  <a class="hub-btn" href="{{ site.baseurl }}/resume/"><i class="fas fa-id-badge" aria-hidden="true"></i> Executive 2-Page Resume</a>
+  <a class="hub-btn" href="{{ site.baseurl }}/files/Seungchan_Kim_Resume.pdf"><i class="fas fa-download" aria-hidden="true"></i> Resume PDF</a>
+  <a class="hub-btn" href="{{ site.baseurl }}/files/publications.bib"><i class="fas fa-book" aria-hidden="true"></i> BibTeX ({{ site.data.publications.size }})</a>
   <button type="button" class="hub-btn" onclick="window.print()"><i class="fas fa-print" aria-hidden="true"></i> Print Page</button>
 </div>
 
@@ -75,7 +75,7 @@ author_profile: true
 {% endfor %}
 
 <h2 id="grants-summary">Research Support Overview</h2>
-<p>Secured <strong>{{ p.funding_summary.pvamu_secured_total }}</strong> at PVAMU ({{ p.funding_summary.pvamu_secured_breakdown }}) across {{ p.funding_summary.pvamu_proposals_submitted }} submitted proposals, following participation in {{ p.funding_summary.prior_tgen_asu_grants }} multi-institutional grants totaling <strong>{{ p.funding_summary.prior_tgen_asu_total }}</strong> at TGen and ASU. <a href="{{ base_path }}/grants/">View interactive Research Support directory ({{ site.data.grants.size }} grants) &rarr;</a></p>
+<p>Secured <strong>{{ p.funding_summary.pvamu_secured_total }}</strong> at PVAMU ({{ p.funding_summary.pvamu_secured_breakdown }}) across {{ p.funding_summary.pvamu_proposals_submitted }} submitted proposals, following participation in {{ p.funding_summary.prior_tgen_asu_grants }} multi-institutional grants totaling <strong>{{ p.funding_summary.prior_tgen_asu_total }}</strong> at TGen and ASU. <a href="{{ site.baseurl }}/grants/">View interactive Research Support directory ({{ site.data.grants.size }} grants) &rarr;</a></p>
 
 <h3>Ongoing Research Support ({{ ongoing_grants.size }})</h3>
 <ul>
@@ -94,7 +94,7 @@ author_profile: true
 </details>
 
 <h2 id="teaching-summary">Teaching Experience</h2>
-<p>Graduate and undergraduate instruction in Bioinformatics, Computational Systems Biology, Gene Regulatory Networks, Data Structures, and Engineering Design. <a href="{{ base_path }}/teaching/">View full course history &rarr;</a></p>
+<p>Graduate and undergraduate instruction in Bioinformatics, Computational Systems Biology, Gene Regulatory Networks, Data Structures, and Engineering Design. <a href="{{ site.baseurl }}/teaching/">View full course history &rarr;</a></p>
 <ul>
   {% for t in cv.teaching.pvamu %}
   <li><strong>{{ t.code }}:</strong> {{ t.title }} ({{ t.terms }})</li>
@@ -146,7 +146,7 @@ author_profile: true
 
 <h2 id="outputs">Publications, Patents &amp; Invited Talks</h2>
 <ul>
-  <li><a href="{{ base_path }}/publications/">Interactive Publications &amp; Patents Directory ({{ site.data.publications.size }} works)</a></li>
-  <li><a href="{{ base_path }}/talks/">Invited Talks &amp; Presentations ({{ cv.talks.size }} talks)</a></li>
-  <li><a href="{{ base_path }}/biosketch/">NIH/NSF Biosketch &amp; ScienCV Synchronization Hub</a></li>
+  <li><a href="{{ site.baseurl }}/publications/">Interactive Publications &amp; Patents Directory ({{ site.data.publications.size }} works)</a></li>
+  <li><a href="{{ site.baseurl }}/talks/">Invited Talks &amp; Presentations ({{ cv.talks.size }} talks)</a></li>
+  <li><a href="{{ site.baseurl }}/biosketch/">NIH/NSF Biosketch &amp; ScienCV Synchronization Hub</a></li>
 </ul>

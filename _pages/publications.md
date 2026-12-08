@@ -17,10 +17,10 @@ enable_directory_js: true
 <p>Unified bibliography consolidated from <a href="{{ p.links.myncbi }}" target="_blank" rel="noopener">MyNCBI ({{ sr.counts.myncbi }})</a>, <a href="{{ p.links.orcid }}" target="_blank" rel="noopener">ORCID ({{ sr.counts.orcid }})</a>, master CV records, and <a href="{{ p.links.googlescholar }}" target="_blank" rel="noopener">Google Scholar</a> citation counts (last synced {{ sr.last_updated }}).</p>
 
 <div class="hub-download-bar" role="navigation" aria-label="Bibliography exports">
-  <a class="hub-btn hub-btn--primary" href="{{ base_path }}/files/publications.bib"><i class="fas fa-file-code" aria-hidden="true"></i> Download All BibTeX</a>
-  <a class="hub-btn" href="{{ base_path }}/files/publications.ris"><i class="fas fa-file-export" aria-hidden="true"></i> Download All RIS</a>
-  <a class="hub-btn" href="{{ base_path }}/files/patents.ris"><i class="fas fa-certificate" aria-hidden="true"></i> Patents RIS</a>
-  <a class="hub-btn" href="{{ base_path }}/biosketch/"><i class="ai ai-orcid" aria-hidden="true"></i> ORCID Backfill ({{ sr.counts.missing_from_orcid }})</a>
+  <a class="hub-btn hub-btn--primary" href="{{ site.baseurl }}/files/publications.bib"><i class="fas fa-file-code" aria-hidden="true"></i> Download All BibTeX</a>
+  <a class="hub-btn" href="{{ site.baseurl }}/files/publications.ris"><i class="fas fa-file-export" aria-hidden="true"></i> Download All RIS</a>
+  <a class="hub-btn" href="{{ site.baseurl }}/files/patents.ris"><i class="fas fa-certificate" aria-hidden="true"></i> Patents RIS</a>
+  <a class="hub-btn" href="{{ site.baseurl }}/biosketch/"><i class="ai ai-orcid" aria-hidden="true"></i> ORCID Backfill ({{ sr.counts.missing_from_orcid }})</a>
 </div>
 
 <div data-directory-root data-item-noun="works">

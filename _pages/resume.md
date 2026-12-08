@@ -13,9 +13,9 @@ author_profile: true
 <p class="hub-item-authors"><strong>{{ r.headline }}</strong></p>
 
 <div class="hub-download-bar" role="navigation" aria-label="Resume actions">
-  <a class="hub-btn hub-btn--primary" href="{{ base_path }}/files/Seungchan_Kim_Resume.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download 2-Page Resume (PDF)</a>
-  <a class="hub-btn" href="{{ base_path }}/cv/"><i class="fas fa-scroll" aria-hidden="true"></i> Switch to Full Academic CV</a>
-  <a class="hub-btn" href="{{ base_path }}/files/Seungchan_Kim_CV.pdf"><i class="fas fa-download" aria-hidden="true"></i> Full CV PDF</a>
+  <a class="hub-btn hub-btn--primary" href="{{ site.baseurl }}/files/Seungchan_Kim_Resume.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download 2-Page Resume (PDF)</a>
+  <a class="hub-btn" href="{{ site.baseurl }}/cv/"><i class="fas fa-scroll" aria-hidden="true"></i> Switch to Full Academic CV</a>
+  <a class="hub-btn" href="{{ site.baseurl }}/files/Seungchan_Kim_CV.pdf"><i class="fas fa-download" aria-hidden="true"></i> Full CV PDF</a>
 </div>
 
 <div class="hub-metrics-grid" aria-label="Executive metrics">

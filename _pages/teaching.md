@@ -65,4 +65,4 @@ author_profile: true
   <li><strong>M.S. Theses ({{ cv.mentoring.ms_students.size }}):</strong> {% for m in cv.mentoring.ms_students %}{{ m.name }}{% unless forloop.last %}, {% endunless %}{% endfor %}</li>
   <li><strong>Undergraduate Research (FURI, {{ cv.mentoring.undergraduates.size }}):</strong> {% for m in cv.mentoring.undergraduates %}{{ m.name }} ({{ m.major }}){% unless forloop.last %}, {% endunless %}{% endfor %}</li>
 </ul>
-<p>See full alumni affiliations in the <a href="{{ base_path }}/cv/#mentoring">Mentoring section of the CV</a>.</p>
+<p>See full alumni affiliations in the <a href="{{ site.baseurl }}/cv/#mentoring">Mentoring section of the CV</a>.</p>

@@ -7,7 +7,7 @@ author_profile: true
 
 {% include base_path %}
 
-<p>Selected invited seminars, workshops, and keynote presentations consolidated from CV records. For full refereed conference proceedings, see the <a href="{{ base_path }}/publications/?category=conference">Publications Directory</a>.</p>
+<p>Selected invited seminars, workshops, and keynote presentations consolidated from CV records. For full refereed conference proceedings, see the <a href="{{ site.baseurl }}/publications/?category=conference">Publications Directory</a>.</p>
 
 <div class="hub-list">
   {% for t in site.data.cv.talks %}
