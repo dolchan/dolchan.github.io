@@ -1,0 +1,3558 @@
+updated: '2026-12-08'
+metrics:
+  citations_total: 10400
+  citations_since_2021: 2914
+  h_index: 33
+  h_index_since_2021: 18
+  i10_index: 68
+  i10_index_since_2021: 27
+  scholar_updated: '2026-12-08'
+works:
+- title: 'Probabilistic Boolean networks: a rule-based uncertainty model for gene
+    regulatory networks'
+  authors: I Shmulevich, ER Dougherty, S Kim, W Zhang
+  venue: Bioinformatics 18 (2), 261-274, 2002
+  year: 2002
+  citations: 2112
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:bX5SDva7FKsC
+  category: journal
+  source: scholar
+- title: Identification of distinct basal and luminal subtypes of muscle-invasive
+    bladder cancer with different sensitivities to frontline chemotherapy
+  authors: W Choi, S Porten, S Kim, D Willis, ER Plimack, J Hoffman-Censits, B Roth,
+    ...
+  venue: Cancer cell 25 (2), 152-165, 2014
+  year: 2014
+  citations: 2077
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:jcqb9zinonAC
+  category: journal
+  source: scholar
+- title: Comprehensive pan-genomic characterization of adrenocortical carcinoma
+  authors: S Zheng, AD Cherniack, N Dewal, RA Moffitt, L Danilova, BA Murray, ...
+  venue: Cancer cell 29 (5), 723-736, 2016
+  year: 2016
+  citations: 853
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:_CCCAb_e-8cC
+  category: journal
+  source: scholar
+- title: Molecular dissection of hyperdiploid multiple myeloma by gene expression
+    profiling
+  authors: WJ Chng, S Kumar, S VanWier, G Ahmann, T Price-Troska, K Henderson, ...
+  venue: Cancer research 67 (7), 2982-2989, 2007
+  year: 2007
+  citations: 362
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:0dL35dZyZCwC
+  category: journal
+  source: scholar
+- title: Coefficient of determination in nonlinear signal processing
+  authors: ER Dougherty, S Kim, Y Chen
+  venue: Signal Processing 80 (10), 2219-2235, 2000
+  year: 2000
+  citations: 270
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:WZ_cLlf9y-MC
+  category: journal
+  source: scholar
+- title: 'Gene expression profile in multiple sclerosis patients and healthy controls:
+    identifying pathways relevant to disease'
+  authors: R Bomprezzi, M Ringner, S Kim, ML Bittner, J Khan, Y Chen, A Elkahloun,
+    ...
+  venue: Human molecular genetics 12 (17), 2191-2199, 2003
+  year: 2003
+  citations: 259
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:hNW1902727sC
+  category: journal
+  source: scholar
+- title: Identification of extracellular miRNA in human cerebrospinal fluid by next-generation
+    sequencing
+  authors: KL Burgos, A Javaherian, R Bomprezzi, L Ghaffari, S Rhodes, ...
+  venue: Rna 19 (5), 712-722, 2013
+  year: 2013
+  citations: 245
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:lhHUEWzJgRwC
+  category: journal
+  source: scholar
+- title: Inference from clustering with application to gene-expression microarrays
+  authors: ER Dougherty, J Barrera, M Brun, S Kim, RM Cesar, Y Chen, M Bittner, ...
+  venue: Journal of Computational Biology 9 (1), 105-126, 2002
+  year: 2002
+  citations: 222
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:ilzMrZUAdaAC
+  category: journal
+  source: scholar
+- title: MicroRNA‐328 is associated with (non‐small) cell lung cancer (NSCLC) brain
+    metastasis and mediates NSCLC migration
+  authors: S Arora, AR Ranade, NL Tran, S Nasser, S Sridhar, RL Korn, JTD Ross, ...
+  venue: International journal of cancer 129 (11), 2621-2631, 2011
+  year: 2011
+  citations: 216
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:ql9EF6h3GboC
+  category: journal
+  source: scholar
+- title: Can Markov chain models mimic biological regulation?
+  authors: S Kim, H Li, ER Dougherty, N Cao, Y Chen, M Bittner, EB Suh
+  venue: Journal of Biological Systems 10 (04), 337-357, 2002
+  year: 2002
+  citations: 206
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:53tJ1FdZAwMC
+  category: journal
+  source: scholar
+- title: Total extracellular small RNA profiles from plasma, saliva, and urine of
+    healthy subjects
+  authors: A Yeri, A Courtright, R Reiman, E Carlson, T Beecroft, A Janss, A Siniard,
+    ...
+  venue: Scientific reports 7 (1), 44061, 2017
+  year: 2017
+  citations: 199
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:SFaoQ-xuPU8C
+  category: journal
+  source: scholar
+- title: Identification of combination gene sets for glioma classification
+  authors: S Kim, ER Dougherty, I Shmulevich, KR Hess, SR Hamilton, JM Trent, ...
+  venue: Molecular Cancer Therapeutics 1 (13), 1229-1236, 2002
+  year: 2002
+  citations: 182
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:3Ug0zW_GgLgC
+  category: journal
+  source: scholar
+- title: Multivariate measurement of gene expression relationships
+  authors: S Kim, ER Dougherty, Y Chen, K Sivakumar, P Meltzer, JM Trent, ...
+  venue: Genomics 67 (2), 201-209, 2000
+  year: 2000
+  citations: 178
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:EYm_cm7jVOkC
+  category: journal
+  source: scholar
+- title: General nonlinear framework for the analysis of gene interaction via multivariate
+    expression arrays
+  authors: S Kim, ER Dougherty, ML Bittner, Y Chen, K Sivakumar, PS Meltzer, ...
+  venue: Journal of biomedical optics 5 (4), 411-424, 2000
+  year: 2000
+  citations: 156
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:PffFD9Wx8kQC
+  category: journal
+  source: scholar
+- title: Growing genetic regulatory networks from seed genes
+  authors: RF Hashimoto, S Kim, I Shmulevich, W Zhang, ML Bittner, ER Dougherty
+  venue: Bioinformatics 20 (8), 1241-1247, 2004
+  year: 2004
+  citations: 146
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:zl-nTW-_jeEC
+  category: journal
+  source: scholar
+- title: Systems analysis of the human pulmonary arterial hypertension lung transcriptome
+  authors: RS Stearman, QM Bui, G Speyer, A Handen, AR Cornelius, BB Graham, ...
+  venue: American journal of respiratory cell and molecular biology 60 (6), 637-649,
+    2019
+  year: 2019
+  citations: 144
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:v_0e0cbVK-YC
+  category: journal
+  source: scholar
+- title: Fuzzy c-means clustering with prior biological knowledge
+  authors: L Tari, C Baral, S Kim
+  venue: Journal of Biomedical Informatics 42 (1), 74-81, 2009
+  year: 2009
+  citations: 139
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:xrERVq8-JpsC
+  category: journal
+  source: scholar
+- title: Strong feature sets from small samples
+  authors: S Kim, ER Dougherty, J Barrera, Y Chen, ML Bittner, JM Trent
+  venue: Journal of Computational biology 9 (1), 127-146, 2002
+  year: 2002
+  citations: 125
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:y8M7zB61foAC
+  category: journal
+  source: scholar
+- title: Genomic signal processing and statistics
+  authors: ER Dougherty
+  venue: Hindawi Publishing Corporation, 2005
+  year: 2005
+  citations: 101
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:ijMOZfQFjqQC
+  category: journal
+  source: scholar
+- title: 'Uncovering the biology of multiple myeloma among African Americans: a comprehensive
+    genomics approach'
+  authors: A Baker, E Braggio, S Jacobus, S Jung, D Larson, T Therneau, ...
+  venue: Blood, The Journal of the American Society of Hematology 121 (16), 3147-3152,
+    2013
+  year: 2013
+  citations: 86
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:w6PdGEvo0iQC
+  category: journal
+  source: scholar
+- title: 'miRNA expression profiling in migrating glioblastoma cells: regulation of
+    cell migration and invasion by miR-23b via targeting of Pyk2'
+  authors: JC Loftus, JTD Ross, KM Paquette, VM Paulino, S Nasser, Z Yang, ...
+  venue: PloS one 7 (6), e39818, 2012
+  year: 2012
+  citations: 83
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:g3ofO4LfDiQC
+  category: journal
+  source: scholar
+- title: Microarray reveals differences in both tumors and vascular specific gene
+    expression in de novo CD5+ and CD5− diffuse large B-cell lymphomas
+  authors: T Kobayashi, M Yamaguchi, S Kim, J Morikawa, S Ogawa, S Ueno, E Suh, ...
+  venue: Cancer research 63 (1), 60-66, 2003
+  year: 2003
+  citations: 81
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:Vc_znlpJgV8C
+  category: journal
+  source: scholar
+- title: Adrenocortical carcinoma survival rates correlated to genomic copy number
+    variants
+  authors: EA Stephan, TH Chung, CS Grant, S Kim, DD Von Hoff, JM Trent, ...
+  venue: Molecular cancer therapeutics 7 (2), 425-431, 2008
+  year: 2008
+  citations: 80
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:IC4dnUgrsogC
+  category: journal
+  source: scholar
+- title: 'Immunoglobulin D multiple myeloma: response to therapy, survival, and prognostic
+    factors in 75 patients'
+  authors: MK Kim, C Suh, DH Lee, CK Min, SJ Kim, K Kim, JH Moon, SS Yoon, ...
+  venue: Annals of oncology 22 (2), 411-416, 2011
+  year: 2011
+  citations: 77
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:8kGyWKIUx-UC
+  category: journal
+  source: scholar
+- title: A method to reduce ancestry related germline false positives in tumor only
+    somatic variant calling
+  authors: RF Halperin, JD Carpten, Z Manojlovic, J Aldrich, J Keats, S Byron, ...
+  venue: BMC medical genomics 10 (1), 61, 2017
+  year: 2017
+  citations: 56
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:DLeZudHW7ukC
+  category: journal
+  source: scholar
+- title: 'A nonlinear discrete dynamical model for transcriptional regulation: construction
+    and properties'
+  authors: J Goutsias, S Kim
+  venue: Biophysical journal 86 (4), 1922-1945, 2004
+  year: 2004
+  citations: 56
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:gHzeFJ_WuCsC
+  category: journal
+  source: scholar
+- title: Multiresolution analysis for optimal binary filters
+  authors: ER Dougherty, J Barrera, G Mozelle, S Kim, M Brun
+  venue: Journal of Mathematical Imaging and Vision 14 (1), 53-72, 2001
+  year: 2001
+  citations: 53
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:cgUdM1c6H2UC
+  category: journal
+  source: scholar
+- title: Differential response of glioma stem cells to arsenic trioxide therapy is
+    regulated by MNK1 and mRNA translation
+  authors: JB Bell, F Eckerdt, HD Dhruv, D Finlay, S Peng, S Kim, B Kroczynska, ...
+  venue: Molecular Cancer Research 16 (1), 32-46, 2018
+  year: 2018
+  citations: 50
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:He7MrxCTBVEC
+  category: journal
+  source: scholar
+- title: Pathway implications of aberrant global methylation in adrenocortical cancer
+  authors: CR Legendre, MJ Demeure, TG Whitsett, GC Gooden, KJ Bussey, S Jung, ...
+  venue: PLoS One 11 (3), e0150629, 2016
+  year: 2016
+  citations: 49
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:C1o2VwEGaskC
+  category: journal
+  source: scholar
+- title: Sex-specific gene and pathway modeling of inherited glioma risk
+  authors: QT Ostrom, W Coleman, W Huang, JB Rubin, JD Lathia, ME Berens, ...
+  venue: Neuro-oncology 21 (1), 71-82, 2019
+  year: 2019
+  citations: 48
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:tzhQ_AXxiU0C
+  category: journal
+  source: scholar
+- title: Prospective molecular profiling of canine cancers provides a clinically relevant
+    comparative model for evaluating personalized medicine (PMed) trials
+  authors: M Paoloni, C Webb, C Mazcko, D Cherba, W Hendricks, S Lana, ...
+  venue: PLoS One 9 (3), e90028, 2014
+  year: 2014
+  citations: 48
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:L32jk-EQTCwC
+  category: journal
+  source: scholar
+- title: Neural network modeling and fuzzy control simulation for bread-baking process
+  authors: S Kim, SI Cho
+  venue: Transactions of the ASAE 40 (3), 671-676, 1997
+  year: 1997
+  citations: 38
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:19Prr5FUrpQC
+  category: journal
+  source: scholar
+- title: Feature selection algorithms to find strong genes
+  authors: PJS Silva, RF Hashimoto, S Kim, J Barrera, LO Brandão, E Suh, ...
+  venue: Pattern Recognition Letters 26 (10), 1444-1453, 2005
+  year: 2005
+  citations: 36
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:z8CHdd96DfkC
+  category: journal
+  source: scholar
+- title: 'EDDY: a novel statistical gene set test method to detect differential genetic
+    dependencies'
+  authors: S Jung, S Kim
+  venue: Nucleic acids research 42 (7), e60-e60, 2014
+  year: 2014
+  citations: 30
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:8TSfBn6F_tcC
+  category: journal
+  source: scholar
+- title: Identification of signature genes by microarray for acute myeloid leukemia
+    without maturation and acute promyelocytic leukemia with t (15; 17)(q22; q12)(PML/RARα)
+  authors: J Morikawa, H Li, S Kim, K Nishi, S Ueno, E Suh, E Dougherty, ...
+  venue: International journal of oncology 23 (3), 617-625, 2003
+  year: 2003
+  citations: 30
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:bvu6hNIJMvoC
+  category: journal
+  source: scholar
+- title: MicroRNA Expression Analysis in Multiple Myeloma
+  authors: A Al Masri, T Price-Troska, M Chesi, TH Chung, S Kim, J Carpten, ...
+  venue: Blood 106 (11), 1554, 2005
+  year: 2005
+  citations: 28
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:LNwED7MYg98C
+  category: journal
+  source: scholar
+- title: DNA methylation in multiple myeloma is weakly associated with gene transcription
+  authors: S Jung, S Kim, M Gale, I Cherni, R Fonseca, J Carpten, B Salhia
+  venue: PloS one 7 (12), e52626, 2012
+  year: 2012
+  citations: 27
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:8ddHFWtxbeMC
+  category: journal
+  source: scholar
+- title: 'Zinc (II) polymeric compounds with a chelating ligand bis (2-pyridylmethyl)
+    amine (bispicam) directed by intermolecular C/N/O–H⋯ X (X= Cl, Br, I) interactions:
+    Catalytic activities'
+  authors: BK Park, SH Lee, EY Lee, H Kwak, YM Lee, YJ Lee, JY Jun, C Kim, ...
+  venue: Journal of Molecular Structure 890 (1-3), 123-129, 2008
+  year: 2008
+  citations: 27
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:6__FVuCgw_sC
+  category: journal
+  source: scholar
+- title: Telomere shortening in the Alzheimer’s disease neuroimaging initiative cohort
+  authors: KNH Nudelman, J Lin, KA Lane, K Nho, S Kim, KM Faber, SL Risacher, ...
+  venue: Journal of Alzheimer’s disease 71 (1), 33-43, 2019
+  year: 2019
+  citations: 26
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:zO8r76QGMesC
+  category: journal
+  source: scholar
+- title: Joint learning of logic relationships for studying protein function using
+    phylogenetic profiles and the Rosetta Stone method
+  authors: X Zhang, S Kim, T Wang, C Baral
+  venue: IEEE Transactions on Signal Processing 54 (6), 2427-2435, 2006
+  year: 2006
+  citations: 25
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:Uett3gagOK8C
+  category: journal
+  source: scholar
+- title: Genomic profiles of low-grade murine gliomas evolve during progression to
+    glioblastoma
+  authors: M Vitucci, DM Irvin, RS McNeill, RS Schmid, JM Simon, HD Dhruv, ...
+  venue: Neuro-oncology 19 (9), 1237-1247, 2017
+  year: 2017
+  citations: 24
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:dR7laiCt56QC
+  category: journal
+  source: scholar
+- title: Unsupervised morphological granulometric texture segmentation of digital
+    mammograms
+  authors: S Baeg, S Batman, ER Dougherty, VG Kamat, N Kehtarnavaz, S Kim, ...
+  venue: Journal of Electronic Imaging 8 (1), 65-75, 1999
+  year: 1999
+  citations: 24
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:mTgqLlzpLoQC
+  category: journal
+  source: scholar
+- title: Matrix stiffening induces a pathogenic QKI-miR-7-SRSF1 signaling axis in
+    pulmonary arterial endothelial cells
+  authors: CSC Woodcock, N Hafeez, A Handen, Y Tang, LD Harvey, LE Estephan, ...
+  venue: American Journal of Physiology-Lung Cellular and Molecular Physiology 320
+    (5 …, 2021
+  year: 2021
+  citations: 23
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:EsfGMrvYGqkC
+  category: journal
+  source: scholar
+- title: AKT pathway genes define 5 prognostic subgroups in glioblastoma
+  authors: A Joy, A Ramesh, I Smirnov, M Reiser, A Misra, WR Shapiro, GB Mills, ...
+  venue: PLoS One 9 (7), e100827, 2014
+  year: 2014
+  citations: 23
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:kuuogKLwwkcC
+  category: journal
+  source: scholar
+- title: Leveraging spatial variation in tumor purity for improved somatic variant
+    calling of archival tumor only samples
+  authors: RF Halperin, WS Liang, S Kulkarni, EE Tassone, J Adkins, D Enriquez, ...
+  venue: Frontiers in oncology 9, 414322, 2019
+  year: 2019
+  citations: 22
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:W0z-VML9c0kC
+  category: journal
+  source: scholar
+- title: 'Molecular predictors of outcome and drug response in multiple myeloma: an
+    interim analysis of the Mmrf CoMMpass study'
+  authors: JJ Keats, G Speyer, A Christofferson, C Legendre, J Aldrich, M Russell,
+    ...
+  venue: Blood 128 (22), 194, 2016
+  year: 2016
+  citations: 21
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:q2QvIwBLIGgC
+  category: journal
+  source: scholar
+- title: 'Stochastic transcriptional regulatory systems with time delays: A mean-field
+    approximation'
+  authors: J Goutsias, S Kim
+  venue: Journal of Computational Biology 13 (5), 1049-1076, 2006
+  year: 2006
+  citations: 21
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:KaR_JG5PXAAC
+  category: journal
+  source: scholar
+- title: Quantifying gene relatedness via nonlinear prediction of gene
+  authors: ER Dougherty, S Kim, ML Bittner, Y Chen
+  venue: United States. Patent and Trademark Office, 2006
+  year: 2006
+  citations: 19
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:OG8m_b0uRRoC
+  category: patent
+  source: scholar
+- title: 'SCUBE1 controls BMPR2-relevant pulmonary endothelial function: Implications
+    for diagnostic marker development in pulmonary arterial hypertension'
+  authors: W Sun, Y Tang, YY Tai, A Handen, J Zhao, G Speyer, Y Al Aaraj, ...
+  venue: Basic to Translational Science 5 (11), 1073-1092, 2020
+  year: 2020
+  citations: 17
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:P-t43QCBx1MC
+  category: journal
+  source: scholar
+- title: Identifying miRNA and imaging features associated with metastasis of lung
+    cancer to the brain
+  authors: S Nasser, AR Ranade, S Sridhart, L Haney, RL Korn, MB Gotway, ...
+  venue: 2009 IEEE International Conference on Bioinformatics and Biomedicine, 246-251,
+    2009
+  year: 2009
+  citations: 16
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:jf_cyAkbRPUC
+  category: conference
+  source: scholar
+- title: Mining molecular contexts of cancer via in-silico conditioning
+  authors: S Kim, I Sen, M Bittner
+  venue: 'Computational Systems Bioinformatics: (Volume 6), 169-179, 2007'
+  year: 2007
+  citations: 16
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:uMOojA9gXroC
+  category: journal
+  source: scholar
+- title: 'An algorithm to learn causal relations between genes from steady state data:
+    Simulation and its application to melanoma dataset'
+  authors: X Zhang, C Baral, S Kim
+  venue: Conference on Artificial Intelligence in Medicine in Europe, 524-534, 2005
+  year: 2005
+  citations: 16
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:SeV3BKvchuoC
+  category: conference
+  source: scholar
+- title: Differential pathway dependency discovery associated with drug response across
+    cancer cell lines
+  authors: G Speyer, D Mahendra, HJ Tran, J Kiefer, SL Schreiber, PA Clemons, ...
+  venue: Pacific Symposium on Biocomputing. Pacific Symposium on Biocomputing 22,
+    497, 2016
+  year: 2016
+  citations: 15
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:FBnWmI4jDl0C
+  category: conference
+  source: scholar
+- title: Planning interventions in biological networks
+  authors: D Bryce, M Verdicchio, S Kim
+  venue: ACM Transactions on Intelligent Systems and Technology (TIST) 1 (2), 1-26,
+    2010
+  year: 2010
+  citations: 15
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:jY3sEdjNJ28C
+  category: journal
+  source: scholar
+- title: Planning for Gene Regulatory Network Intervention
+  authors: D Bryce, S Kim
+  venue: IJCAI, 1834-1839, 2007
+  year: 2007
+  citations: 15
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:UlwE1SLcrGMC
+  category: conference
+  source: scholar
+- title: Nonlinear filters in genomic control
+  authors: ER Dougherty, ML Bittner, Y Chen, S Kim, K Sivakumar, J Barrera, ...
+  venue: NSIP, 10-14, 1999
+  year: 1999
+  citations: 15
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:LonxFZa_KREC
+  category: journal
+  source: scholar
+- title: Rodent estrous cycle response to incomplete spinal cord injury, surgical
+    interventions, and locomotor training
+  authors: PK Shah, J Song, S Kim, H Zhong, RR Roy, VR Edgerton
+  venue: Behavioral neuroscience 125 (6), 996, 2011
+  year: 2011
+  citations: 13
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:QwBleVC8PGMC
+  category: journal
+  source: scholar
+- title: Clustering context-specific gene regulatory networks
+  authors: A Ramesh, R Trevino, DD Von Hoff, S Kim
+  venue: Biocomputing 2010, 444-455, 2010
+  year: 2010
+  citations: 13
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:oqYitnu5nIcC
+  category: journal
+  source: scholar
+- title: 'The challenges of systems biology: community efforts to harness biological
+    complexity'
+  authors: G Stolovitzky, P Kahlem, A Califano
+  venue: (No Title), 2009
+  year: 2009
+  citations: 13
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:xj69XRlLJAAC
+  category: journal
+  source: scholar
+- title: Knowledge-assisted approach to identify pathways with differential dependencies
+  authors: G Speyer, J Kiefer, H Dhruv, M Berens, S Kim
+  venue: Pacific Symposium on Biocomputing. Pacific Symposium on Biocomputing 21,
+    33, 2016
+  year: 2016
+  citations: 12
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:a3rBCFwMReoC
+  category: conference
+  source: scholar
+- title: Context-specific gene regulations in cancer gene expression data
+  authors: I Sen, MP Verdicchio, S Jung, R Trevino, M Bittner, S Kim
+  venue: Pacific Symposium on Biocomputing. Pacific Symposium on Biocomputing, 75,
+    2009
+  year: 2009
+  citations: 12
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:TmOvQRHOa3sC
+  category: conference
+  source: scholar
+- title: Threshold logic gene regulatory networks
+  authors: T Gowda, S Leshner, S Vrudhula, S Kim
+  venue: 2007 IEEE International Workshop on Genomic Signal Processing and Statistics
+    …, 2007
+  year: 2007
+  citations: 12
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:nFsND8bGYWMC
+  category: conference
+  source: scholar
+- title: Quantization of global gene expression data
+  authors: TH Chung, M Brun, S Kim
+  venue: 2006 5th International Conference on Machine Learning and Applications …,
+    2006
+  year: 2006
+  citations: 12
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:KcPShcMc7UQC
+  category: conference
+  source: scholar
+- title: Identifying targets for intervention by analyzing basins of attraction
+  authors: MP Verdicchio, S Kim
+  venue: Biocomputing 2011, 350-361, 2011
+  year: 2011
+  citations: 11
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:g_VxJh_UtzoC
+  category: journal
+  source: scholar
+- title: Prediction of pairwise gene interaction using threshold logic
+  authors: T Gowda, S Vrudhula, S Kim
+  venue: Annals of the New York Academy of Sciences 1158 (1), 276-286, 2009
+  year: 2009
+  citations: 11
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:02qyplpeh24C
+  category: journal
+  source: scholar
+- title: Comparison of gene regulatory networks via steady-state trajectories
+  authors: M Brun, S Kim, W Choi, ER Dougherty
+  venue: EURASIP Journal on Bioinformatics and Systems Biology 2007 (1), 82702, 2007
+  year: 2007
+  citations: 11
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:kGby6NqV3qMC
+  category: journal
+  source: scholar
+- title: Multi-Institutional Research on Alzheimer Genetic Epidemiology (MIRAGE) Study;
+    AddNeuroMed Consortium; Indiana Memory and Aging Study; Alzheimer’s Disease Neuroimaging
+    …
+  authors: K Nho, JJ Corneveaux, S Kim
+  venue: Mol Psychiatry 18 (7), 781-787, 2013
+  year: 2013
+  citations: 10
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:RhuZueaLFr0C
+  category: journal
+  source: scholar
+- title: Gene expression profiling identifies strong feature genes that classify de
+    novo CD5+ and CD5 diffuse large B-cell lymphoma and mantle cell lymphoma
+  authors: T Kobayashi, M Yamaguchi, S Kim, J Morikawa, S Ueno, E Suh, ...
+  venue: Cancer Res 63 (1), 60-66, 2003
+  year: 2003
+  citations: 10
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:YQHn-6wAa2EC
+  category: journal
+  source: scholar
+- title: Context-specific gene regulatory networks subdivide intrinsic subtypes of
+    breast cancer
+  authors: S Nasser, H Cunliffe, MA Black, S Kim
+  venue: Proceedings of the ACM fourth international workshop on Data and text mining
+    …, 2010
+  year: 2010
+  citations: 9
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:1SHMjVdekzgC
+  category: conference
+  source: scholar
+- title: Inhibitory effect of a naphthazarin derivative, S64, on heat shock factor
+    (Hsf) activation and glutathione status following hypoxia
+  authors: EM Park, IJ Lee, SH Kim, GY Song, YM Park
+  venue: Cell biology and toxicology 19 (5), 273-284, 2003
+  year: 2003
+  citations: 9
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:haTv_dVOCmcC
+  category: journal
+  source: scholar
+- title: Parallel computation and visualization tools for codetermination analysis
+    of multivariate gene expression relations
+  authors: EB Suh, ER Dougherty, S Kim, ML Bittner, Y Chen, DE Russ, RL Martino
+  venue: Computational and Statistical Approaches to Genomics, 227-240, 2002
+  year: 2002
+  citations: 9
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:0-Nyu-e-_yEC
+  category: journal
+  source: scholar
+- title: Effects of microbial phytase on performance, nutrient utilization and phosphorus
+    excretion of broiler chicks fed corn-soy diets
+  authors: K Kwon, IK Han, SW Kim, IS Shin, KS Sohn
+  venue: ''
+  year: 1995
+  citations: 9
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:xbJcNMh1ptEC
+  category: journal
+  source: scholar
+- title: 'Transforming Big Data into cancer-relevant insight: an initial, multi-tier
+    approach to assess reproducibility and relevance'
+  authors: Cancer Target Discovery and Development Network
+  venue: Molecular Cancer Research 14 (8), 675-682, 2016
+  year: 2016
+  citations: 8
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:jHgSs1TWikAC
+  category: journal
+  source: scholar
+- title: Carbonization characteristics of biomass/coal blend for bio-coke
+  authors: MW Seo, GH Kim, JG Lee, HM Jeong, SM Jeong, WJ Lee, SD Kim
+  venue: ''
+  year: 2013
+  citations: 8
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:LXJi0SSOA9oC
+  category: journal
+  source: scholar
+- title: Alzheimer’s Disease Neuroimaging I. Genome-wide pathway analysis of memory
+    impairment in the Alzheimer’s Disease Neuroimaging Initiative (ADNI) cohort implicates
+    gene …
+  authors: VK Ramanan, S Kim, K Holohan, L Shen, K Nho, SL Risacher, TM Foroud, ...
+  venue: Brain Imaging Behav 6 (4), 634-648, 2012
+  year: 2012
+  citations: 8
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:aFDCJ_3QV64C
+  category: journal
+  source: scholar
+- title: Modeling of gene regulatory network dynamics using threshold logic
+  authors: T Gowda, S Vrudhula, S Kim
+  venue: Annals of the New York Academy of Sciences 1158 (1), 71-81, 2009
+  year: 2009
+  citations: 8
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:dUm3-AYFBp8C
+  category: journal
+  source: scholar
+- title: Anti-cell adhesive effect of phenylacetylshikonin analogues related to their
+    cytotoxicity in A549 cells
+  authors: SH Kim, GY Song, DE Sok, BZ Ahn
+  venue: Archives of Pharmacal Research 20 (2), 155-157, 1997
+  year: 1997
+  citations: 8
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:OGLjqF5lyvEC
+  category: journal
+  source: scholar
+- title: Cell biological studies on growth and development-effect of polyamines on
+    D-glucose-6-phosphate cyclohydrolase activity in carrot cells
+  authors: YD Cho, SH Lee, YH Kang, MW Kim, SH Kim, ES Jin
+  venue: Korean Journal of Botany (Korea R.) 29 (4), 1986
+  year: 1986
+  citations: 8
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:nyx9ITSvyTQC
+  category: journal
+  source: scholar
+- title: 'Alzheimer’s Disease Neuroimaging Initiative Voxel wise gene-wide association
+    study (vGeneWAS): Multivariate gene-based association testing in 731 elderly subjects'
+  authors: DP Hibar, JL Stein, O Kohannim, N Jahanshad, AJ Saykin, L Shen, S Kim,
+    ...
+  venue: NeuroImage 56 (4), 1875-1891, 2011
+  year: 2011
+  citations: 7
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:eRoRKuyxrVYC
+  category: journal
+  source: scholar
+- title: Biomarkers associated with metastasis of lung cancer to brain predict patient
+    survival
+  authors: S Nasser, AR Ranade, S Sridhar, L Haney, R Korn, M Gotway, G Weiss, ...
+  venue: International journal of data mining and bioinformatics 5 (3), 287-307, 2011
+  year: 2011
+  citations: 7
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:lf-30W9nveMC
+  category: journal
+  source: scholar
+- title: The insulation characteristics of coil—Cryocooler for conduction cooled HTS
+    SMES
+  authors: JH Choi, DS Kwag, HG Cheon, HJ Kim, KC Seong, SH Kim
+  venue: IEEE transactions on applied superconductivity 17 (2), 1517-1520, 2007
+  year: 2007
+  citations: 7
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:SJqGhsy3nIQC
+  category: journal
+  source: scholar
+- title: The magnetic properties of Be-codoped GaMnN grown via molecular beam epitaxy
+  authors: CX Gao, FC Yu, SY Jeong, AR Choi, P Parchinskiy, DJ Kim, HJ Kim, ...
+  venue: Journal of Magnetism and Magnetic Materials 304 (1), e158-e160, 2006
+  year: 2006
+  citations: 7
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:lAMzXbZLICsC
+  category: journal
+  source: scholar
+- title: Molecular beam epitaxial growth of GaN and GaMnN using a single precursor
+  authors: KH Kim, KJ Lee, HS Kang, FC Yu, JA Kim, DJ Kim, KH Baik, SH Yoo, ...
+  venue: physica status solidi (b) 241 (7), 1458-1461, 2004
+  year: 2004
+  citations: 7
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:QJXXa97FjRMC
+  category: journal
+  source: scholar
+- title: Assignment of 1H, 13C and 15N resonances of the ARID domain of P270
+  authors: S Kim, L Zhu, B Yu, Y Chen
+  venue: Journal of biomolecular NMR 27 (3), 277, 2003
+  year: 2003
+  citations: 7
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:OCrbHSSFDrYC
+  category: journal
+  source: scholar
+- title: Parallel computing methods for analyzing gene expression relationships
+  authors: EB Suh, ER Dougherty, S Kim, DE Russ, RL Martino
+  venue: 'Microarrays: Optical Technologies and Informatics 4266, 213-221, 2001'
+  year: 2001
+  citations: 7
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:ChpodzSA2tgC
+  category: journal
+  source: scholar
+- title: Synthesis of bulk quasicrystals by spark plasma sintering
+  authors: E Fleury, JH Lee, SH Kim, GS Song, JS Kim, WT Kim, DH Kim
+  venue: MRS Online Proceedings Library (OPL) 643, K2. 1, 2000
+  year: 2000
+  citations: 7
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:bhJ1oIUJCLAC
+  category: conference
+  source: scholar
+- title: 'Interim analysis of the MMRF CoMMpass study: comprehensive characterization
+    of multiple myeloma patients at diagnosis reveals distinct molecular subtypes
+    and clinical outcomes'
+  authors: J Keats, G Speyer, A Christofferson, K Stephenson, A Kurdoglu, M Russell,
+    ...
+  venue: Clinical Lymphoma, Myeloma and Leukemia 15, e44-e45, 2015
+  year: 2015
+  citations: 6
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:jNgKDyCeWUUC
+  category: journal
+  source: scholar
+- title: 'Effects of low level laser therapy (LLLT) on pressured human osteoblasts:
+    A histomorphologic and quantitative study'
+  authors: SJ Pyo, WW Song, IR Kim, BS Park, CH Kim, SS Kim, IK Chung, YD Kim
+  venue: Laser Physics 22 (3), 620-625, 2012
+  year: 2012
+  citations: 6
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:TVVOD-8mrpwC
+  category: journal
+  source: scholar
+- title: Backbone NMR assignments of DFP-inhibited mature subtilisin E
+  authors: YJ Chen, KP Wu, S Kim, L Falzon, M Inouye, J Baum
+  venue: Biomolecular NMR assignments 2 (2), 131-133, 2008
+  year: 2008
+  citations: 6
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:W39HOuXoCrcC
+  category: journal
+  source: scholar
+- title: Germline copy number polymorphisms involving larger than 100 kb are uncommon
+    in normal subjects
+  authors: W Liu, B Chang, T Li, L Dimitrov, S Kim, JW Kim, AR Turner, DA Meyers,
+    ...
+  venue: The Prostate 67 (3), 227-233, 2007
+  year: 2007
+  citations: 6
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:ZjliF8eDLGgC
+  category: journal
+  source: scholar
+- title: Source/drain resistance modeling in bulk and ultra-thin body SOI MOSFETs
+  authors: SD Kim, J Yuan, JCS Woo
+  venue: Extended Abstracts of the Fifth International Workshop on Junction …, 2005
+  year: 2005
+  citations: 6
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:GYhD2SfYQcAC
+  category: conference
+  source: scholar
+- title: Corrected small-sample estimation of the Bayes error
+  authors: M Brun, D Sabbagh, S Kim, ER Dougherty
+  venue: Bioinformatics 19 (8), 944-951, 2003
+  year: 2003
+  citations: 6
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:-YNTLn4IHxkC
+  category: journal
+  source: scholar
+- title: Size dependence of the magnetic and electrical properties of the spin-valve
+    transistor
+  authors: S Kim, OMJ Van't Erve, R Vlutters, R Jansen, JC Lodder
+  venue: IEEE Transactions on Electron Devices 49 (5), 847-851, 2002
+  year: 2002
+  citations: 6
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:nYleseNfOU0C
+  category: journal
+  source: scholar
+- title: The Effect of Additive and Sintering Conditions in the Formation of ITO Powder
+    Obtained from Indium Nitrate and Tin Chloride
+  authors: SH Kim, K Do Kim, HT Kim
+  venue: JOURNAL-KOREAN INSTITUTE OF CHEMICAL ENGINEERS 40 (4), 411-414, 2002
+  year: 2002
+  citations: 6
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:WB40Tsl1JPUC
+  category: journal
+  source: scholar
+- title: Effects of ice cooling storage on chemical components in vegetable corn
+  authors: YK Son, SL Kim, JJ Hwang, SY Kim
+  venue: Korean Journal of Crop Science, 1997
+  year: 1997
+  citations: 6
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:9toEzW_COxgC
+  category: journal
+  source: scholar
+- title: Method of processing intelligent network service call with DTMF subscriber
+    signalling in electronic switching system for toll/tandem
+  authors: SM Hong, TI Kim, HH Lee, CK Lee, GB Choi, YS Kim, YB Kim, CS Kim
+  venue: US Patent 5,448,617, 1995
+  year: 1995
+  citations: 6
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:_1MZ8ZZtVv8C
+  category: patent
+  source: scholar
+- title: Characteristics of sisomicin fermentation supplemented with MgSO4 in stirred
+    and air lift fermentors
+  authors: CS Shin, SY Kim, JY Ju
+  venue: Biotechnology letters 16 (3), 251-256, 1994
+  year: 1994
+  citations: 6
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:FakEN0drtCoC
+  category: journal
+  source: scholar
+- title: Some factors affecting public spending on public higher education
+  authors: SH Kim, FW Price
+  venue: Peabody journal of education 54 (4), 256-261, 1977
+  year: 1977
+  citations: 6
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:pYJkGp2Z38kC
+  category: journal
+  source: scholar
+- title: 'Lymphoproliferative diseases of fowl: alteration in lactate dehydrogenase
+    isozymes associated with lymphoblastic leukemia (JM-V)'
+  authors: ML Adams, AJ Kenyon, ND Jones, NF Schmidt, SN Kim
+  venue: Journal of the National Cancer Institute 46 (1), 43-48, 1971
+  year: 1971
+  citations: 6
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:EBtiBlVVR50C
+  category: journal
+  source: scholar
+- title: Effects of dietary plant extracts on growth performance and intestinal microbiota
+    composition in weaned piglets
+  authors: S Lee, H Kim, R Guevarra, J Lee, V Marimuthu, D Kim, S Kim, J Baek, ...
+  venue: Journal of Animal Science 96, 489-489, 2018
+  year: 2018
+  citations: 5
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&pagesize=100&citation_for_view=QbMhThUAAAAJ:Tq6PwCF8DFoC
+  category: journal
+  source: scholar
+- title: Simulation and experimental demonstration of a large-scale HTS AC induction
+    furnace for practical design
+  authors: J Choi, SK Kim, S Kim, K Sim, M Park, IK Yu
+  venue: IEEE Transactions on Applied Superconductivity 26 (4), 1-4, 2016
+  year: 2016
+  citations: 5
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:f0_Ql8NWqegC
+  category: journal
+  source: scholar
+- title: 'Identification of Initiating Trunk Mutations and Distinct Molecular Subtypes:
+    An Interim Analysis of the Mmrf Commpass Study'
+  authors: JJ Keats, G Speyer, L Christophe, C Austin, K Stephenson, A Kurdoglu, ...
+  venue: Blood, The Journal of the American Society of Hematology 126 (23), 722-722,
+    2015
+  year: 2015
+  citations: 5
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:3kzLaU9x5V8C
+  category: journal
+  source: scholar
+- title: Initial experience with genomic profiling of heavily pretreated breast cancers
+  authors: ED Staren, D Braun, B Tan, D Gupta, S Kim, K Kramer, M Markman
+  venue: Annals of surgical oncology 21 (10), 3216-3222, 2014
+  year: 2014
+  citations: 5
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:2f4gIoE7JWgC
+  category: journal
+  source: scholar
+- title: Spatial Econometric Modeling of Land Use Change
+  authors: S Cho, S Kim, R Roberts
+  venue: The Oxford handbook of land economics, 1-29, 2014
+  year: 2014
+  citations: 5
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:qX8Uol8xobUC
+  category: journal
+  source: scholar
+- title: Characterization and comparison of the pathogenicity of viscerotropic velogenic
+    Newcastle disease virus isolates in Korea
+  authors: JH Kim, HW Sung, IH Kim, EK Lee, KS Choi, DJ King
+  venue: Korean Journal of Veterinary Research (대한수의학회지) 52 (4), 213-221, 2012
+  year: 2012
+  citations: 5
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:nELodgEtCAkC
+  category: journal
+  source: scholar
+- title: Handover method and apparatus in mobile network
+  authors: JS Bae, GC Sihn, TH Kim, YH Choi, SJ KIM, YN Han
+  venue: US Patent App. 12/233,885, 2009
+  year: 2009
+  citations: 5
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:R7VY-MyObHoC
+  category: patent
+  source: scholar
+- title: Trends in three-dimensional biochips
+  authors: S Ren
+  venue: Biochip Journal, 155-156, 2008
+  year: 2008
+  citations: 5
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:k7hKTsR0lQkC
+  category: journal
+  source: scholar
+- title: 'Stereotype threat and recommendations for overcoming it: A teaching case
+    study'
+  authors: RW Grossman, S Kim, L Tan, TE Ford
+  venue: National Center for Case Study Teaching in Science, 2008
+  year: 2008
+  citations: 5
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:3BY4JdKucRwC
+  category: journal
+  source: scholar
+- title: New clinical grading system for chronic GVHD predicts duration of systemic
+    immunosuppressive treatment and GVHD-specific and overall survival
+  authors: ST Kim, CW Jung, J Lee, JM Kwon, SY Oh, BB Park, HR Lee, HJ Kim, ...
+  venue: Bone marrow transplantation 39 (11), 711-716, 2007
+  year: 2007
+  citations: 5
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:cD5VUFgRq_UC
+  category: journal
+  source: scholar
+- title: Detecting protein dissimilarities in multiple alignments using Bayesian variable
+    selection
+  authors: S Kim, J Tsai, I Kagiampakis, P LiWang, M Vannucci
+  venue: Bioinformatics 23 (2), 245-246, 2007
+  year: 2007
+  citations: 5
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:MPsQPTIloacC
+  category: journal
+  source: scholar
+- title: Optimization and flavor quality of enzymatic hydrolysate from dark muscle
+    of skipjack
+  authors: HJ Jang, MC Kim, EM Jung, EC Shin, SH Lee, SJ Lee, SB Kim, YB Lee
+  venue: Journal of food science and nutrition 10 (1), 11-16, 2005
+  year: 2005
+  citations: 5
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:813dU0N5oHAC
+  category: journal
+  source: scholar
+- title: Cellular contexts from gene expression profile
+  authors: S Kim, ER Dougherty, J Whitmore, E Suh, M Bittner
+  venue: IEEE International Workshop on Genomic Signal Processing and Statistics,
+    2005
+  year: 2005
+  citations: 5
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:y8WI7XcMcUUC
+  category: conference
+  source: scholar
+- title: Lessons Learned from the Parents Matter! Program
+  authors: N Long, KS Miller, LC Jackson, GK Lindner, RG Hunt, AD Robinson, ...
+  venue: Journal of Child and Family Studies 13 (1), 101-112, 2004
+  year: 2004
+  citations: 5
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:eneGHNKr9GoC
+  category: journal
+  source: scholar
+- title: A bone substitute using particulate dentin and plaster of Paris
+  authors: SG Kim
+  venue: Hosp Dent (Tokyo) 15, 101-5, 2003
+  year: 2003
+  citations: 5
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:KTDIBVVWKcsC
+  category: journal
+  source: scholar
+- title: Treatment of acid mine drainage water using wasted sludge of seafood processing
+    factory and starfish
+  authors: KH Kim, IY Lee, BJ Choi, SM Lee, SH Kim
+  venue: JOURNAL-KOREAN SOCIETY OF ENVIRONMENTAL ENGINEERS 24 (3), 489-498, 2002
+  year: 2002
+  citations: 5
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:CDHg5-CjkwQC
+  category: journal
+  source: scholar
+- title: Empirical Verification of Soil-Structure Interaction Provisions in Building
+    Codes
+  authors: JP Stewart, S Kim
+  venue: Geotechnical Earthquake Engineering and Soil Dynamics III, 1259-1270, 1998
+  year: 1998
+  citations: 5
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:9SafLKaDokMC
+  category: journal
+  source: scholar
+- title: Nonassociation of estrogen receptor genotypes with bone mineral density and
+    bone markers in Korean premenopausal women
+  authors: KO Han, IG Moon, JT Choi, SW Kim, HK Yoon, HK Min, IK Han
+  venue: JOURNAL OF BONE AND MINERAL RESEARCH 12, T617-T617, 1997
+  year: 1997
+  citations: 5
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:pVaQg2WjEq8C
+  category: journal
+  source: scholar
+- title: Retardation of the onset time for signal dropout arising from wear debris
+    using diamond-like carbon overcoats on the VCR head
+  authors: JW Lee, SH Kim, YS Park, MN Shinn, DH Kang, SY Yoon, DS Kim, ...
+  venue: IEEE transactions on magnetics 33 (1), 826-835, 1997
+  year: 1997
+  citations: 5
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:o-BkXwqkDWwC
+  category: journal
+  source: scholar
+- title: Polyethylene glycol-poly (l-lysine) copolymers as a novel DNA delivery vector
+  authors: YH Choi, F Liu, JS Kim, JS Park, SW Kim
+  venue: Pharm. Res. 13, S388, 1996
+  year: 1996
+  citations: 5
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:9VGdZOWur-cC
+  category: journal
+  source: scholar
+- title: 'Verbal abstraction and culture: An exploratory study with proverbs'
+  authors: SP Kim, G Siomopoulos, RJ Cohen
+  venue: Psychological Reports 41 (3), 967-972, 1977
+  year: 1977
+  citations: 5
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:F7Xni_RzakoC
+  category: journal
+  source: scholar
+- title: 'P4‐008: Mapre2 as a novel Alzheimer''s disease target gene from gwas of
+    CSF amyloid beta 1‐42, tau and hyperphosphorylated tau in the ADNI cohort'
+  authors: S Kim, K Nho, SL Risacher, L Shen, LM Shaw, JQ Trojanowski, ...
+  venue: Alzheimer's & Dementia 11 (7S_Part_16), P767-P768, 2015
+  year: 2015
+  citations: 4
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:3UZIUOyMp-oC
+  category: journal
+  source: scholar
+- title: 'Angiosarcomas of the bilateral breast and heart: which one is the primary
+    site?'
+  authors: EK Kim, IS Park, BS Sohn, JE Kim, DH Lee, SW Kim, C Suh
+  venue: The Korean journal of internal medicine 27 (2), 224, 2012
+  year: 2012
+  citations: 4
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:rsonszA0L0oC
+  category: journal
+  source: scholar
+- title: Unique profile of ordered arrangements of repetitive elements in the C57BL/6J
+    mouse genome implicating their functional roles
+  authors: YK Lee, KH Lee, SG Kim, R Melhem, CS Moon, S Liu, DG Greenhalgh, ...
+  venue: PLoS One 7 (4), e35156, 2012
+  year: 2012
+  citations: 4
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:j0RdM1BHQ4IC
+  category: journal
+  source: scholar
+- title: Data synthesis and tool development for exploring imaging genomic patterns
+  authors: S Kim, L Shen, AJ Saykin, JD West
+  venue: 2009 IEEE Symposium on Computational Intelligence in Bioinformatics and …,
+    2009
+  year: 2009
+  citations: 4
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:QztqenF860wC
+  category: conference
+  source: scholar
+- title: The comparison of the relaxant effects of propofol, thiopental, ketamine,
+    and etomidate on isolated rat uterine smooth muscle
+  authors: SS Eun, TH An, KT Jung, JD Jung, KY So, BS Yu, KJ Lim, SH Kim, HY Lee,
+    ...
+  venue: Korean J Anesthesiol 55 (6), 2008
+  year: 2008
+  citations: 4
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:A6GHRkxdifwC
+  category: journal
+  source: scholar
+- title: Conservation of unfavorable sequence motifs that contribute to the chemokine
+    quaternary state
+  authors: I Kagiampakis, H Jin, S Kim, M Vannucci, PJ LiWang, J Tsai
+  venue: Biochemistry 47 (40), 10637-10648, 2008
+  year: 2008
+  citations: 4
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:2--08GF19OoC
+  category: journal
+  source: scholar
+- title: A new method to determine effective lateral doping abruptness and spreading-resistance
+    components in nanoscale MOSFETs
+  authors: SD Kim, S Narasimha, K Rim
+  venue: IEEE transactions on electron devices 55 (4), 1035-1041, 2008
+  year: 2008
+  citations: 4
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:zUh0mCWsJvQC
+  category: journal
+  source: scholar
+- title: Bayesian variable selection in clustering via Dirichlet process mixture models
+  authors: S Kim
+  venue: Texas A&M University, 2007
+  year: 2007
+  citations: 4
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:JOEQm0p8Z6AC
+  category: journal
+  source: scholar
+- title: Identification of therapeutic targets in angiosarcoma
+  authors: V Ravi, S Kim, D Dim, D Hicks, C Aggarwal, G Hostetter, RT Cheney, ...
+  venue: Journal of Clinical Oncology 25 (18_suppl), 10030-10030, 2007
+  year: 2007
+  citations: 4
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:YiXZnN5otT4C
+  category: journal
+  source: scholar
+- title: One-step synthesis and characterization of single Au microballs through self-organization
+  authors: J Noh, SH Kim, LP Lee, SI Woo
+  venue: Materials Letters 61 (16), 3334-3337, 2007
+  year: 2007
+  citations: 4
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:QZOZydDVAK4C
+  category: journal
+  source: scholar
+- title: X-ray micro-imaging of flows in opaque conduits
+  authors: SJ Lee, GB Kim, S Kim, YM Kim, HS Yoon
+  venue: Journal of visualization 10 (1), 29-32, 2007
+  year: 2007
+  citations: 4
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:yEy_8OVJS4wC
+  category: journal
+  source: scholar
+- title: Continuous and Semi-Continuous Operations of Chemical-Looping Combustion
+    in an Annular Fluidized Bed Reactor with Solids Circulation
+  authors: SR Son, SD Kim, JK Lee
+  venue: ''
+  year: 2007
+  citations: 4
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:LV-BNkUSvHgC
+  category: journal
+  source: scholar
+- title: Influence of rf waves on interchange modes in HANBIT mirror plasmas
+  authors: H Jhang, SS Kim, SG Lee, JG Bak, BH Park
+  venue: Nuclear fusion 45 (9), 1109-1119, 2005
+  year: 2005
+  citations: 4
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:tyLsJsxwm-IC
+  category: journal
+  source: scholar
+- title: Clinical evaluation of tissue biopsy for children with neck mass; a single
+    center study
+  authors: YS YOUN, HW YOON, SY KIM, JY SUL, CJ SONG, JM KIM, KD PARK
+  venue: Korean Journal of Pediatrics, 839-845, 2005
+  year: 2005
+  citations: 4
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:ekEWUDyHhGUC
+  category: journal
+  source: scholar
+- title: The Effect of Reaction Conditions on Particle Size and Size Distribution
+    in the Synthesis of SiO₂ Nanoparticles from W/O Microemulsion Method
+  authors: SH Kim, GD Kim, GY Song, HT Kim
+  venue: Korean Chemical Engineering Research 41 (1), 75-78, 2003
+  year: 2003
+  citations: 4
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:MFzUy-nefQEC
+  category: journal
+  source: scholar
+- title: 소성굴패각분말과 황토의 동시 사용에 의한 적조생물의 응집
+  authors: 김성재
+  venue: 한국수산학회지 36 (6), 716-722, 2003
+  year: 2003
+  citations: 4
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:oF1zY_Ffme8C
+  category: journal
+  source: scholar
+- title: Polarized Raman spectroscopic studies of syndiotactic polypropylene
+  authors: J Jin, H Lim, SS Kim, K Song
+  venue: POLYMER-KOREA 26 (6), 745-751, 2002
+  year: 2002
+  citations: 4
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:KJzUgciPZu0C
+  category: journal
+  source: scholar
+- title: Adenovirus-mediated gene transfer to rabbit renal glomeruli via percutaneous
+    arterial catheterization
+  authors: SH Rha, SE Kim, BH Park, TH Hwang, HR Bae, WS An, SI Jung, KH Kim
+  venue: Journal of the American Society of Nephrology 13, 128A-128A, 2002
+  year: 2002
+  citations: 4
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:rl_pDxgcFBgC
+  category: journal
+  source: scholar
+- title: Furnace with combustion air-cooled draft inducer fan
+  authors: SH Kim, CO Howerton Jr, JW Huffaker
+  venue: US Patent 6,382,203, 2002
+  year: 2002
+  citations: 4
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:DwjEEbtpRbkC
+  category: patent
+  source: scholar
+- title: Evaluation of GlucoDrTM blood glucose testing system
+  authors: CY Park, MS Ryu, JT Woo, SW Kim, JW Kim, YS Kim
+  venue: Clinical Diabetes 3, 152-63, 2002
+  year: 2002
+  citations: 4
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:vhTOVVB_n94C
+  category: journal
+  source: scholar
+- title: Ultrasonic effect on aggregation and agglomeration in crystallization of
+    cerium carbonate in semi-batch reactor
+  authors: J Kim, S Kim, H Yoon, J Lee, D Shin, M Chung, W Kim
+  venue: 15th International Symposium on Industrial Crystallization, 215-220, 2002
+  year: 2002
+  citations: 4
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:ojwIPZ3Q_M0C
+  category: conference
+  source: scholar
+- title: Fracture mode for self-fragmentation of carbon contaminated icosahedral Al-Cu-Fe
+    quasicrystalline phase
+  authors: GS Song, SH Kim, WT Kim, DH Kim
+  venue: Journal of materials science letters 20 (14), 1281-1284, 2001
+  year: 2001
+  citations: 4
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:xkMX9uk3x34C
+  category: journal
+  source: scholar
+- title: Cerebrovascular complications in autosomal dominant polycystic kidney disease
+    (ADPKD)
+  authors: JG LEE, C Ahn, DY HWANG, YH HWANG, KW KIM, SJ LEE, KY NA, ...
+  venue: Korean Journal of Medicine, 75-82, 2000
+  year: 2000
+  citations: 4
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:CAwbAsgz3jcC
+  category: journal
+  source: scholar
+- title: Effects of dietary mulberry leaf powder on gastrointestinal function of rat
+  authors: HS Lee, SY Kim, WC Lee, SD Lee, JY Moon, KS Ryu
+  venue: JOURNAL-KOREAN SOCIETY OF FOOD SCIENCE AND NUTRITION 29 (5), 865-869, 2000
+  year: 2000
+  citations: 4
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:YCcYkCo-LYMC
+  category: journal
+  source: scholar
+- title: Preparation of polypropylene hollow fiber membrane via thermally-induced
+    phase separation and stretching process
+  authors: JH Kim, JB Ryu, K Song, SS Kim
+  venue: Polymer (Korea) 22 (5), 849-860, 1998
+  year: 1998
+  citations: 4
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:hV1lSNenGuMC
+  category: journal
+  source: scholar
+- title: Crystallization and melting behaviors of syndiotactic polypropylene
+  authors: J Jin, J Ok, SS Kim, K Song
+  venue: Polymer (Korea) 22 (6), 1027-1034, 1998
+  year: 1998
+  citations: 4
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:LA4OTcbMHDQC
+  category: journal
+  source: scholar
+- title: An experimental phonetic study of the interrelationship between prosodic
+    phrase and syntactic structure
+  authors: C Seong, S Kim
+  venue: Proc. Eurospeech 1997, 755-758, 1997
+  year: 1997
+  citations: 4
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:JQn67qBCkSQC
+  category: journal
+  source: scholar
+- title: PoS (Lattice 2007) 178
+  authors: P de Forcrand, S Kim, O Philipsen
+  venue: arXiv preprint arXiv:0711.0262, 0
+  year: null
+  citations: 4
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:SFtoB3UwRZEC
+  category: preprint
+  source: scholar
+- title: Contextualization of drug-mediator relations using evidence networks
+  authors: HJ Tran, G Speyer, J Kiefer, S Kim
+  venue: BMC bioinformatics 18 (Suppl 7), 252, 2017
+  year: 2017
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:xOHbTNoAsSUC
+  category: journal
+  source: scholar
+- title: Template-based intervention in Boolean network models of biological systems
+  authors: MP Verdicchio, S Kim
+  venue: EURASIP Journal on Bioinformatics and Systems Biology 2014 (1), 11, 2014
+  year: 2014
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:FQGnEMhQE8MC
+  category: journal
+  source: scholar
+- title: Learning contextual gene set interaction networks of cancer with condition
+    specificity
+  authors: S Jung, M Verdicchio, J Kiefer, DV Hoff, M Berens, M Bittner, S Kim
+  venue: BMC Genomics 14 (1), 110, 2013
+  year: 2013
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:Said4mMTsmcC
+  category: journal
+  source: scholar
+- title: Development and utilization of``Plate Changer''system for neutrino interaction
+    locations in OPERA emulsion target
+  authors: J Yoshida, A Ariga, T Ban, K Hoshino, K Ishiguro, M Kazuyama, SH Kim, ...
+  venue: Journal of Instrumentation 8 (02), P02009-P02009, 2013
+  year: 2013
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:sruhrGb4OIAC
+  category: journal
+  source: scholar
+- title: Performance of p-bulk microstrip sensors under 60Co γ irradiation at rates
+    expected at the HL-LHC
+  authors: Y Takahashi, K Hara, S Kim, Y Ikegami, Y Takubo, S Terada, Y Unno, ...
+  venue: 'Nuclear Instruments and Methods in Physics Research Section A: Accelerators
+    …, 2013'
+  year: 2013
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:zJ9_mGRecVUC
+  category: journal
+  source: scholar
+- title: Takeover velocity in a gas-solid fluidized bed with binary solids
+  authors: DY Kim, Y Lee, JK Lee, SD Kim, DH Lee
+  venue: ''
+  year: 2013
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:hmQtdMacGSAC
+  category: journal
+  source: scholar
+- title: 'Flexible Electronics: Materials and Designs for Wirelessly Powered Implantable
+    Light‐Emitting Systems (Small 18/2012)'
+  authors: RH Kim, H Tao, T Kim, Y Zhang, S Kim, B Panilaitis, M Yang, DH Kim, ...
+  venue: Small 8 (18), 2770-2770, 2012
+  year: 2012
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:jrI7bprrqmYC
+  category: journal
+  source: scholar
+- title: Validating the Performance of Vehicle Classification Stations
+  authors: B Coifman, H Lee, S Kim
+  venue: ''
+  year: 2012
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:9uvUmQZnaecC
+  category: journal
+  source: scholar
+- title: Examination of bioconcentration of a new algicide, thiazolidinedione derivative
+    (TD49) to marine organisms
+  authors: JJ Shin, SW Kim, H Cho, SJ Kim
+  venue: Korean Society for Biotechnology and Bioengineering Journal 27 (2), 2012
+  year: 2012
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:m_NTrjBWJjQC
+  category: journal
+  source: scholar
+- title: Asynchronous 2‐Phase Protocol Based on Ternary Encoding for On‐Chip Interconnect
+  authors: MH Oh, S Kim
+  venue: ETRI Journal 33 (5), 822-825, 2011
+  year: 2011
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:iLA_OlcwMCQC
+  category: journal
+  source: scholar
+- title: Preliminary approach of real‐time monitoring in vitro matrix mineralization
+    based on surface plasmon resonance detection
+  authors: SA Kim, S Das, H Lee, J Kim, YM Song, IS Kim, KM Byun, SJ Hwang, ...
+  venue: Biotechnology and bioengineering 108 (6), 1473-1478, 2011
+  year: 2011
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:YSgvKD4x8dUC
+  category: journal
+  source: scholar
+- title: 'A phase I/II study of cisplatin and radiation in combination with sorafenib
+    in cervical cancer: Evaluation of biomarkers'
+  authors: CA Townsley, M Milosevic, MA Haider, H Mackay, I Yeung, S Kim, ...
+  venue: Journal of Clinical Oncology 29 (15_suppl), 5037-5037, 2011
+  year: 2011
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:vh2Rdlne_-4C
+  category: journal
+  source: scholar
+- title: In vivo arterial blood T2 measurement with arterial spin labeling at 9.4
+    Tesla
+  authors: Y Meng, A Vazquez, SG Kim
+  venue: Proc. Intl. Soc. Mag. Reson. Med 19, 372, 2011
+  year: 2011
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:FiuuTv-_1XAC
+  category: journal
+  source: scholar
+- title: Leaf proteome analysis of wheat-rye translocation lines
+  authors: AR Kim, AH Mostafa Kamal, YW Seo, CS Park, J Nam, SI Kim, JS Choi, ...
+  venue: Australian Journal of Crop Science 5 (12), 1670-1677, 2011
+  year: 2011
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:MXnlt8TmmlEC
+  category: journal
+  source: scholar
+- title: Suitability for Subgrade Material of Weathered Granite Soils in the Gansung
+    area of Gangwon-do
+  authors: JH Jeoung, J Yu, JM Kim, SH Kim, KS Lim
+  venue: The Journal of Engineering Geology 21 (3), 239-246, 2011
+  year: 2011
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:alQDt-lNFfsC
+  category: journal
+  source: scholar
+- title: Establishing criteria for a method to automatically detect the onset of parturition
+    and dystocia in breeding pigs
+  authors: WM Gutierrez, DG Kim, DH Kim, S Kim, SJ Le, BW Kim, JT Hong, BK Yu, ...
+  venue: Faculty of Agriculture, Kyushu University 56 (1), 57-61, 2011
+  year: 2011
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:nKPy-z2a6tsC
+  category: journal
+  source: scholar
+- title: Interaction with objects inside a media space
+  authors: SC Kim, BK Han, JY Yang, DS Kwon
+  venue: ACM SIGGRAPH ASIA 2010 Posters, 1-1, 2010
+  year: 2010
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:0m9iHBJCm-UC
+  category: journal
+  source: scholar
+- title: Staging atherosclerosis using ultrasound, strain and photoacoustic imaging
+  authors: IM Graf, S Kim, S Emelianov
+  venue: 2010 IEEE International Ultrasonics Symposium, 2131-2134, 2010
+  year: 2010
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:lCrAKun4T_oC
+  category: conference
+  source: scholar
+- title: 7-DOF redundant manipulator control using quaternion feedback based on virtual
+    spring-damper hypothesis
+  authors: SK Kim, JH Bae, Y Oh, D Kim
+  venue: The Abstracts of the international conference on advanced mechatronics …,
+    2010
+  year: 2010
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:pd13xYLNQIYC
+  category: conference
+  source: scholar
+- title: Reduction of Boolean network basins of attraction reveals intervention targets
+  authors: MP Verdicchio, S Kim
+  venue: tech. rep., Arizona State University (Tempe, AZ, 2010), 2010
+  year: 2010
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:HDalfDz31moC
+  category: journal
+  source: scholar
+- title: Visual exploration of genetic association with voxel-based imaging phenotypes
+    in an mci/ad study
+  authors: S Kim, L Shen, AJ Saykin, JD West
+  venue: 2009 Annual International Conference of the IEEE Engineering in Medicine
+    and …, 2009
+  year: 2009
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:hWeLi2ksGOIC
+  category: conference
+  source: scholar
+- title: In-silico conditioning of microRNA to identify potential biomarkers from
+    serum for pancreatic cancer
+  authors: S Nasser, GJ Weiss, AR Ranade, S Kim
+  venue: 2009 IEEE International Workshop on Genomic Signal Processing and Statistics
+    …, 2009
+  year: 2009
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:8KMbq9BiMFwC
+  category: conference
+  source: scholar
+- title: Magnetic properties of Mn doped GaN grown using single GaN precursor via
+    molecular beam epitaxy
+  authors: 김도진
+  venue: Journal of the Korean Physical Society, 633-636, 2009
+  year: 2009
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:pRHNIDbvxQoC
+  category: journal
+  source: scholar
+- title: YCF and YAP gene expressions in yeast cells after irradiation combined with
+    mercury treatment
+  authors: SH Kim, JK Kim
+  venue: International Journal of Radiation Research 6 (4), 161-166, 2009
+  year: 2009
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:AOQEL1ifQdMC
+  category: journal
+  source: scholar
+- title: Determination of optimum LASER welding parameters and the development of
+    a LASER welding technique to enhance the lateral impact strength of a spacer grid
+    assembly for a PWR …
+  authors: KN Song, SS Kim
+  venue: Materials Science Forum 580, 147-150, 2008
+  year: 2008
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:6dVLdreaYdkC
+  category: journal
+  source: scholar
+- title: The fast skeletal muscle myosin light chain is differentially expressed in
+    smooth muscle cells of OVA-challenged mouse trachea
+  authors: HY Kim, TY Rhim, MH Ahn, PO Yoon, SH Kim, SH Lee, CS Park
+  venue: Molecules and Cells 25 (1), 78-85, 2008
+  year: 2008
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:l0Ye9Vd5hjsC
+  category: journal
+  source: scholar
+- title: Evaluation of discharge capacity with various vertical drain core types
+  authors: EC Shin, Z Nazarova, KY Cho, SH Kim, JK Kang
+  venue: 'Geosynthetics in Civil and Environmental Engineering: Geosynthetics Asia
+    …, 2008'
+  year: 2008
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:nrqKGYZW0YEC
+  category: journal
+  source: scholar
+- title: Expression of laccase in transgenic tobacco chloroplasts
+  authors: BH Yoo, JM Lim, JW Woo, DW Choi, SH Kim, KS Choi, JR Liu, SM Ko
+  venue: Journal of Plant Biotechnology 35 (1), 2008
+  year: 2008
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:Adx97SSUuIkC
+  category: journal
+  source: scholar
+- title: Learning Context-Specific Gene Regulatory Networks via In-Silico Conditioning
+  authors: S Kim, I Roy, S Raghavan, ER Dougherty, M Bittner
+  venue: 2007 IEEE International Workshop on Genomic Signal Processing and Statistics
+    …, 2007
+  year: 2007
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:X8BjL4xH9TEC
+  category: conference
+  source: scholar
+- title: Isolation and characterization of an alcohol fermentation strain from anaerobic
+    acid fermentor to treat food wastes
+  authors: JK Kim, GH Han, JC Yoo, CN Seong, SJ Kim, SW Kim
+  venue: Korean Journal of Biotechnology and Bioengineering 21 (6), 2006
+  year: 2006
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:6hgEng39vBcC
+  category: journal
+  source: scholar
+- title: 'Nonclassical nanoscale CMOS: Performance projections, design optimization,
+    and physical modeling'
+  authors: SH Kim
+  venue: Dissertation Abstracts International 68 (01), 2006
+  year: 2006
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:mdmWrDv8LO8C
+  category: journal
+  source: scholar
+- title: Parallel computation and visualization tools for codetermination analysis
+    of multivariate gene expression relations
+  authors: EB Suh, ER Dougherty, S Kim, ML Bittner, Y Chen, DE Russ, RL Martino
+  venue: Computational and Statistical Approaches to Genomics, 297-310, 2006
+  year: 2006
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:iw8yXCQF3REC
+  category: journal
+  source: scholar
+- title: Optimization of recessed and elevated silicide source/drain contact structure
+    using physical compact resistance modeling and simulation in ultra-thin body SOI
+    MOSFETs
+  authors: SD Kim, JB Johnson, J Yuan, JCS Woo
+  venue: Simulation of Semiconductor Processes and Devices 2004, 247-250, 2004
+  year: 2004
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:y_pMfTysaVsC
+  category: journal
+  source: scholar
+- title: B-11 NMR study of ferromagnetic CaB6 single crystals
+  authors: BJ Mean, KH Lee, KH Kang, KH Han, SH Kim, M Lee, JS Rhee, BK Cho, ...
+  venue: 한국물리학회 45 (1), 2004
+  year: 2004
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:OyMj96Su8QcC
+  category: journal
+  source: scholar
+- title: Lessons from the collapsed bridge in Sindong interchange
+  authors: K Han, S Kim, Y Kang
+  venue: 2004 Pacific Structural Proceedings Steel Conference. Long Beach California,
+    2-6, 2004
+  year: 2004
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:Rfv4fJgFW-wC
+  category: conference
+  source: scholar
+- title: Plasma transport and confinement studies in Hanbit mirror device
+  authors: JY Kim, SG Lee, SS Kim, WH Ko, JG Park, BH Park, HJHG Na, NS Yoon, ...
+  venue: Fusion science and technology 43 (1T), 157-161, 2003
+  year: 2003
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:qJDnPhz04FIC
+  category: journal
+  source: scholar
+- title: Analysis of existing spray penetration models for dimethyl ether spray
+  authors: SC Kim, JS Hwang, JS Ha, SY No
+  venue: Proc. Int. Conf. Liquid Atomization and Spray Systems, Sorrento, Italy, 2-20,
+    2003
+  year: 2003
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:CjY55yDKIp4C
+  category: journal
+  source: scholar
+- title: A novel robust TiN/AHO/TiN capacitor and CoSi/sub 2/cell pad structure for
+    70nm stand-alone and embedded DRAM technology and beyond
+  authors: JM Park, YS Hwang, DS Hwang, HK Hwang, SH Lee, GY Kim, MY Jeong, ...
+  venue: Digest. International Electron Devices Meeting,, 823-826, 2002
+  year: 2002
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:p5HwKdjowVoC
+  category: journal
+  source: scholar
+- title: Experimental analysis on the influences of support condition and shape in
+    fuel fretting wear
+  authors: JW Ha, HK Kim, YH Lee, KN Song, SS Kim
+  venue: Proceedings of the KNS autumn meeting, 12-12, 2002
+  year: 2002
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:EOr8ft1xfekC
+  category: conference
+  source: scholar
+- title: Computational and Statistical Approaches to Genomics, chapter 13
+  authors: E Suh, E Dougherty, S Kim, ML Bittner, Y Chen, DE Russ, R Martino
+  venue: Kluwer Academic Publishers, 2002
+  year: 2002
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:GjmUYGBApFMC
+  category: journal
+  source: scholar
+- title: Characteristics of Deposited Carbon on the Batch Reactor Wall from the Pyrolysis
+    of Waste Lubricating Oil
+  authors: KM Kim, YS Kim, SU Jeong, SH Kim
+  venue: JOURNAL OF KOREAN INDUSTRIAL AND ENGINEERING CHEMISTRY 13 (6), 583-587, 2002
+  year: 2002
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:ZVHEQNY-BMYC
+  category: journal
+  source: scholar
+- title: Time series inference from clustering
+  authors: ER Dougherty, J Barrera, M Brun, S Kim, RM Cesar, Y Chen, ML Bittner, ...
+  venue: 'Microarrays: Optical Technologies and Informatics 4266, 222-227, 2001'
+  year: 2001
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:Ab2RJfL8IIoC
+  category: journal
+  source: scholar
+- title: Process for hot-dip aluminum coated stainless steel
+  authors: JH Jun, JH Jun, SB Kim, KP Ryu
+  venue: RIST Journal of R & D(South Korea) 15 (2), 210-217, 2001
+  year: 2001
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:AA0X8fE1wMwC
+  category: journal
+  source: scholar
+- title: The development of cone mediated electroretinographic (ERG) responses in
+    infants
+  authors: RM Hansen, B Asefzadeh, S Kim, AB Fulton
+  venue: INVESTIGATIVE OPHTHALMOLOGY & VISUAL SCIENCE 41 (4), S499-S499, 2000
+  year: 2000
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:p9fk1XroOEAC
+  category: journal
+  source: scholar
+- title: 'A Cognitive Structure for a Knowledge-Based System: Implementation and Interpretation'
+  authors: SR Kim, Y Joo, KH Ryu
+  venue: Journal of Electrical Engineering and Information Science 3 (5), 563-572,
+    1998
+  year: 1998
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:eG121mKNZw4C
+  category: journal
+  source: scholar
+- title: Effects of transferrin on the modulation of cytokine production on mouse
+    spleen cells
+  authors: SY Ryu, KS Jeong, SJ Park, BG Mheen, HY Son, WK Yoon, SW Cho, ...
+  venue: In Vivo (Athens, Greece) 12 (2), 187-194, 1998
+  year: 1998
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:yUAl9CNOvfsC
+  category: journal
+  source: scholar
+- title: Measurement of the Thermal Conductivity of SiO~ 2 Thin Films
+  authors: BR Park, DJ Seong, JC Kim, SW Kim, SH Hahn
+  venue: KOREAN APPLIED PHYSICS 10, 530-535, 1997
+  year: 1997
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:Ns6UuSwySMwC
+  category: journal
+  source: scholar
+- title: Longevity, genes, and aging from the perspective of a yeast
+  authors: SM Jazwinski, PA Kirchman, S Kim, JC Jiang, S Shama, JG Delamatre, ...
+  venue: Molecular Biology Of The Cell 7, 40-40, 1996
+  year: 1996
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:Z2pNflN8LBoC
+  category: journal
+  source: scholar
+- title: Plasma fluctuation diagnostics via maximum entropy spectral estimation
+  authors: SJ Levinson, SB Kim, T Koh, EJ Powers
+  venue: Review of Scientific Instruments 59 (8), 1754-1756, 1988
+  year: 1988
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:f0J-wGb7OGEC
+  category: journal
+  source: scholar
+- title: Survey and improvement of commercial tissue culture laboratory in Cheju-do,
+    Korea
+  authors: KC Han, JS Lee, SH Kim
+  venue: Subtropical Agriculture-Cheju National University (Korea Republic) 5, 1988
+  year: 1988
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:JEU6oiEA7sAC
+  category: journal
+  source: scholar
+- title: Regulation of galactocerebroside and sulfatide synthesis by hormones in chick
+    neural cultures
+  authors: Y Kanamoto, H Karashima, SU Kim, Y Eto
+  venue: Brain research 371 (1), 201-203, 1986
+  year: 1986
+  citations: 3
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:y29KoApzZ-IC
+  category: journal
+  source: scholar
+- title: 'Genetic risk prediction of late‐onset Alzheimer’s disease based on tissue‐specific
+    transcriptomic analysis and polygenic risk scores: genetics/genetic factors of
+    Alzheimer''s …'
+  authors: SH Jung, K Nho, D Kim, HH Won, ...
+  venue: Alzheimer's & Dementia 16, e045184, 2020
+  year: 2020
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=100&pagesize=100&citation_for_view=QbMhThUAAAAJ:OaYnd1Wg4r4C
+  category: journal
+  source: scholar
+- title: Probing glioblastoma and its microenvironment using single-nucleus and single-cell
+    sequencing
+  authors: S Peng, S Rath, C Vuong, S Bollam, J Eschbacher, X Dong, S Mehta, ...
+  venue: 2019 IEEE International Conference on Bioinformatics and Biomedicine (BIBM
+    …, 2019
+  year: 2019
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:lkXGRsyyZpIC
+  category: conference
+  source: scholar
+- title: A network-based framework for mining high-level imaging genetic associations
+  authors: H Liang, X Meng, F Chen, Q Zhang, J Yan, X Yao, S Kim, L Wang, W Feng,
+    ...
+  venue: Imaging Genetics, 119-134, 2018
+  year: 2018
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:OOJWeWuky3oC
+  category: journal
+  source: scholar
+- title: Investigation of IV characteristics and heat generation of multiply connected
+    HTS conductors in parallel
+  authors: HC Park, MH Sohn
+  venue: 한국초전도. 저온논문지, 20-23, 2012
+  year: 2012
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:F-xlHSKp9OAC
+  category: journal
+  source: scholar
+- title: A randomized, phase III trial comparing BuCy and BuFlu as a myeloablative
+    conditioning regimen
+  authors: S Kim, J Lee, Y Joo, H Kim, H Ryoo, MK Kim, G Lee, J Lee, W Lee, ...
+  venue: Journal of Clinical Oncology 29 (15_suppl), 6524-6524, 2011
+  year: 2011
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:2Iba0VxyYlgC
+  category: journal
+  source: scholar
+- title: 'Final results: A phase I study of sorafenib and palliative radiation in
+    patients with malignancy in the thorax, abdomen, or pelvis'
+  authors: AM Brade, SW Kim, C Chung, JF Wan, B Southwood, N Chaudary, ...
+  venue: Journal of Clinical Oncology 29 (15_suppl), e13602-e13602, 2011
+  year: 2011
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:llBGHQzrJdwC
+  category: journal
+  source: scholar
+- title: '412 BMS-754807, an oral dual IGF-1R/insulin receptor (IR) inhibitor: initial
+    results from a Phase 1 dose-and schedule-finding study in combination with carboplatin/paclitaxel
+    …'
+  authors: QS Chu, SW Kim, PM Ellis, L Mileshkin, RH de Boer, JS Park, T Pellas, ...
+  venue: European Journal of Cancer Supplements 8 (7), 131, 2010
+  year: 2010
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:RXVP-JhfB5kC
+  category: journal
+  source: scholar
+- title: Current status of RENO experiment
+  authors: SB Kim
+  venue: Proceedings of the 35th International Conference of High Energy Physics …,
+    2010
+  year: 2010
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:nnY02KzVmVkC
+  category: conference
+  source: scholar
+- title: 'O3‐03‐01: Genome‐wide association study of CSF biomarkers amyloid beta 1‐42,
+    tau and tau phosphorylated at threonine 181 in the ADNI cohort'
+  authors: S Kim, S Swaminathan, L Shen, SL Risacher, K Nho, T Foroud, LM Shaw, ...
+  venue: Alzheimer's & Dementia 6, S129-S129, 2010
+  year: 2010
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:WG7MjnXvp4AC
+  category: journal
+  source: scholar
+- title: Enhanced quantum effects in an ultra-small Coulomb blockaded device operating
+    at room-temperature
+  authors: SJ Shin, CS Jeong, BJ Park, TK Yoon, JJ Lee, SJ Kim, JB Choi, ...
+  venue: arXiv preprint arXiv:1001.3724, 2010
+  year: 2010
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:q_vMMCE4O8gC
+  category: preprint
+  source: scholar
+- title: Characterization, detection and identification of transgenic chili pepper
+    harboring coat protein gene that enhances resistance to cucumber mosaic virus
+  authors: SG Seo, JS Kim, SB Jeon, MR Shin, SW Kang, GP Lee, JS Hong, ...
+  venue: Journal of Plant Biotechnology 36 (4), 384, 2009
+  year: 2009
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:6E0fcZS8y88C
+  category: journal
+  source: scholar
+- title: 'An Infrared View of Clusters of Galaxies: CLEVL'
+  authors: MG Lee, HM Lee, M Im, HS Hwang, N Hwang, S Lim, JC Lee, SJ Kim, ...
+  venue: AKARI, a Light to Illuminate the Misty Universe 418, 241, 2009
+  year: 2009
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:a4skFGTkkiIC
+  category: journal
+  source: scholar
+- title: Fabrication and test results of 2 T conduction cooled HTS magnet
+  authors: S Kim, MH Sohn, K Sim, HM Kim, KC Seong, YK Kwon, HY Park, BY Eom
+  venue: 'Physica C: Superconductivity 469 (15-20), 1799-1803, 2009'
+  year: 2009
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:55PA2MXuzTQC
+  category: journal
+  source: scholar
+- title: Display pixel-based synthetic aperture focusing method for intravascular
+    ultrasound imaging
+  authors: S Kim, SR Aglyamov, SY Emelianov
+  venue: 2009 Annual International Conference of the IEEE Engineering in Medicine
+    and …, 2009
+  year: 2009
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:Ml5El5xykBAC
+  category: conference
+  source: scholar
+- title: Prognostic impact of response to second-line chemotherapy on overall survival
+    of patients with advanced gastric cancer
+  authors: S Kim, M Hwang, Y Park, S Park, Y Kim, K Ryu, J Lee, Y Park, N Kim, ...
+  venue: Journal of Clinical Oncology 27 (15_suppl), e15551-e15551, 2009
+  year: 2009
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:x-_NBa9fqs4C
+  category: journal
+  source: scholar
+- title: Effect of tramadol on bispectral index during anesthesia with desflurane
+  authors: SH Kim, KY So, CD Chung, BS Yoo, KJ Lim, TH An, HY Lee, SJ Lee, ...
+  venue: Korean Journal of Anesthesiology 56 (4), 375-380, 2009
+  year: 2009
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:xwbZAOYLWcMC
+  category: journal
+  source: scholar
+- title: '938 LOCALIZATION OF PROSTATE CANCER: A PROSPECTIVE INTRA-PATIENT COMPARISON
+    STUDY OF MR IMAGING, FLUORINE 18-FLUORODEOXYGLUCOSE PET/CT AND CARBON 11-ACETATE
+    PET/CT'
+  authors: KS Han, KS Cho, JY Joung, HK Seo, J Chung, SK Kim, TS Kim, WS Park, ...
+  venue: European Urology Supplements 8 (4), 355, 2009
+  year: 2009
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:8ETf1LOvnQIC
+  category: journal
+  source: scholar
+- title: 'Changes in arterial oxygen tension with evoked stimulation in the rat somato-sensory
+    cortex: implication for quantitative fMRI'
+  authors: AL Vazquez, M Fukuda, SG Kim
+  venue: Proc 17th Annual Meeting, ISMRM, Hawaii, USA, 217, 2009
+  year: 2009
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:anavzfEqy_oC
+  category: journal
+  source: scholar
+- title: Effects of dietary green tea on meat quality and physico-chemical properties
+    of broiler during cold storage
+  authors: JY Jeong, GD Kim, EY Jung, YH Hwang, SH Kim, KH Kang, YH Choi, ...
+  venue: ''
+  year: 2009
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:jv8D7fDxOUYC
+  category: journal
+  source: scholar
+- title: Threshold logic gene regulatory model-Prediction of dorsal-ventral patterning
+    and hardware-based simulation of drosophila
+  authors: T Gowda, S Leshner, S Vrudhula, S Kim
+  venue: BIODEVICES 2008-1st International Conference on Biomedical Electronics and
+    …, 2008
+  year: 2008
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:LYXvS-XQInoC
+  category: conference
+  source: scholar
+- title: White electroluminescence from bicarbazyl-containing conjugated polymers
+    as single-emitting component
+  authors: IN Kang, YB Kim, SH Lim, MC Chung, SY Oh, SR Kim, JH Lee
+  venue: Bulletin of the Korean chemical society 29 (1), 135-138, 2008
+  year: 2008
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:Q7cX_DQK2FYC
+  category: journal
+  source: scholar
+- title: 'Riding the light rails: Analysis of user satisfaction and personal, temporal,
+    and environmental factors'
+  authors: S Kim, GF Ulfarsson
+  venue: Transportation Research Board 87th Annual MeetingTransportation Research
+    Board, 2008
+  year: 2008
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:Y6CJVL3wPMsC
+  category: journal
+  source: scholar
+- title: 'NMR assignment of S836: A de novo protein from a designed superfamily'
+  authors: A Go, S Kim, M Hecht, J Baum
+  venue: Biomolecular NMR assignments 1 (2), 213-215, 2007
+  year: 2007
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:M0H0spDXisgC
+  category: journal
+  source: scholar
+- title: Asynchronous functional coupling for low power sensor network processors
+  authors: D Shang, C Shin, P Wang, F Xia, A Koelmans, M Oh, S Kim, A Yakovlev
+  venue: International Workshop on Power and Timing Modeling, Optimization and …,
+    2007
+  year: 2007
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:4-vT4aEABaQC
+  category: conference
+  source: scholar
+- title: A Novel DRAM Cell Transistor Featuring a Partially-insulated Bulk FinFET
+    (Pi-FinFET) with a pad-Polysilicon Side Contacts (PSC)
+  authors: SY Han, JM Park, SO Sohn, JB Lee, KS Chae, CH Jeon, JS Park, SD Kim, ...
+  venue: 2007 IEEE Symposium on VLSI Technology, 166-167, 2007
+  year: 2007
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:NPXGMAJaBc0C
+  category: conference
+  source: scholar
+- title: Nationwide seroprevalence of Newcastle disease for recent 5 years in Korea
+  authors: HJ Jang, BY Jung, ST Kim, KB Kwon, SM Rho, CK Park
+  venue: Korean Journal of Veterinary Public Health 31 (3), 2007
+  year: 2007
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:HRCLwT0sGTgC
+  category: journal
+  source: scholar
+- title: Mining gene expression profiles with biological prior knowledge
+  authors: S Kim, Y Tak, L Tari
+  venue: 2006 IEEE/NLM Life Science Systems and Applications Workshop, 1-2, 2006
+  year: 2006
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:U5syKNRYhE4C
+  category: conference
+  source: scholar
+- title: Surface functionalized nanopore sensor for a fast label-free detection of
+    short double-stranded DNA
+  authors: YR Kim, AG Kim, IH Lee, K Kim, K Namkoong, S Kim, J Min
+  venue: ABSTRACTS OF PAPERS OF THE AMERICAN CHEMICAL SOCIETY 231, 2006
+  year: 2006
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:ZfvqWt1R8SAC
+  category: journal
+  source: scholar
+- title: Non-nuclear density gauge comparative study for qc/qa in hma construction
+  authors: Y Liao, S Sargand, S Kim
+  venue: 'Airfield and Highway Pavement: Meeting Today''s Challenges with Emerging
+    …, 2006'
+  year: 2006
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:C8OcyWjgLQcC
+  category: journal
+  source: scholar
+- title: Development of sustainable agricultural animation e-learning contents and
+    evaluation of its educational effects
+  authors: SY Park, SW Kim, BM Yu, MW Nam, HS Kim, HA Lee
+  venue: Journal of Agricultural Education and Human Resource Development 38 (2),
+    2006
+  year: 2006
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:agCwGMk3-KkC
+  category: journal
+  source: scholar
+- title: The Effect of Intensive Insulin Therapy on Pancreatic beta Cell Function
+    in Newly Diagnosed Type 2 Diabetic Patients
+  authors: S Chon, G Koh, S Oh, JT Woo
+  venue: Diabetes 54, A123, 2005
+  year: 2005
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:-7hz9Je1r5AC
+  category: journal
+  source: scholar
+- title: PTH/forskolin induces selective DNA binding to the osteopontin gene promoter
+    in the absence of 1, 25 (OH) 2D3 and suppresses the gene’s transcriptional output
+  authors: S Kim, NK Shevde, JW Pike
+  venue: J Bone Miner Res 20 (Suppl 1), S31, 2005
+  year: 2005
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:SjpY821HeKUC
+  category: journal
+  source: scholar
+- title: Use of isoquinoline derivatives for treating cancer and MAP kinase related
+    diseases
+  authors: DB Batt, G Bold, S Kim, TM Ramsey, ML Sabio
+  venue: 'Novartis AG: Switzerland, 2004'
+  year: 2004
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:5oqvLvXezWAC
+  category: journal
+  source: scholar
+- title: MRI-guided histological analysis of postmortem brain slices
+  authors: TS Kim, M Singh, N Ghugre, S Kim, C Zarow, HC Chui
+  venue: Proc. Intl. Soc. Mag. Res. Med 11, 2255, 2003
+  year: 2003
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:Lr53d1itU5MC
+  category: journal
+  source: scholar
+- title: Contractible Beat Pipe for Conduction Cooled Superconducting Magnets
+  authors: S Kim, S Jeong, HB Jin, K Sim
+  venue: Progress in Superconductivity and Cryogenics 5 (1), 76-80, 2003
+  year: 2003
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:PRxwKtMv80cC
+  category: journal
+  source: scholar
+- title: Detailed modeling of source/drain parasitics and their impact on MOSFETs
+    scaling
+  authors: SD Kim, JCS Woo
+  venue: Extended Abstracts of the Third International Workshop on Junction …, 2002
+  year: 2002
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:voRn8Q75vc8C
+  category: conference
+  source: scholar
+- title: Inhibitory effect of paeonol-11 on angiogenesis and tumor metastasis
+  authors: SA Kim, GY Song, SH Kim
+  venue: CANCER EPIDEMIOLOGY BIOMARKERS & PREVENTION 11 (10), 1207S-1208S, 2002
+  year: 2002
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:1zLmsI7SGKkC
+  category: journal
+  source: scholar
+- title: Polyomavirus interstitial nephritis in a patient with EBV-Negative B-Cell
+    posttransplantation lymphoproliferative disorder
+  authors: JE Oh, YJ Bang, C Ahn, MD Oh, DY Whang, KW Kim, JS Han, S Kim, ...
+  venue: Transplantation proceedings 33 (4), 2583-2587, 2001
+  year: 2001
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:8yrH-DhVrVYC
+  category: conference
+  source: scholar
+- title: Registration of Postmortem Brain Slices to Matching MR Slices within 3D Reference
+    MRI
+  authors: TS Kim, M Singh, N Ghugre, S Kim, C Zarow, HC Chui
+  venue: Int. Soc. Magn. Reson. Med 9, 814, 2001
+  year: 2001
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:ycRSVRsDm_UC
+  category: journal
+  source: scholar
+- title: Characteristics of boron and arsenic ultra-shallow junction using laser annealing
+    with pre-amorphization implantation
+  authors: CM Park
+  venue: Extended abstracts of the... Conference on Solid State Devices and Materials
+    …, 2000
+  year: 2000
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:GuUNX9Xf5vwC
+  category: conference
+  source: scholar
+- title: Multiresolution filter design
+  authors: ER Dougherty, J Barrera, G Mozelle, S Kim, M Brun
+  venue: Nonlinear Image Processing XI 3961, 12-21, 2000
+  year: 2000
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:n0yAh_twS0EC
+  category: journal
+  source: scholar
+- title: Insulin and dexamethasone regulate lipogenesis in human adipose tissue in
+    vitro
+  authors: Y Wang, S Kim, N Moustaid-Moussa
+  venue: OBESITY RESEARCH 8, O49-O49, 2000
+  year: 2000
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:EQrQbpuULvoC
+  category: journal
+  source: scholar
+- title: A Study on Reaction Characteristics for NOx Reduction in Flue Gas Denitrification
+    using Plasma
+  authors: HC Baek, DH Shin, JK Woo, SG Kim, DC Kim, YS Park
+  venue: JOURNAL-KOREAN SOCIETY OF ENVIRONMENTAL ENGINEERS 22 (12), 2247-2254, 2000
+  year: 2000
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:Z5nd7rOUOioC
+  category: journal
+  source: scholar
+- title: Analysis of belief and practice levels of family physicians concerning primary
+    care
+  authors: SH Kim, CH Ho, YS Seo, DH Kim, DH Shin
+  venue: Korean Journal of Family Medicine 20 (12), 1741-1751, 1999
+  year: 1999
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:_jJkj8ej-LMC
+  category: journal
+  source: scholar
+- title: 'Simplified morphological criteria of multiloculated cystic adnexal masses:
+    usefulness in the differentiation between tumorous and nontumorous conditions'
+  authors: CK Seong, SH Kim, HJ Won, JS Sim, KM Yeon
+  venue: Radiology 213, 219-219, 1999
+  year: 1999
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:9nIHM2J_mYcC
+  category: journal
+  source: scholar
+- title: Analysis of water quality model uncertainty in the Nakdong River
+  authors: KY Han, HS Choi, SH Kim
+  venue: Proceedings 28th IAHR Congress, 22-27, 1999
+  year: 1999
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:Ri4V2ZHMU0cC
+  category: conference
+  source: scholar
+- title: An experimental evaluation of the resonant ultrasonic spectroscopy method
+  authors: MC Remken, CM Fortunko, KW Hollman, S Kim
+  venue: 'Review of Progress in Quantitative Nondestructive Evaluation: Volume 17A
+    …, 1998'
+  year: 1998
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:evIWqJi0-BEC
+  category: journal
+  source: scholar
+- title: Structure and characteristics of EL device with PPV as emitting layer
+  authors: LS Park, KS Shin, SJ Kim, DS Shin
+  venue: POLYMER-KOREA 21 (4), 590-596, 1997
+  year: 1997
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:vR9F06f0vR0C
+  category: journal
+  source: scholar
+- title: Cause of death in diabetic subject
+  authors: BJ Kim, JT Woo, SW Kim, IM Yang, JW Kim, YS Kim, YK Choi
+  venue: 'J Kyung Hee Univ Med Cent 13: 358 65, 1997'
+  year: 1997
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:_KMF2lpQ3qEC
+  category: journal
+  source: scholar
+- title: Microstructural evolution in a rapidly solidified Al-4 mass% Fe droplet
+  authors: SG Kim, SH Shin, T Suzuki, T Umeda
+  venue: 'Materials Science and Engineering: A 181, 1156-1160, 1994'
+  year: 1994
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:NT5RFeFoITkC
+  category: journal
+  source: scholar
+- title: Compensation of Earth's magnetic field at KRISS nonmagnetic facilities
+  authors: BC Woo, CG Kim, KS Ryu, PG Park, CS Kim
+  venue: Conference Proceedings. 10th Anniversary. IMTC/94. Advanced Technologies
+    in …, 1994
+  year: 1994
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:um4xnIlGHCsC
+  category: conference
+  source: scholar
+- title: 'In vitro susceptibilities of Bacteroides fragilis group organisms: comparison
+    of the strains isolated in 1990 with 1991'
+  authors: KW Lee, YS Jung, OH Kwon, IH Chang, KJ Yoon, SJ Kim
+  venue: Korean Journal of Infectious Diseases 25 (1), 27-32, 1993
+  year: 1993
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:BC_zzxuak0QC
+  category: journal
+  source: scholar
+- title: Radiation hardness study of scintillating tile/fibers
+  authors: K Hara, H Hirade, T Iinuma, T Kaneko, S Kim, Y Miyamoto, I Nakano
+  venue: SDC-92-00186, 1992
+  year: 1992
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:VVcChpx8DlEC
+  category: journal
+  source: scholar
+- title: Study of MHD oscillations in TEXT using magnetic and soft x ray diagnostics
+  authors: SB Kim, TP Kochanski, JA Snipes
+  venue: Texas Univ., Austin (USA). Fusion Research Center, 1984
+  year: 1984
+  citations: 2
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:t02MBfyJvUkC
+  category: journal
+  source: scholar
+- title: Novel polygenic risk score approach with transcriptome‐based weighting for
+    genetic risk prediction of late‐onset Alzheimer’s disease
+  authors: SH Jung, K Nho, L Shen, D Kim, HH Won, ...
+  venue: Alzheimer's & Dementia 17, e053960, 2021
+  year: 2021
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:t94AjEOCUf4C
+  category: journal
+  source: scholar
+- title: 'Inhibitory effects of natural flavonoids such as eugenol and naringin on
+    granule cell dispersion: A potential therapeutic strategy against temporal lobe
+    epilepsy'
+  authors: JY Kwon, JM Lee, HS Ihm, S Kim, SR Kim
+  venue: Journal of the Neurological Sciences 381, 549-550, 2017
+  year: 2017
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:ZcQf2zIdBSUC
+  category: journal
+  source: scholar
+- title: 'Corrigendum: conversion discriminative analysis on mild cognitive impairment
+    using multiple cortical features from MR images'
+  authors: S Guo, C Lai, C Wu, G Cen, Alzheimer's Disease Neuroimaging Initiative
+  venue: Frontiers in Aging Neuroscience 9, 293, 2017
+  year: 2017
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:JZZMZVaDZ1EC
+  category: journal
+  source: scholar
+- title: 'Genetic findings using ADNI multimodal quantitative phenotypes: A 2016 update'
+  authors: X Yao, J Yan, M Ginda, K Börner, S Kim, K Nho
+  venue: 'London, UK: AAIC 17, 2017'
+  year: 2017
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:g-W-D0puG6oC
+  category: journal
+  source: scholar
+- title: Risk assessment of isofetamid with ADI and AOEL established through toxicity
+    evaluation
+  authors: AS You, JB Lee, JA Oh, CS Kim, Y Ihm
+  venue: Toxicology Letters 238 (2), S89-S90, 2015
+  year: 2015
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:IM7sn4MQU1QC
+  category: journal
+  source: scholar
+- title: 'O4–01–06: Targeted lipidomic pathway‐guided genetic association with Alzheimer''s
+    disease–relevant endophenotypes'
+  authors: S Kim, K Nho, L Shen, M Kling, X Han, H Zhu, P Sullivan, S Arnold, ...
+  venue: Alzheimer's & Dementia 9, P680-P681, 2013
+  year: 2013
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:uEoFbEP-FhMC
+  category: journal
+  source: scholar
+- title: 'P2‐024: Relationship between CSF and plasma proteomic data in the ADNI‐1
+    cohort'
+  authors: S Kim, S Swaminathan, K Ngo, S Risacher, L Shen, T Foroud, L Shaw, ...
+  venue: Alzheimer's & Dementia 8 (4S_Part_7), P271-P272, 2012
+  year: 2012
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:GbN0zEIzbs4C
+  category: journal
+  source: scholar
+- title: 'P3‐212: Hippocampal subfield atrophy in the Alzheimer''s Disease Neuroimaging
+    Initiative (ADNI) Cohort: Relationships to diagnosis and memory impairment'
+  authors: V Ramanan, L Shen, S Risacher, S Kim, M Boddu, J West, Y Wang, ...
+  venue: Alzheimer's & Dementia 8 (4S_Part_14), P533-P534, 2012
+  year: 2012
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:xopTLWpiRaAC
+  category: journal
+  source: scholar
+- title: Aligning xenograft models to glioblastoma (GB) patient tumors to assess chemovulnerability
+    of patients
+  authors: S Nasser, J Kiefer, B Armstrong, M Berens, S Kim
+  venue: Cancer Research 72 (8_Supplement), 4917-4917, 2012
+  year: 2012
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:o53RMNfXDgsC
+  category: journal
+  source: scholar
+- title: Mechanisms associated with insulin resistance in adenosine A1 receptor deficient
+    mice
+  authors: R Faulhaber-Walter, D Mizel, L Li, S Kim, J Zhang, M Chen, Y Huang, ...
+  venue: Diabetologie und Stoffwechsel 6 (04), P290, 2011
+  year: 2011
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:XKD4hAGUp1wC
+  category: journal
+  source: scholar
+- title: 'Understanding and overcoming difficulties with building mathematical models
+    in engineering: Using visualization to aid in optimization courses'
+  authors: R Kenney, N Uhan, JS Yi, S Kim, M Gopaladesikan, A Shamsul, A Hundia
+  venue: Research in Undergraduate Mathematics Education (RUME), Portland, OR, 2011
+  year: 2011
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:tKUxZL4PSE4C
+  category: journal
+  source: scholar
+- title: 'O3‐06‐01: Association analysis of candidate SNPs on hippocampal volume and
+    shape in mild cognitive impairment and older adults with cognitive complaints'
+  authors: L Shen, J Wang, S Kim, K McCullough, K Nho, S Swaminathan, JD West, ...
+  venue: Alzheimer's & Dementia 6, S137-S138, 2010
+  year: 2010
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:gHasLZxnWdMC
+  category: journal
+  source: scholar
+- title: RITUXIMAB PLUS CVP (CYCLOPHOSPHAMIDE, VINCRISTINE, AND PREDNISOLONE) COMBINATION
+    CHEMOTHERAPY IN ADVANCED STAGE MARGINAL ZONE B-CELL LYMPHOMA AS A FIRST-LINE THERAPY
+  authors: HJ Kang, BY Ryoo, CW Suh, WS Kim, SJ Kim, JS Kim, JJ Lee, DH Yang, ...
+  venue: Haematologica 95, 623-623, 2010
+  year: 2010
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:xYIXtmoiGbQC
+  category: journal
+  source: scholar
+- title: PHARMACOKINETIC (PK) ANALYSIS OF CO-ADMINISTRATION OF AXITINIB (AG-013736;
+    AG) AND COMMON CHEMOTHERAPY (CT) REGIMENS (PACLITAXEL/CARBOPLATIN [PAC/CARB];
+    PACLITAXEL [PAC …
+  authors: MA Tortorici, Y Chen, S Kim, J Tarazi, M Kozloff, RB Cohen, AJ Olszanski
+  venue: CLINICAL PHARMACOLOGY & THERAPEUTICS 87, S76-S76, 2010
+  year: 2010
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:HNmgbRXUNYAC
+  category: journal
+  source: scholar
+- title: Differentiation between glioblastomas, brain metastases and primary cerebral
+    lymphomas using diffusion and perfusion weighted imaging
+  authors: S Wang, S Kim, S Chawla, RL Wolf, D Knipp, A Vossough, DM O’Rourke, ...
+  venue: Proc ISMRM 4287, 2010
+  year: 2010
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:9YwWpf7WNxcC
+  category: journal
+  source: scholar
+- title: Chemical-looping steam methane reforming for hydrogen production in a circulating
+    fluidized bed reactor
+  authors: SD Kim, KS Go, YW Jeon, CS Park
+  venue: ''
+  year: 2010
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:ARrw9u8uXZ4C
+  category: journal
+  source: scholar
+- title: 'P1‐093: Volumetric, cortical thickness and grey matter density changes on
+    MRI over 12 months: Relationship to conversion status in the ADNI cohort'
+  authors: SL Risacher, AJ Saykin, L Shen, JD West, S Kim, BC McDonald, ...
+  venue: Alzheimer's & Dementia 5 (4S_Part_7), P200-P200, 2009
+  year: 2009
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:wbBznlL_LJgC
+  category: journal
+  source: scholar
+- title: 'Curbing Automobile Use on Short Trips for Sustainable Transportation: Analysis
+    of Personal, Household, Trip Purpose, and Neighborhood Characteristics of Short
+    Trips'
+  authors: S Kim, GF Ulfarsson
+  venue: Transportation Research Board 88th Annual MeetingTransportation Research
+    Board, 2009
+  year: 2009
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:a6UwSCtpZGAC
+  category: journal
+  source: scholar
+- title: Development of a LASER Welding Apparatus and a Method for an Inner-strap
+    welding of a Spacer Grid Assembly for a PWR Fuel Assembly
+  authors: KN Song, SS Kim, SB Lee, YW Kim
+  venue: Materials Science Forum 580, 507-510, 2008
+  year: 2008
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:ubdS_u6ZWmMC
+  category: journal
+  source: scholar
+- title: Enhanced Stress Proximity Technique with Recessed S/D to improve device performance
+    at 45nm and beyond
+  authors: SS Tan, S Fang, J Yuan, L Zhao, YM Lee, JJ Kim, R Robinson, J Yan, ...
+  venue: 2008 International Symposium on VLSI Technology, Systems and Applications
+    …, 2008
+  year: 2008
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:MTwtkfnnU3wC
+  category: conference
+  source: scholar
+- title: 'Insulin glulisine improves glycaemic control in type 2 diabetic patients
+    not optimally controlled with oral antidiabetic drugs: results of a randomised
+    controlled study'
+  authors: JT Woo, SW Kim, SH Baik, KH Yoon, R Kawamori, Y Iwamoto, ...
+  venue: Diabetologia 51, S400-S400, 2008
+  year: 2008
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:ubRYrD_BVX8C
+  category: journal
+  source: scholar
+- title: A study on I–V characteristics of conduction-cooled HTS coil
+  authors: MH Sohn, S Kim, KD Sim, CH Min, EY Lee, KC Seong, YK Kwon, HJ Kim
+  venue: 'Physica C: Superconductivity and its applications 463, 1276-1280, 2007'
+  year: 2007
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:ZXbibkKrGYcC
+  category: journal
+  source: scholar
+- title: Switch controlled source amplifier for low power mobile TFT-LCD driver IC
+  authors: JH Woo, JG Lee, KY Chung, WS Kang, SC Kim, GS Lee, IS Kang, BN Kim
+  venue: 2007 International Symposium on VLSI Design, Automation and Test (VLSI-DAT),
+    1-2, 2007
+  year: 2007
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:SHxqjqhNldoC
+  category: conference
+  source: scholar
+- title: Application of microarray-based comparative genomic hybridization on archival
+    tissues of cutaneous squamous cell carcinomas
+  authors: S Kim, B Nickoloff, JG Einspahr, A Prasad, R Krouse, DS Alberts, M Bittner
+  venue: JOURNAL OF INVESTIGATIVE DERMATOLOGY 127, S18-S18, 2007
+  year: 2007
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:G84SHqjjzKwC
+  category: journal
+  source: scholar
+- title: 'Gonadotropin-inhibitory hormone in seasonally breeding songbirds: form and
+    function'
+  authors: B GE, T Ubuka, YC Huang, J Jiang, S Kim, K Ukena, T Osugi
+  venue: JOURNAL OF ORNITHOLOGY 147 (5), 54-54, 2006
+  year: 2006
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:HoRspIuzbTgC
+  category: journal
+  source: scholar
+- title: 'TH‐D‐330A‐08: A New Arterial Input Free Method of Deconvolution in Functional
+    CT'
+  authors: S Kim, Y Cho, M Haider, M Milosevic, I Yeung
+  venue: Medical Physics 33 (6Part22), 2279-2279, 2006
+  year: 2006
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:do8DFZDfPTsC
+  category: journal
+  source: scholar
+- title: A novel V-band 90° hybrid using surface micromachining technology
+  authors: YH Chun, JY Moon, BS Ko, TJ Baek, SC Kim, BO Lim, JK Rhee, DH Shin
+  venue: Microwave & Optical Technology Letters 48 (4), 770, 2006
+  year: 2006
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:z6vEg-Mh_nMC
+  category: journal
+  source: scholar
+- title: Intense L-band Electron Linac for Industrial Applications
+  authors: B Park, SH Kim, SI Moon, JS Oh, SJ Park, MH Cho, W Namkung
+  venue: Proceedings of LINAC, 2006
+  year: 2006
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:_gPxc29tEJMC
+  category: conference
+  source: scholar
+- title: A Study on the Application of RFID to Container Terminals
+  authors: SS Kim, MS Lee, YS Song, KC Nam, KS Kwak
+  venue: International Journal of Navigation and Port Research 29 (9), 789-793, 2005
+  year: 2005
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:x9A1ZpdaKQcC
+  category: journal
+  source: scholar
+- title: A Comparative Analysis of Chromosome 13 Gene Expression and Copy Number Changes
+    in Multiple Myeloma Using Array-Based Methods
+  authors: AS Baker, TH Chung, TS Pidgeon, C Mancini, T Price-Troska, S Van Wier,
+    ...
+  venue: Blood, The Journal of the American Society of Hematology 106 (11), 1557-1557,
+    2005
+  year: 2005
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:cMFi1P4_O6YC
+  category: journal
+  source: scholar
+- title: Depositional studies of a charged spray application in an orchard
+  authors: GN Laryea, SC Kim, SY No
+  venue: Proc. of ICLASS, Sorrento, Italy, 2003, 2003
+  year: 2003
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:O7J2zOlnzGUC
+  category: journal
+  source: scholar
+- title: Depositional Studies of Electrostatic Pressure-Swirl Nozzle Used by an Orchard
+    Sprayer
+  authors: GN Laryea, SC Kim, SY No
+  venue: 한국액체미립화학회 학술강연회 논문집, 101-105, 2002
+  year: 2002
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:GpETU1yj6HgC
+  category: journal
+  source: scholar
+- title: Differential effects of angiotensin II type 2 (AT2) receptor antagonism on
+    adiposity in mice models of obesity
+  authors: MM Derfus, S Kim, R Joshi, P Wortman, N Moustaid-Moussa
+  venue: FASEB JOURNAL 16 (5), A1017-A1017, 2002
+  year: 2002
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:8AkuBA9DackC
+  category: journal
+  source: scholar
+- title: Finding robust linear expression-based classifiers
+  authors: S Kim, ER Dougherty, J Barrera, Y Chen, ML Bittner, JM Trent
+  venue: 'Microarrays: Optical Technologies and Informatics 4266, 207-212, 2001'
+  year: 2001
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:I_OEG5jR2MkC
+  category: journal
+  source: scholar
+- title: A Study of Partial Discharge Patterns On the Simulated Interface of Prefabricated
+    Joint for Ultra Power Cable
+  authors: JH Baek, JN Kim, DS Shin, CY Lee, CS Kim, DW Kim, WK Park
+  venue: Proceedings of the KIEE Conference, 1102-1104, 1999
+  year: 1999
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:lbtYPneG7pIC
+  category: conference
+  source: scholar
+- title: Fast run-length-based algorithm for one-dimensional flat opening
+  authors: S Kim, S Batman, ER Dougherty
+  venue: Parallel and Distributed Methods for Image Processing II 3452, 158-163, 1998
+  year: 1998
+  citations: 1
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:9J2MkEO4F58C
+  category: journal
+  source: scholar
+- title: Matrix Stiffening Induces a Pathogenic Qki-microrna-7-srsf1 Axis in Pulmonary
+    Arterial Endothelial Cells
+  authors: CJ Woodcock, N Hafeez, A Handen, Y Tang, L Estephan, G Speyer, ...
+  venue: Circulation 142 (Suppl_3), A14698-A14698, 2020
+  year: 2020
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:d2VX7PncdvMC
+  category: journal
+  source: scholar
+- title: ENDOTHELIAL FRATAXIN DEFICIENCY DRIVES NUCLEAR REPLICATION STRESS-INDUCED
+    SENESCENCE AND MITOCHONDRIAL DYSFUNCTION ACROSS MULTIPLE SUBTYPES OF PULMONARY
+    HYPERTENSION
+  authors: MK Culley, J Zhao, Y Tang, YY Tai, D Perk, V Negi, YC Lai, Q Yu, ...
+  venue: Journal of the American College of Cardiology 75 (11_Supplement_1), 3657-3657,
+    2020
+  year: 2020
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:N4kY0vRXlJsC
+  category: journal
+  source: scholar
+- title: 'Scube1: A Novel BMPR2-related Pathogenic Effector in Pulmonary Endothelium
+    and Potential Clinical Marker in Pulmonary Arterial Hypertension'
+  authors: W Sun, Y Tang, YY Tai, A Handen, S Kim, Y Zhang, MA Simon, A Watson, ...
+  venue: Circulation 140 (Suppl_1), A12285-A12285, 2019
+  year: 2019
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:Aw7CHH51onwC
+  category: journal
+  source: scholar
+- title: Hypoxia-Driven Long Noncoding RNA KMT2E-AS1 Modulates Histone Methylation
+    to Control Endothelial Metabolic Reprogramming and Pulmonary Hypertension
+  authors: Q Yu, YY Tai, Y Tang, J Zhao, V Negi, AL Handen, CG Corey, ...
+  venue: Circulation 140 (Suppl_1), A13074-A13074, 2019
+  year: 2019
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:0TIxd7kPrLIC
+  category: journal
+  source: scholar
+- title: Endothelial Frataxin Deficiency Drives DNA Damage Response and Senescence
+    in Pulmonary Hypertension
+  authors: MK Culley, J Zhao, Y Tang, YY Tai, D Perk, V Negi, YC Lai, Q Yu, ...
+  venue: Circulation 140 (Suppl_1), A13973-A13973, 2019
+  year: 2019
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:3d3FzQeC7AAC
+  category: journal
+  source: scholar
+- title: Probing glioblastoma and its microenvironment at single cell resolution
+  authors: S Peng, S Rath, S Bollam, J Eschbacher, S Mehta, N Sanai, M Berens, ...
+  venue: Cancer Research 79 (13_Supplement), 3757-3757, 2019
+  year: 2019
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:ylwGAGScTA8C
+  category: journal
+  source: scholar
+- title: MicroRNA 7 Regulates YAP/TAZ Signaling in Pulmonary Vascular Stiffness and
+    Pulmonary Hypertension
+  authors: CS Woodcock, N Hafeez, L Estephan, G Speyer, A Handen, S Kim, ...
+  venue: The FASEB Journal 33 (S1), 681.8-681.8, 2019
+  year: 2019
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:SclyRMC8WCsC
+  category: journal
+  source: scholar
+- title: Frataxin Deficiency Induces Endothelial Replication Stress and DNA Damage
+    to Promote Pulmonary Hypertension
+  authors: MK Culley, J Zhao, Y Tang, V Negi, Q Yu, YY Tai, A Handen, G Speyer, ...
+  venue: Circulation 138 (Suppl_1), A15256-A15256, 2018
+  year: 2018
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:UAT7Se9cM20C
+  category: journal
+  source: scholar
+- title: Role of IDH mutation status on molecular and spatial heterogeneity in glial
+    tumors across progression and recurrence
+  authors: ME Berens, JS Barnholtz-Sloan, M Rusu, J Graf, A Sood, S Cho, ...
+  venue: Cancer Research 78 (13_Supplement), 3039-3039, 2018
+  year: 2018
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:EGZoTx4rQjcC
+  category: journal
+  source: scholar
+- title: 'P2‐235: GENETIC FINDINGS USING ADNI MULTIMODAL QUANTITATIVE PHENOTYPES:
+    A 2018 UPDATE'
+  authors: X Yao, J Yan, AJ Saykin, L Shen, ...
+  venue: Alzheimer's & Dementia 14 (7S_Part_14), P760-P761, 2018
+  year: 2018
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:ULXQZeqA6HUC
+  category: journal
+  source: scholar
+- title: GPU-accelerated differential dependency network analysis
+  authors: G Speyer, J Rodriguez, T Bencomo, S Kim
+  venue: 2018 26th Euromicro International Conference on Parallel, Distributed and
+    …, 2018
+  year: 2018
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=200&pagesize=100&citation_for_view=QbMhThUAAAAJ:RSli3ok2IyYC
+  category: conference
+  source: scholar
+- title: 'Bootstrapped Sparse Canonical Correlation Analysis: Mining Stable Imaging
+    and Genetic Associations With Implicit Structure Learning'
+  authors: J Yan, L Du, S Kim, SL Risacher, H Huang, M Inlow, JH Moore, AJ Saykin,
+    ...
+  venue: Imaging Genetics, 101-117, 2018
+  year: 2018
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:oE4ZOE0UXuoC
+  category: journal
+  source: scholar
+- title: 'Abstract A32: Comprehensive analysis of molecular pathogenesis of multiple
+    myeloma by genetic ancestry'
+  authors: Z Manojlovic, A Christofferson, G Speyer, S Kim, W Liang, M Derome, ...
+  venue: Cancer Research 77 (22_Supplement), A32-A32, 2017
+  year: 2017
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:xI-gIvDUIWQC
+  category: journal
+  source: scholar
+- title: Computational Drug Repurposing Identifies Lgals8 and Nherf1 as Regulators
+    of Endothelial Metabolic Activation Relevant to Pulmonary Hypertension
+  authors: V Negi, G Speyer, A Handen, J Zhao, M Tai, Q Yu, Y Tang, D Kumar, ...
+  venue: Circulation 136 (suppl_1), A17636-A17636, 2017
+  year: 2017
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:UafKhcjq1rcC
+  category: journal
+  source: scholar
+- title: Novel target discovery for glioblastoma using chemical biology fingerprinting
+  authors: D Finlay, P Aza-Blanc, H Dhruv, A Eroshkin, C Hauser, J Kiefer, S Kim,
+    ...
+  venue: Cancer Research 77 (13_Supplement), 1142-1142, 2017
+  year: 2017
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:BTvHwo7jYKwC
+  category: journal
+  source: scholar
+- title: Synergistic drug combination prediction through drug differential dependency
+    network analysis
+  authors: S Kim, G Speyer, H Dhruv, J Kiefer, M Berens
+  venue: Cancer Research 77 (13_Supplement), 1083-1083, 2017
+  year: 2017
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:KiJZee6PqEgC
+  category: journal
+  source: scholar
+- title: '[F1–02–04]: INTEGRATING MULTI‐MODALITY IMAGING AND MULTI‐LAYER‐OMICS TO
+    ADVANCE THE SYSTEMS BIOLOGY OF ALZHEIMER''s DISEASE'
+  authors: AJ Saykin, K Nho, J Yan, KNH Nudelman, SL Risacher, S Kim, ...
+  venue: Alzheimer's & Dementia 13 (7S_Part_3), P175-P175, 2017
+  year: 2017
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:WAyyGvc_6yQC
+  category: journal
+  source: scholar
+- title: Targeting NEDD8 to uncover an exceptional responder molecular subtype in
+    glioblastoma
+  authors: LK Hartman, D Finlay, P Pan, S Kim, G Speyer, J Kiefer, H Dhruv, K Vuori,
+    ...
+  venue: Cancer Research 77 (13_Supplement), 1177-1177, 2017
+  year: 2017
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:GgQPJEA6sc0C
+  category: journal
+  source: scholar
+- title: P01. 11 New targets for glioblastoma revealed by chemical biology fingerprinting
+  authors: D Finlay, H Dhruv, C Hauser, J Kiefer, S Kim, T Long, S Peng, G Speyer,
+    ...
+  venue: Neuro-Oncology 19 (Suppl 3), iii25, 2017
+  year: 2017
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:SYYRur8I9EYC
+  category: journal
+  source: scholar
+- title: 액중 방전 성형의 실험 장치 개발 및 실험적 연구
+  authors: 우민아， 노학곤， 송우진， 강범수， 김정
+  venue: 한국자동차공학회논문집 25 (2), 236-241, 2017
+  year: 2017
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:zciia2iqZa8C
+  category: journal
+  source: scholar
+- title: GLIOBLASTOMA AND TUMORS OF NEURALCREST LINEAGE SHARE COMMON MOLECULAR FEATURES
+    DETERMINING VULNERABILITY TO TARGETED THERAPEUTICS
+  authors: G Speyer, J Kiefer, H Dhruv, A Roos, M Berens, S Kim
+  venue: NEURO-ONCOLOGY 18, 55-55, 2016
+  year: 2016
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:oXLy1CAYkfEC
+  category: journal
+  source: scholar
+- title: EXTH-54. TARGETING NEDD8 TO UNCOVER AN EXCEPTIONAL RESPONDER MOLECULAR SUBTYPE
+    IN GLIOBLASTOMA
+  authors: D Finlay, P Pan, S Kim, G Speyer, J Kiefer
+  venue: NEURO-ONCOLOGY, 2016
+  year: 2016
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:3yoqXrj-ZRoC
+  category: journal
+  source: scholar
+- title: Proliferation of endothelial progenitor cells by 11, 12-epoxyeicosatrienoic
+    acid in I/R injured rat
+  authors: S Kim, JK Chae, JL Young, YS Kim, SH Lee, SR Lee, KS Rhee, WH Kim, ...
+  venue: Atherosclerosis 252, e160, 2016
+  year: 2016
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:7Y4i2WlisssC
+  category: journal
+  source: scholar
+- title: 'VASCULAR BIOLOGY: ENDOTHELIUM AND SMOOTH MUSCLE CELLS. PROLIFERATION OF
+    ENDOTHELIAL PROGENITOR CELLS BY 11, 12-EPOXYEICOSATRIENOIC ACID IN I/R INJURED
+    RAT'
+  authors: S Kim, JK Chae, JL Young, YS Kim, SH Lee, SR Lee, KS Rhee, WH Kim, ...
+  venue: ATHEROSCLEROSIS 252, E160-E160, 2016
+  year: 2016
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:2UMLArHiw8IC
+  category: journal
+  source: scholar
+- title: Identifying differential dependency networks accounting for response to NEDD8-inhibitor
+    in large-scale cancer cell line data
+  authors: G Speyer, H Dhruv, J Kiefer, S Schreiber, P Clemons, ME Berens, S Kim
+  venue: Cancer Research 76 (14_Supplement), 1520-1520, 2016
+  year: 2016
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:HyF7lo3Xj8MC
+  category: journal
+  source: scholar
+- title: 'P3‐089: Influence of Parkinson’s Disease Candidate Genes On Lewy Body Pathology
+    in Autopsy‐Confirmed Alzheimer''s Disease Cases'
+  authors: S Kim, K Nho, L Shen, EE Franklin, JC Morris, NJ Cairns, AJ Saykin, ...
+  venue: Alzheimer's & Dementia 12, P854-P854, 2016
+  year: 2016
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:ZbMUw0vAr3cC
+  category: journal
+  source: scholar
+- title: 'F1‐02‐02: Genetic Influence on Levels of Targeted Metabolites Associated
+    with Alzheimer’s Disease'
+  authors: S Kim, JB Toledo, K Nho, SL Risacher, L Shen, JW Thompson, ...
+  venue: Alzheimer's & Dementia 12, P164-P165, 2016
+  year: 2016
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:itZzW3wHa-MC
+  category: journal
+  source: scholar
+- title: 'P2‐258: The Growth and Impact of ADNI Genetics Publications as Measured
+    by Science Mapping'
+  authors: X Yao, J Yan, M Ginda, K Börner, S Kim, K Nho, SL Risacher, TM Foroud,
+    ...
+  venue: Alzheimer's & Dementia 12, P725-P726, 2016
+  year: 2016
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:nid1xeRQKbAC
+  category: journal
+  source: scholar
+- title: 'GENO-13: NETWORK-BASED APPROACH AIDS IN THE DISCOVERY OF CONTEXT-SPECIFIC
+    DRUGGABLE TARGETS FOR TREATMENT OF GLIOBLASTOMA'
+  authors: H Dhruv, S Kim, J Kiefer, S Jung, D Emig-Agius, A Ivliev, D Finlay, ...
+  venue: Neuro-oncology 17 (Suppl 5), v94, 2015
+  year: 2015
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:FK6V5IJyLbEC
+  category: journal
+  source: scholar
+- title: ATPS-16 Identification of clinically relevant drugs for glioblastoma with
+    specific molecular signature using chemical biology fingerprinting
+  authors: H Dhruv, D Finlay, L Evers, S Peng, J Kiefer, S Kim, J Raizer, K Vouri,
+    ...
+  venue: Neuro-Oncology 17 (suppl_5), v21-v21, 2015
+  year: 2015
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:e_sMpdb_TP8C
+  category: journal
+  source: scholar
+- title: Identification of novel drugs for glioblastoma using chemical biology fingerprinting
+  authors: D Finlay, H Dhruv, L Evers, S Peng, J Kiefer, S Kim, J Raizer, M Berens,
+    ...
+  venue: Cancer Research 75 (15_Supplement), 4671-4671, 2015
+  year: 2015
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:j4q2y2WjfvkC
+  category: journal
+  source: scholar
+- title: 'P4‐002: Genome‐wide network‐based pathway analysis of CSF biomarker t‐tau
+    in the ADNI cohort'
+  authors: W Cong, X Meng, H Liang, Q Zhang, F Chen, W Feng, J Yan, S Kim, ...
+  venue: Alzheimer's & Dementia 11 (7S_Part_16), P765-P765, 2015
+  year: 2015
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:JGHneAF-0fwC
+  category: journal
+  source: scholar
+- title: 'O1‐04‐04: Effect of hypertension and antihypertensive medication on executive
+    function, brain atrophy, and white matter hyperintensities'
+  authors: SL Risacher, L Shen, JD West, Y Zheng, S Kim, K Nho, PK Crane, ...
+  venue: Alzheimer's & Dementia 11 (7S_Part_3), P133-P134, 2015
+  year: 2015
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:pUqErmooOQcC
+  category: journal
+  source: scholar
+- title: 'IC‐P‐034: Anticholinergic medication use in older adults is associated with
+    memory and hippocampal volume'
+  authors: SL Risacher, S Kim, K Nho, L Shen, PK Crane, PS Aisen, RC Petersen, ...
+  venue: Alzheimer's & Dementia 11 (7S_Part_1), P32-P32, 2015
+  year: 2015
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:RF0xQjZHUdQC
+  category: journal
+  source: scholar
+- title: 'O4‐05‐01: Gwas of longitudinal amyloid PET identifies IL1RAP as a new potential
+    Alzheimer''s disease target'
+  authors: VK Ramanan, SL Risacher, K Nho, S Kim, L Shen, TM Foroud, PS Aisen, ...
+  venue: Alzheimer's & Dementia 11 (7S_Part_6), P277-P278, 2015
+  year: 2015
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:_OTXX-Wi3XQC
+  category: journal
+  source: scholar
+- title: 'IC‐P‐037: Association of cerebral microhemorrhages with amyloid deposition
+    and hyperlipidemia'
+  authors: SL Risacher, S Kim, K Nho, CR Jack Jr, WJ Jagust, PS Aisen, ...
+  venue: Alzheimer's & Dementia 11 (7S_Part_1), P33-P34, 2015
+  year: 2015
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:G_IELPvjrCoC
+  category: journal
+  source: scholar
+- title: FASTKD2 is associated with memory and hippocampal structure in older adults
+  authors: M Weiner, VK Ramanan, K Nho, L Shen, SL Risacher, S Kim, ...
+  venue: ''
+  year: 2014
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:KyJZzqVIMyYC
+  category: journal
+  source: scholar
+- title: 'P4‐054: ASSOCIATION OF PLASMA LEPTIN/ADIPONECTIN RATIO IN MEN WITH CSF BIOMARKERS
+    IN THE ADNI‐1 COHORT'
+  authors: S Kim, SL Risacher, KT Nho, L Shen, L Shaw, JQ Trojanowski, M Weiner, ...
+  venue: Alzheimer's & Dementia 10, P801-P802, 2014
+  year: 2014
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:eGfiIJCUrdQC
+  category: journal
+  source: scholar
+- title: 'P4‐237: WHOLE GENE‐BASED ASSOCIATION OF BASELINE PLASMA HOMOCYSTEINE IN
+    THE ADNI‐1 COHORT'
+  authors: S Kim, S Kim, KT Nho, SL Risacher, P Rajagopalan, L Shen, LM Shaw, ...
+  venue: Alzheimer's & Dementia 10, P873-P874, 2014
+  year: 2014
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:NrzvQ6EKDOQC
+  category: journal
+  source: scholar
+- title: 'CONTEXT OF VULNERABILITY OF GBM: DESCRIPTIVE GENOMICS LEADING TO EMPIRIC
+    THERAPEUTICS'
+  authors: ME Berens, S Kim, J Kiefer, H Dhruv, K Vuori, B Findlay, C Hauser, ...
+  venue: Neuro-Oncology 16 (Suppl 3), iii34, 2014
+  year: 2014
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:3X-A39de6MsC
+  category: journal
+  source: scholar
+- title: MS93. P08
+  authors: S Park, K Kim, H Kim, K Rhee, B Kim, D Kim, M Park, H Kim, S Kim, B Han
+  venue: Acta Cryst 70, C1403, 2014
+  year: 2014
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:3E1w_Ke-ABcC
+  category: journal
+  source: scholar
+- title: 'Cancer pathways: Automatic extraction, representation, and reasoning in
+    the''big data''era'
+  authors: G Gonzalez, C Baral, J Kiefer, S Kim, J Ye
+  venue: Pacific Symposium on Biocomputing Co-Chairs, 80-83, 2014
+  year: 2014
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:C6EeOKz0XWYC
+  category: conference
+  source: scholar
+- title: IDENTIFYING DIFFERENT FUNCTIONAL MECHANISMS OF INVASION FROM MESENCHYMAL
+    AND PRONEURAL SUBTYPES OF GLIOBLASTOMA
+  authors: M Berens, S Jung, S Kim, J Kiefer, J Eschbacher, H Dhruv, K Vuori, ...
+  venue: NEURO-ONCOLOGY 15, 2-2, 2013
+  year: 2013
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:ynxdoazq3Z0C
+  category: journal
+  source: scholar
+- title: 'Abstract C223: Network-based approach aids in the discovery of context-specific
+    druggable targets for treatment of glioblastoma'
+  authors: HD Dhruv, S Kim, J Kiefer, D Emig-Agius, D Finlay, S Jung, K Vuori, ...
+  venue: Molecular Cancer Therapeutics 12 (11_Supplement), C223-C223, 2013
+  year: 2013
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:nLRSF6tREEYC
+  category: journal
+  source: scholar
+- title: Influence of Genetic Variation on Plasma Protein Levels in Older Adults Using
+    a Multi-Analyte Panel
+  authors: M Weiner, S Kim, S Swaminathan, M Inlow, SL Risacher, K Nho, L Shen, ...
+  venue: ''
+  year: 2013
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:vtr1SzzyOW0C
+  category: journal
+  source: scholar
+- title: 'P1–276: Gene‐based analyses of microglial activation on [11C] PBR28 PET
+    in older adults at risk for Alzheimer''s disease'
+  authors: S Swaminathan, K Nho, S Risacher, K Yoder, S Kim, L Shen, E Tallman, ...
+  venue: Alzheimer's & Dementia 9, P255-P255, 2013
+  year: 2013
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:XvcAUeIwkf4C
+  category: journal
+  source: scholar
+- title: 'O4–01–04: Predictors of memory performance in a large, stratified, random
+    population sample of older Americans: Clinical, demographic, lifestyle and genetic
+    factors'
+  authors: V Ramanan, K Nho, L Shen, S Risacher, S Kim, T Foroud, D Bennett, ...
+  venue: Alzheimer's & Dementia 9, P679-P680, 2013
+  year: 2013
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:HxozR8VtVQoC
+  category: journal
+  source: scholar
+- title: 'IC‐O1–03: Hippocampal transcriptome‐guided gene‐gene interaction of memory
+    phenotype in MCI and Alzheimer''s disease'
+  authors: J Yan, S Kim, K Nho, R Chen, S Risacher, J Moore, A Saykin, L Shen, ...
+  venue: Alzheimer's & Dementia 9, P4-P4, 2013
+  year: 2013
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:SU6e9ntvfWkC
+  category: journal
+  source: scholar
+- title: Refined molecular subtyping of GBM discovers both shared and unique therapeutic
+    targets
+  authors: D Emig, S Kim, L Lancasjore, Y Nikolsky, ME Berens, M Bessarabova
+  venue: Cancer Research 73 (8_Supplement), 2892-2892, 2013
+  year: 2013
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:Ofq9Y1OYfsIC
+  category: journal
+  source: scholar
+- title: High-throughput RNAi screening identifies a novel metastatic melanoma drug
+    target in the context of PTEN mutation
+  authors: H Yin, D Chow, C Sereduk, M Aziz, S Kim, KM Brown, JM Trent
+  venue: Cancer Research 73 (8_Supplement), 3151-3151, 2013
+  year: 2013
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:5hujeDNQ6k8C
+  category: journal
+  source: scholar
+- title: 'Abstract PR12: Identifying different functional mechanisms of invasion from
+    mesenchymal and proneural subtypes of glioblastoma'
+  authors: S Jung, S Kim, J Kiefer, ME Berens
+  venue: Cancer Research 73 (3_Supplement), PR12-PR12, 2013
+  year: 2013
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:JrHyAlJclj8C
+  category: journal
+  source: scholar
+- title: 'P4‐141: Common gene networks underlying memory impairment: A comparison
+    of pathway analysis methods in the Alzheimer''s Disease Neuroimaging Initiative
+    (ADNI) cohort'
+  authors: V Ramanan, S Kim, K Holohan, L Shen, K Ngo, S Risacher, T Foroud, ...
+  venue: Alzheimer's & Dementia 8 (4S_Part_19), P682-P683, 2012
+  year: 2012
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:d_k3CVBIescC
+  category: journal
+  source: scholar
+- title: 'P4‐335: Integrating whole‐exome sequencing and imaging genetics to identify
+    single‐nucleotide variants associated with rate of hippocampal neurodegeneration
+    in APOE‐ε3/ε3 males …'
+  authors: K Nho, J Corneveaux, S Kim, H Lin, S Risacher, L Shen, Y Liu, T Foroud,
+    ...
+  venue: Alzheimer's & Dementia 8 (4S_Part_21), S776-S776, 2012
+  year: 2012
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:7kAjYhXk_3QC
+  category: journal
+  source: scholar
+- title: 'O5‐03‐04: Genome‐wide association study of Alzheimer''s‐related brain MRI
+    traits identifies several loci influencing degeneration of the hippocampus'
+  authors: S Melville, J Buros, T Parrado, B Vardarajan, L Shen, S Risacher, ...
+  venue: Alzheimer's & Dementia 8 (4S_Part_20), P735-P736, 2012
+  year: 2012
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:ytZ533AGhe4C
+  category: journal
+  source: scholar
+- title: 'P4‐138: Pairwise gene‐protein association analysis on cerebrospinal fluid
+    proteomics in the ADNI‐1 cohort'
+  authors: S Kim, S Swaminathan, K Ngo, S Risacher, L Shen, T Foroud, L Shaw, ...
+  venue: Alzheimer's & Dementia 8 (4S_Part_19), P679-P681, 2012
+  year: 2012
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:EMRU8bHxl34C
+  category: journal
+  source: scholar
+- title: 'IC‐P‐069: Pairwise gene‐protein association analysis on CSF proteomics in
+    the ADNI‐1 cohort'
+  authors: S Kim, S Swaminathan, K Ngo, S Risacher, L Shen, T Foroud, L Shaw, ...
+  venue: Alzheimer's & Dementia 8 (4S_Part_1), P41-P42, 2012
+  year: 2012
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:r-CgzDBZQXkC
+  category: journal
+  source: scholar
+- title: Cytogenetic and somatic characterization of myeloma tumors from a multi-ethnic
+    cohort
+  authors: AS Baker, E Braggio, S Jacobus, J Keats, S Jung, D Larson, T Therneau,
+    ...
+  venue: Cancer Research 72 (8_Supplement), 5064-5064, 2012
+  year: 2012
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:ZvEuwjWbNn0C
+  category: journal
+  source: scholar
+- title: CEP215 interaction with pericentrin is critical for centrosome maturation
+    during mitosis
+  authors: S Kim, S Lee, K Rhee
+  venue: MOLECULAR BIOLOGY OF THE CELL 23, 2012
+  year: 2012
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:tyHR0zxBrtcC
+  category: journal
+  source: scholar
+- title: The Editorial Board is grateful to the reviewers listed below for their cooperation
+    in reviewing manuscripts for Plant Biotechnology Reports, vol. 6, 2012
+  authors: T Abiko, Y Aka-Kaçar, E Araki, JM Bae, KC Bansal, K Bashir, SH Bhoo, ...
+  venue: ''
+  year: 2012
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:sH45JOFeJi0C
+  category: journal
+  source: scholar
+- title: MicroRNA 328 is Associated with Non-Small Cell Lung Cancer (NSCLC) Brain
+    Metastasis and Mediates NSCLC Migration
+  authors: TC Ryken, S Arora, AE Ranade, S Nasser, S Sridhar, RL Korn, J Ross, ...
+  venue: JOURNAL OF NEUROSURGERY 115 (2), A406-A406, 2011
+  year: 2011
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:oR80Mb6WnL8C
+  category: journal
+  source: scholar
+- title: 'P4‐339: Influence of genetic variation on plasma proteomics in AD, MCI and
+    controls: Pairwise gene‐protein analysis in the ADNI‐1 cohort'
+  authors: S Kim, S Swaminathan, M Inlow, S Risacher, L Shen, T Foroud, L Shaw, ...
+  venue: Alzheimer's & Dementia 7, e29-e31, 2011
+  year: 2011
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:Ppj2Xfr9bsMC
+  category: journal
+  source: scholar
+- title: 'Invited lectures info: Abstracts'
+  authors: M Junkin, PK Wong, JW Kim, JTW Yeow, A Huang, YS Kim, SK Jha, ...
+  venue: 2011 6th IEEE International Conference on Nano/Micro Engineered and …, 2011
+  year: 2011
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:7do-YNGOvBQC
+  category: conference
+  source: scholar
+- title: Multiple sclerosis (PP-038)
+  authors: K Zenichiro, H Kataoka, K Shimano, N Seki, K Sugahara, T Sugita, ...
+  venue: International Immunology 22 (Suppl_1_Pt_1), i148-i155, 2010
+  year: 2010
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:IwdsrrWu39oC
+  category: journal
+  source: scholar
+- title: Lasers, Optics, and Optoelectronics
+  authors: Q Yang, X Jiang, X Guo, Y Chen, H Tu, Z Jiang, DL Marks, BS Ham, ...
+  venue: Appl. Phys. Lett 94 (10), 2009
+  year: 2009
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:qArLyaEVSjgC
+  category: journal
+  source: scholar
+- title: B-7-26 推論による携帯電話のためのプレゼンス自動生成手法 (B-7. 情報ネットワーク, 一般セッション)
+  authors: 松葉久嗣， 金順暎， 今田美幸， 川喜田佑介， 坂本仁明， 市川晴久
+  venue: 電子情報通信学会総合大会講演論文集 2009 (2), 170, 2009
+  year: 2009
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:KQgbacmbjjEC
+  category: journal
+  source: scholar
+- title: Parallel programming to identify cellular contexts
+  authors: W Tembe, S Zhang, S Raghavan, J Lowey, S Kim, E Suh
+  venue: 2008 IEEE International Workshop on Genomic Signal Processing and Statistics
+    …, 2008
+  year: 2008
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:00bzhYjBgKQC
+  category: conference
+  source: scholar
+- title: Human skin gene therapy can be used to deliver anti-hypertensive atrial natriuretic
+    peptide (ANP) in order to prevent blood pressure elevation in high-salt diet …
+  authors: JP Therrien, S Kim, A Terunuma, Y Qin, CL Tock, W Pfutzner, ...
+  venue: JOURNAL OF INVESTIGATIVE DERMATOLOGY 128, S121-S121, 2008
+  year: 2008
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:ebVesCmVcMYC
+  category: journal
+  source: scholar
+- title: 피토튜브 장착위치 선정을 위한 전진 비행하는 헬리콥터 유동장의 CFD 분석
+  authors: 조현구， 강영진， 김성현， 명노신， 조태환， 박영민
+  venue: 한국전산유체공학회 학술대회논문집, 256-261, 2008
+  year: 2008
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:KizN8eJdqwQC
+  category: journal
+  source: scholar
+- title: 완전 절제된 원발성 비소세포 폐암에서 Caspase-3 와 c-myc 단백의 발현과 임상 예후
+  authors: 조덕곤， 조규도， 강철웅， 조민섭， 유진영， 안명임， 김치홍， 심병용， ...
+  venue: 大韓胸部外科學會誌= The Korean journal of thoracic and cardiovascular …, 2008
+  year: 2008
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:FBOVTqBvwzsC
+  category: journal
+  source: scholar
+- title: '개의 뇌 조직로부터 추출한 대사물질의 절대농도 측정 및 평가: 500 MHz 고자장 핵자기공명분광법을 이용한 예비연구결과'
+  authors: 우동철， 방은정， 최치봉， 이성호， 김상수， 임향숙， 김휘율， 최보영
+  venue: Investigative Magnetic Resonance Imaging 12 (2), 100-106, 2008
+  year: 2008
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:pgaoOsgAAuQC
+  category: journal
+  source: scholar
+- title: 인체 뇌 대사물질에서의 In vitro 2D-COSY 와 2D-NOESY 스펙트럼 분석 평가
+  authors: 최보영， 우동철， 김상영， 최치봉， 이성임， 김은희， 홍관수， 전영호， ...
+  venue: 대한자기공명의과학회지 12, 8-19, 2008
+  year: 2008
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:OPsifEJHplEC
+  category: journal
+  source: scholar
+- title: Small RNA in Porphyromonas Gingivalis W83
+  authors: SH Kim
+  venue: Virginia Commonwealth University, 2008
+  year: 2008
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:xBGfnI2HyV0C
+  category: journal
+  source: scholar
+- title: The Ferromagnetisms of GaMnN Grown via Molecular Beam Epitaxy Using a Single
+    GaN Precursor
+  authors: CX Gao, FC Yu, CS PV, DJ Kim, HJ Kim, YE Ihm, CG Kim, CS Kim
+  venue: Proceedings of the Korean Magnestics Society Conference, 51.1-51.1, 2007
+  year: 2007
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:Z5_3Z2edd7YC
+  category: conference
+  source: scholar
+- title: A Comparative analysis of chromosome 13 gene expression and copy number changes
+    in multiple myeloma using array-based methods
+  authors: C Mancini, A Baker, TH Chung, R Schop, T Pidgeon, T Price-Troska, ...
+  venue: Cancer Research 66 (8_Supplement), 38-39, 2006
+  year: 2006
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:AmfT9Fphy6YC
+  category: journal
+  source: scholar
+- title: Identification of regions of genomic amplification and loss in multiple myeloma
+    using array-based comparative genomic hybridization
+  authors: AS Baker, C Mancini, TH Chung, R Schop, T Pidgeon, T Price-Troska, ...
+  venue: CANCER RESEARCH 66 (8), 2006
+  year: 2006
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:-ZWHNkF3eO0C
+  category: journal
+  source: scholar
+- title: 220 On-line tumor perfusion measurement with contrast enhanced cone beam
+    CT
+  authors: I Yeung, YB Cho, S Kim, S Zhao, M Haider, M Milosevic
+  venue: Radiotherapy and Oncology 78, S77-S78, 2006
+  year: 2006
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:SxD1i8c3e1cC
+  category: journal
+  source: scholar
+- title: Involvement of NEK7 on Spindle Pole Formation during Mitosis
+  authors: S Kim, K Lee, K Rhee
+  venue: MOLECULAR BIOLOGY OF THE CELL 17, 2006
+  year: 2006
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:33GvIkSIxpkC
+  category: journal
+  source: scholar
+- title: Expression of Nek2-interacting Protein (nip2) Was Correlated with the Proliferation
+    Activity of the In Vivo Tissues
+  authors: J Lee, S Kim, Y Jeong, K Rhee
+  venue: MOLECULAR BIOLOGY OF THE CELL 17, 2006
+  year: 2006
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:mPZ-AHP5RjMC
+  category: journal
+  source: scholar
+- title: Gene Expression Profiling of Hyperdiploid Multiple Reveal Complex Gene Dosage
+    Effects and an mRNA Translation/Protein Synthesis Signature
+  authors: WJ Chng, S Van Wier, G Ahmann, T Price-Troska, K Henderson, M Chesi, ...
+  venue: Blood, The Journal of the American Society of Hematology 106 (11), 1538-1538,
+    2005
+  year: 2005
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:jblQE3dAagYC
+  category: journal
+  source: scholar
+- title: Characterization of Diffusion Barriers for Gd-Si-Ge Films on Silicon Substrate
+  authors: S Kim, B Bethala, S Ghirlanda, S Bhansali
+  venue: ''
+  year: 2005
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:1UnqlbR-gpgC
+  category: journal
+  source: scholar
+- title: Adenosine as an inhibitory mediator in macula densa control of renin secretion
+  authors: S Kim, D Mizel, JP Briggs
+  venue: FASEB JOURNAL 19 (5), A1146-A1146, 2005
+  year: 2005
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:ValoOgxQCu0C
+  category: journal
+  source: scholar
+- title: Magnetotransport of Be-doped GaMnAs
+  authors: WS Im, TS Yoon, FC Yu, CX Gao, DJ Kim, HJ Kim, CS Kim, CO Kim
+  venue: Korean Journal of Materials Research 15 (1), 73-77, 2005
+  year: 2005
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:q75QO7pCGz0C
+  category: journal
+  source: scholar
+- title: Referees Used for the Special Issue of the Annals
+  authors: YP Aneja, R Batta, S Benati, O Berman, J Bhadury, TB Boffey, B Bozkaya,
+    ...
+  venue: Annals of Operations Research 136, 19, 2005
+  year: 2005
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:GnfBzVfXeqYC
+  category: journal
+  source: scholar
+- title: 'Machine Learning, Knowledge Discovery and Data Mining-An Algorithm to Learn
+    Causal Relations Between Genes from Steady State Data: Simulation and Its Application
+    to Melanoma …'
+  authors: X Zhang, C Baral, S Kim
+  venue: Lecture Notes in Computer Science 3581, 524-534, 2005
+  year: 2005
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:cT3ycOdf_ycC
+  category: journal
+  source: scholar
+- title: Integrated approach for computational systems biology
+  authors: S Kim, P Stafford, ML Bittner, EB Suh
+  venue: Genomic Signal Processing and Statistics, 409-449, 2005
+  year: 2005
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:MaysuDekk9sC
+  category: journal
+  source: scholar
+- title: Characterization of Waldenström Macroglobulinemia Subtypes using Global
+    Gene Expression Profiling
+  authors: TH Chung, S Kim, AS Baker, T Price-Troska, R Xu, I Ghobrial, PR Greipp,
+    ...
+  venue: Blood, The Journal of the American Society of Hematology 104 (11), 786-786,
+    2004
+  year: 2004
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:B7x27M1etvwC
+  category: journal
+  source: scholar
+- title: NIP2, a centriolar protein, is a novel substrate of Nek2 and might convey
+    mitotic control of Nek2 on centrosome
+  authors: Y Jeong, J Lee, S Kim, K Rhee
+  venue: MOLECULAR BIOLOGY OF THE CELL 15, 20A-21A, 2004
+  year: 2004
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:CIYkuR68ttkC
+  category: journal
+  source: scholar
+- title: Hybrid method for RF heating problem of mirror confinement machine
+  authors: BH Park, SS Kim, JH Yeom, KI You, JY Kim, M Kwon, HANBIT team
+  venue: AIP Conference Proceedings 694 (1), 491-494, 2003
+  year: 2003
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:xeU9uoHFJIAC
+  category: conference
+  source: scholar
+- title: Parallel computation for coefficients of determination in the context of
+    multivariate gene-expression analysis
+  authors: EB Suh, DE Russ, ER Dougherty, S Kim, ML Bittner, Y Chen, RL Martino
+  venue: Biocomputing, 17, 2003
+  year: 2003
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:mERG2dqBER4C
+  category: journal
+  source: scholar
+- title: Granulometric classifiers from small samples
+  authors: Y Balagurunathan, RF Hashimoto, S Kim, J Barrera, ER Dougherty
+  venue: 'Image Processing: Algorithms and Systems 4667, 100-107, 2002'
+  year: 2002
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:e8e8-oT7m8wC
+  category: journal
+  source: scholar
+- title: Effects of angiotensinogen (agt) gene inactivation and high fat diet on adipocyte
+    and lipid metabolism
+  authors: S Kim, F Massiera, R Joshi, B Anderson, M Derfus, M Teboul, G Ailhaud,
+    ...
+  venue: FASEB JOURNAL 16 (4), A604-A604, 2002
+  year: 2002
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:pE0JGSF8PBQC
+  category: journal
+  source: scholar
+- title: Ferromagnetism and Magnetotransport of GaMnN
+  authors: KH Kim, KJ Lee, DJ Kim, CS Kim, CG Kim, SH Yoo, HC Lee, HJ Kim, ...
+  venue: Proceedings of the Korean Magnestics Society Conference, 146-147, 2002
+  year: 2002
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:lavvHmF3ep0C
+  category: conference
+  source: scholar
+- title: Biphasic regulation of angiogenesis by a cofactor of aminoacyl-tRNA synthetase,
+    p43
+  authors: YG Ko, SG Park, JH Kim, SY Kim, H Park, KR Kim, KW Kim, S Kim
+  venue: MOLECULAR BIOLOGY OF THE CELL 12, 127A-127A, 2001
+  year: 2001
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:T5CU1zodnjUC
+  category: journal
+  source: scholar
+- title: 'Clustering algorithms: can anything be concluded?'
+  authors: E Dougherty, J Barrera, M Brun, S Kim, R Marcondes, Y Chen, M Bittner,
+    ...
+  venue: Nature Genetics 27 (4), 51-51, 2001
+  year: 2001
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:KAhDssNlFq0C
+  category: journal
+  source: scholar
+- title: Tar Formation Kinetics and Adsorption Characteristics of the Pyrolyzed Oil
+    from Waste Lubricating Oil
+  authors: YS Kim, YS Kim, SU Jeong, SH Kim, WL Yoon
+  venue: Journal of the Korean Industrial and Engineering Chemistry 12, 2001
+  year: 2001
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:US2H6OKW7_UC
+  category: journal
+  source: scholar
+- title: Automated analysis of multivariate nonlinear gene relations based on cDNA
+    microarray expression data
+  authors: S Kim, ER Dougherty, ML Bittner, Y Chen, K Sivakumar, PS Meltzer, ...
+  venue: Advances in Nucleic Acid and Protein Analyses, Manipulation, and Sequencing
+    …, 2000
+  year: 2000
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:sE9feoqt6_IC
+  category: journal
+  source: scholar
+- title: Nonlinear stochastic determination for gene expressions via cDNA microarrays
+  authors: ER Dougherty, S Kim, ML Bittner, Y Chen, K Sivakumar, P Meltzer, ...
+  venue: Nature Genetics 23 (3), 41-41, 1999
+  year: 1999
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:uaaMcXJslJcC
+  category: journal
+  source: scholar
+- title: Settling characteristics of natural loess particles in seawater
+  authors: 云国， 강특성
+  venue: J. Korean Fish. Soc 32 (6), 706-712, 1999
+  year: 1999
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:PILSg9yfwSEC
+  category: journal
+  source: scholar
+- title: 'Integra-Normalizer: A Method for Waveform Recognition: A Method for Waveform
+    Recognition'
+  authors: 金聖洙
+  venue: 전기학회논문지 47 (11), 2034-2036, 1998
+  year: 1998
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:zx_-0_LlROUC
+  category: journal
+  source: scholar
+- title: 'A Study on the Relationships between Molecular Structure and Antitumor Activity
+    Ⅰ: 1-(2-chloroethyl)-3-(2, 6-dioxo-3-piperidyl)-1-nitrosourea (PCNU) and 3-(N-phenylacetylamino
+    …'
+  authors: 이민주， 이삼규， 김성훈
+  venue: Bulletin of the Korean Chemical Society 17 (9), 858-861, 1996
+  year: 1996
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:4opXj0ecdLoC
+  category: journal
+  source: scholar
+- title: Microstructures and Interfaces in Al2O3‐−5 wt% Al CMC Synthesized by Plasma
+    Sintering of Attrition‐Milled Precursors
+  authors: SH Kim, SN Sinha
+  venue: Proceedings of the 16th Annual Conference on Composites and Advanced Ceramic
+    …, 1994
+  year: 1994
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:kkThvkLGb4oC
+  category: conference
+  source: scholar
+- title: Hadron spectrum of quenched QCD on a 323× 64 lattice
+  authors: S Kim, DK Sinclair
+  venue: Nuclear Physics B-Proceedings Supplements 30, 381-384, 1993
+  year: 1993
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:iTIPypF6y-oC
+  category: conference
+  source: scholar
+- title: CLINICAL-FEATURES OF RENAL AND PERIRENAL ABSCESS
+  authors: JH Lee, JT CHO, HJ YOON, JS HAN, S KIM, JS LEE
+  venue: KIDNEY INTERNATIONAL 36 (6), 1184-1185, 1989
+  year: 1989
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:ayC5lPBLW6kC
+  category: journal
+  source: scholar
+- title: The application of stable, high power, twin frequency, optically pumped far-infrared
+    lasers to fusion plasma diagnostics
+  authors: WA Peebles, T Lehecka, DL Brower, S Kim, M Nagatsu, NC Luhmann
+  venue: '[Conference Digest] International Conference on Millimeter Wave and Far
+    …, 1989'
+  year: 1989
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:RBAQp-8D8lMC
+  category: conference
+  source: scholar
+- title: EFFECTS OF X-IRRADIATION ON RNA METABOLISM IN CULTURED HUMAN LEUKEMIC CELLS
+  authors: JH Kim, SH Kim, AS Gelbard
+  venue: RADIATION RESEARCH 31 (3), 610-&, 1967
+  year: 1967
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:X-kyIj4Jmq4C
+  category: journal
+  source: scholar
+- title: IDENTIFYING PSA BIOMARKER WITH SOL-GEL INTEGRATED MICROARRAY AND MALDI-TOF
+    MS
+  authors: JY Ahn, SW Lee, M Jo, S Ren, J Kang, S Lee, T Laurell, S Kim
+  venue: ''
+  year: null
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:6jmPlh2vz5oC
+  category: journal
+  source: scholar
+- title: Analysis of Context-Specific Gene Dependencies for Target Discovery
+  authors: S Kim, J Kiefer, D Finlay, H Dhruv, K Vuori, M Berens
+  venue: ''
+  year: null
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:-lLX2EZa8k0C
+  category: journal
+  source: scholar
+- title: CHEMICAL SG-SELEX ON THE NANOPOROUS SILICON SUBSTRATE CAN GENERATE HIGH AFFINITY
+    ssDNA APTAMERS AGAINST NON-SOLUBLE CHEMICALS
+  authors: JY Ahn, SW Lee, M Jo, M Kim, H Bae, T Laurell, OC Jeong, S Kim
+  venue: ''
+  year: null
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:5SGn41IUHeoC
+  category: journal
+  source: scholar
+- title: ‘어리석음’과 ‘이성’의 문제
+  authors: 현미애
+  venue: ''
+  year: null
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:mQlRPfkdmMUC
+  category: journal
+  source: scholar
+- title: Goode A Graham LM Hartung T
+  authors: JPM Almeida, M Bachmann, W Bäumer, S Bergin, N Bhogal, A Chauhan, ...
+  venue: ''
+  year: null
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:97asnIAyTvIC
+  category: journal
+  source: scholar
+- title: MINING MOLECULAR CONTEXTS OF CANCER VIA IN0SILICO CONDITIONING
+  authors: S Kim, I Sen, M Bittner
+  venue: ''
+  year: null
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=300&pagesize=100&citation_for_view=QbMhThUAAAAJ:Yp96WNAcdNsC
+  category: journal
+  source: scholar
+- title: 'BioLog: A Resource Navigation Assistant for BioMedical Researchers'
+  authors: A Gandhre, A Parmar, A Rahalkar, P Singh, IV Ramakrishnan, ...
+  venue: ''
+  year: null
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=400&pagesize=100&citation_for_view=QbMhThUAAAAJ:gTud6kY3p2wC
+  category: journal
+  source: scholar
+- title: An Interactive Environment for Visualizing, Interpreting, and Revising Biological
+    Process Models
+  authors: D Bidaye, J Dzifcak, D Stracuzzi, R Chimera, M Verdicchio, J Furber, ...
+  venue: ''
+  year: null
+  citations: 0
+  scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QbMhThUAAAAJ&cstart=400&pagesize=100&citation_for_view=QbMhThUAAAAJ:wxNSnYwVx0AC
+  category: journal
+  source: scholar

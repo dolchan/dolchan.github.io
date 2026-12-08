@@ -1,17 +1,15 @@
 main:
   - title: "About"
     url: /
-  - title: "News"
-    url: /news/
-  - title: "CV"
+  - title: "CV & Resume"
     url: /cv/
   - title: "Publications"
     url: /publications/
+  - title: "Grants"
+    url: /grants/
   - title: "Teaching"
     url: /teaching/
-  - title: "Talks"
-    url: /talks/
-#  - title: "Talks"       # Uncomment if you want to add a talks page later
-#    url: /talks/
-#  - title: "Portfolio"   # Uncomment if you want to add a portfolio later
-#    url: /portfolio/
+  - title: "Biosketch"
+    url: /biosketch/
+  - title: "News"
+    url: /news/

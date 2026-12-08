@@ -1,0 +1,91 @@
+name: Seungchan Kim, Ph.D.
+short_name: Seungchan Kim
+role: Chief Scientist & Executive Professor
+director_title: Director, CRI Center for Computational Systems Biology
+department: Department of Electrical and Computer Engineering
+college: Roy G. Perry College of Engineering
+institution: Prairie View A&M University
+location: Prairie View, TX 77446
+email: sekim@pvamu.edu
+links:
+  website: https://dolchan.github.io
+  orcid: https://orcid.org/0000-0003-4183-4338
+  orcid_id: 0000-0003-4183-4338
+  myncbi: https://www.ncbi.nlm.nih.gov/myncbi/seungchan.kim.1/bibliography/public/
+  googlescholar: https://scholar.google.com/citations?user=QbMhThUAAAAJ&hl=en
+  scholar_id: QbMhThUAAAAJ
+  github: https://github.com/dolchan
+summary_paragraphs:
+- I am a Chief Scientist and Executive Professor at the Department of Electrical and Computer Engineering
+  and Director of CRI Center for Computational Systems Biology at the Prairie View A&M University (PVAMU),
+  initiated by a generous funding from Texas A&M University Systems Chancellor Research Initiative (CRI)
+  and Prairie View A&M University. Prior to this appointment, I had led Biocomputing Unit and an Associate
+  Professor at Integrated Cancer Genomics Division of Translational Genomics Research Institute (TGen;
+  http://www.tgen.org) since its inception in 2003 when I joined as a founding member of the institute.
+  I was also an Assistant Professor in the School of Computing, Informatics, Decision Systems Engineering
+  (CIDSE) at the Arizona State University from 2004 till 2011.
+- 'My research interests include: 1) mathematical modeling of molecular networks, 2) development of computational
+  methods to analyze high throughput multi-omics data to identify disease biomarkers, and 3) computational
+  models to diagnose patients or predict patient outcomes, for example, disease subtypes or drug response.
+  My research objective is to understand underlying mechanisms for the development and the molecular mechanisms
+  of complex diseases such as cancer and neurological disorders.'
+- Research funding is critical to maintaining research activities, and I have submitted 39 external grant
+  applications to federal and state funding agencies as the PI, since I joined PVAMU in 2017. In addition,
+  I have also participated in other PI’s grant applications, as a co-PI (20) and a co-I/participant (3),
+  bringing the total number of proposals submitted to 62. The total amount of funding requested as the
+  PI was ~$18M, ~$17M as a co-PI and $5M as a co-I/participant. Of the funding requested, I have been
+  able to secure the research and training funding of ~$10M (~$4.0M as the PI, ~$3.0M as a co-PI, and
+  ~$3M as a co- I/participant). Please see Research Support at the end for further details of the grants
+  including those prior to joining PVAMU where I served as PI, co-PI or co-I in 15 grants with the total
+  fundings of ~$50M.
+- The current research projects include pulmonary hypertension and cardio-pulmonary vascular-brain research
+  (University of Pittsburgh School of Medicine; United Therapeutics and American Heart Association), engineering
+  methanogenesis (Sandia Lab), diabetes (Texas A&M University), and sorghum/wheat shoot-branching (Collaborative
+  Agriculture Research Center, PVAMU; USDA/NIFA). The research projects recently completed include discovery
+  of biomarkers for bladder cancer subtypes (in collaboration with Johns Hopkins; sponsored by Department
+  of Defense’s Congressionally Directed Medical Research Program), the discovery of exosome biomarkers
+  for early detection of pancreatic cancer (City of Hope; National Cancer Institute) and the discovery
+  of exosome biomarkers for Parkinson’s diseases (Translational Genomics Research Institute; Michael J.
+  Fox Foundation).
+research_pillars:
+- title: Mathematical Modeling of Molecular & Regulatory Networks
+  description: Boolean and Probabilistic Boolean Networks (PBNs), Markov chain interventions, context-specific
+    gene regulatory network inference, and differential dependency modeling (EDDY).
+- title: High-Throughput Multi-Omics Biomarker Discovery
+  description: Statistical pattern recognition and small-sample classification integrating bulk/single-cell
+    RNA-seq, exosomal noncoding RNAs, genomics, and clinical metadata across cancers and cardiopulmonary
+    diseases.
+- title: Translational & AI Precision Medicine
+  description: Predictive models for molecular disease subtyping, therapeutic drug repurposing, and AI/ML
+    workforce training in precision nutrition and health equity.
+current_projects:
+- title: AI-Precision Nutrition Training Workforce (NIH/NIMHD T32)
+  partners: Prairie View A&M University & Baylor College of Medicine (CNRC)
+  sponsor: NIH/NIMHD
+- title: Cardiopulmonary Vascular-Brain & Pulmonary Hypertension Research
+  partners: University of Pittsburgh School of Medicine
+  sponsor: American Heart Association / United Therapeutics
+- title: Engineering Methanotrophy for Carbon Capture & Utilization
+  partners: Sandia National Laboratories
+  sponsor: Sandia National Lab
+- title: Diabesity Health Disparities via AI/ML
+  partners: PVAMU & University of North Texas / AIM-AHEAD
+  sponsor: NIH
+- title: Shoot Branching & Tillering Genomics in Sorghum and Wheat
+  partners: Cooperative Agricultural Research Center, PVAMU
+  sponsor: USDA/NIFA
+funding_summary:
+  pvamu_proposals_submitted: 62
+  pvamu_pi_proposals: 39
+  pvamu_secured_total: ~$10M
+  pvamu_secured_breakdown: ~$4.0M PI, ~$3.0M co-PI, ~$3.0M co-I
+  prior_tgen_asu_grants: 15
+  prior_tgen_asu_total: ~$50M
+metrics:
+  citations_total: 10400
+  citations_since_2021: 2914
+  h_index: 33
+  h_index_since_2021: 18
+  i10_index: 68
+  i10_index_since_2021: 27
+  scholar_updated: '2026-12-08'

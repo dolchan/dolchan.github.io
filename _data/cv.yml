@@ -1,0 +1,589 @@
+education:
+- period: 1989 – 1993
+  institution: Seoul National University, Seoul, Korea
+  degree: B.S. in Agricultural Engineering
+  details: []
+- period: 1993 - 1995
+  institution: Seoul National University, Seoul, Korea
+  degree: M.S. in Agricultural Engineering
+  details:
+  - 'Thesis: Neural Network Modeling and Simulation of Fuzzy Control for Bread-baking Process'
+- period: 1996 – 2001
+  institution: Texas A&M University, College Station, TX
+  degree: Ph.D. in Electrical Engineering
+  details:
+  - 'Thesis Advisor: Prof. Edward R. Dougherty'
+  - 'Thesis: A General Nonlinear Framework for the Analysis of Gene Interaction via Multivariate Expression
+    Arrays (Final Defense on Feb. 26th, 2001)'
+- period: 2001 – 2003
+  institution: National Human Genome Research Institute of NIH, Bethesda, MD
+  degree: Cancer Genetics and Computational Biology
+  details: []
+experience:
+- period: Dec 2016 – current
+  appointment: Chief Scientist and Executive Professor, Department of Electrical and Computer Engineering
+    — Director, Center for Computational Systems Biology, Prairie View A&M University, Prairie View, TX
+- period: Dec 2016 – Dec 2020
+  appointment: Adjunct Faculty, Translational Genomics Research Institute, Phoenix, AZ
+- period: May 2011 – Dec. 2016
+  appointment: Key faculty, Center for Evolutionary Medicine and Informatics, The Biodesign Institute
+    at Arizona State University, Tempe, AZ
+- period: May 2011 – Dec. 2016
+  appointment: Associate Professor, Integrated Cancer Genomics Division, Translational Genomics Research
+    Institute, Phoenix, AZ
+- period: July 2008 – Dec. 2016
+  appointment: Adjunct Faculty, Mayo Clinic Cancer Center, Scottsdale, AZ
+- period: Sept. 2006 – Dec 2009
+  appointment: Affiliate Faculty, Dept. Biomedical Informatics, Arizona State University, Tempe, AZ
+- period: Aug. 2004 – May 2011
+  appointment: Assistant Professor, Dept. of Computer Science and Engineering, Arizona State University,
+    Tempe, AZ
+- period: Apr. 2003 – April 2011
+  appointment: Investigator, Computational Biology Division, Translational Genomics Research Institute,
+    Phoenix, AZ
+- period: Sept. 2001 – March 2003
+  appointment: Visiting Fellow, NIH/NHGRI/CGB, Bethesda, MD
+- period: June – Aug, 2001
+  appointment: TEES Research Engineer, Electrical Engineering, Texas A&M University, College Station,
+    TX
+- period: May 2 – 19, 2000
+  appointment: Visiting Scholar, TICSP/Tampere University of Technology, Finland
+- period: 1999 – 2001
+  appointment: Research Assistant, CAMDI Lab, Electrical Engineering, Texas A&M University, College Station,
+    TX
+- period: 1997 – 1998
+  appointment: Research Assistant, CAMDI Lab/Texas Center for Applied Technology, TEES, College Station,
+    TX
+- period: 1996 – 1997
+  appointment: Research Assistant, Blackland Research Center, Temple, TX
+contributions_intro: 'I am well recognized in the field of Bioinformatics and Computational Systems Biology
+  research both nationally and internationally, and I have published more than 100 peer-reviewed articles
+  with more than 5,000 citations. My research interests include: 1) mathematical modeling of genetic regulatory
+  networks, 2) computational methods to analyze multitude of high throughput genomic and proteomic data,
+  annotated with other relevant clinical information to identify biomarkers, and 3) computational models
+  to diagnose patients or predict patient outcomes, for example, disease subtypes or drug response. My
+  studies have had a large influence on the development of computational tools to help biologists study
+  underlying mechanisms for cancer development, which in fact have led to better understanding of the
+  molecular mechanisms behind cancer biology and biological systems. Some of my research have produced
+  two US patents (granted) with five additional US patent applications pending.'
+contributions_to_science:
+- title: Mathematical modeling of genetic regulatory networks
+  narrative: 'This has been one of my main research areas since my PhD program. Starting with Boolean
+    network modeling of gene regulations (Kim et al., Genomics 2000), I worked with my collaborator to
+    extend it to Probabilistic Boolean networks (PBNs) (Shmulevich et al., Bioinformatics 2002), which
+    introduces stochastic behavior to Boolean networks, a critical property in faithfully approximating
+    gene regulations, and later also studied the relationships between PBNs and Markov chains. More recently,
+    I have extended the network modeling and inference to context-specific genomic regulations, which
+    lead to the development of computational algorithms to identify molecular contexts, infer context-specific
+    gene set interactions. Most recently, I have developed a novel computational method, EDDY: Evaluation
+    of Differential DependencY, which is capable of sensitive and specific identification of pathways
+    with phenotype-specific dysregulation, i.e., rewiring of dependencies between genes in different conditions.
+    In addition, I have published in more traditional network modeling approach (Goutsias and Kim, Biophys
+    J. 2004) and network intervention (Verdicchio and Kim, EURASIP Bioinformatics and Systems Biology
+    2014).'
+  key_citations:
+  - 'Kim S, Dougherty ER, Chen Y, Sivakumar K, Meltzer P, Trent JM, Bittner M. Multivariate measurement
+    of gene expression relationships. Genomics. 2000 Jul 15;67(2):201-9. PubMed PMID: 10903845.'
+  - 'Shmulevich I, Dougherty ER, Kim S, Zhang W. Probabilistic Boolean Networks: a rule-based uncertainty
+    model for gene regulatory networks. Bioinformatics. 2002 Feb;18(2):261-74. PubMed PMID: 11847074.'
+  - 'Goutsias J, Kim S. A nonlinear discrete dynamical model for transcriptional regulation: construction
+    and properties. Biophys J. 2004 Apr;86(4):1922-45. PubMed PMID: 15041638; PubMed Central PMCID: PMC1304049.'
+  - Verdicchio M, Kim S. Template-Based Intervention in Boolean Network Models of Biological Systems.
+    EURASIP Bioinformatics and Systems Biology. 2014; 11.
+  - 'Ramesh A, Trevino R, VON Hoff DD, Kim S. Clustering context-specific gene regulatory networks. Pac
+    Symp Biocomput. 2010;PubMed PMID: 19908396.'
+  - 'Nasser S, Cunliffe HE, Black MA, Kim S. Context-specific gene regulatory networks subdivide intrinsic
+    subtypes of breast cancer. BMC Bioinformatics. 2011 Mar 29;12 Suppl 2:S3. PubMed PMID: 21489222; PubMed
+    Central PMCID: PMC3073183.'
+  - 'Jung S, Verdicchio M, Kiefer J, Von Hoff D, Berens M, Bittner M, Kim S. Learning contextual gene
+    set interaction networks of cancer with condition specificity. BMC Genomics. 2013 Feb 19;14:110. PubMed
+    PMID: 23418942; PubMed Central PMCID: PMC3644282.'
+  - 'Jung S, Kim S. EDDY: a novel statistical gene set test method to detect differential genetic dependencies.
+    Nucleic Acids Res. 2014 Apr;42(7):e60. PubMed PMID: 24500204; PubMed Central PMCID: PMC3985670.'
+  - Speyer G, Kiefer J, Dhruv H, Berens M, Kim S. (2016) Knowledge-Assisted Approach to Identify Pathways
+    with Differential Dependencies. Pacific Symposium on Biocomputing, Jan. 2016, 21:33-44.
+  - Speyer G, Mahendra D, Tran HJ, Kiefer J, Schreiber SL, Clemons PA, Dhruv H, Berens M, Kim S. (2017)
+    Differential Pathway Dependency Discovery Associated with Drug Response across Cancer Cell Lines.
+    Pacific Symposium on Biocomputing, Jan. 2017, 22:497-508.
+  - 'Negi V, Yang J, Speyer G, Pulgarin A, Handen A, Zhao J, Tai YY, Tang Y, Culley MK, Yu Q, Forsythe
+    P, Gorelova A, Watson AM, Al Aaraj Y, Satoh T, Sharifi-Sanjani M, Rajaratnam A, Sembrat J, Provencher
+    S, Yin X, Vargas SO, Rojas M, Bonnet S, Torrino S, Wagner BK, Schreiber SL, Dai M, Bertero T, Al Ghouleh
+    I, Kim S, Chan SY. Computational repurposing of therapeutic small molecules from cancer to pulmonary
+    hypertension. Sci Adv. 2021 Oct 22;7(43):eabh3794. doi: 10.1126/sciadv.abh3794.'
+- title: Molecular classification of cancers
+  narrative: Classification has emerged as a major area of investigation in bioinformatics due to the
+    desire to discriminate phenotypes, in particular, disease conditions, using high-throughput genomic
+    data. My initial research into classification was to develop a robust estimate of classification error
+    for a small sample size data (Kim et al., 2002) by proposing a model-based error-estimation approach
+    to identify strong feature sets. This approach inspired many other model-based approaches and rigorous
+    studies of classification error estimation. Molecular classification studies called for various collaborations
+    as the experimental validation of findings is critical, including lung cancer, lymphoma (Kobayashi
+    et al. 2003), GBM (Joy et. al., 2014), and bladder cancer (Choi et. al., 2014).
+  key_citations:
+  - 'Kim S, Dougherty ER, Shmulevich I, Hess KR, Hamilton SR, Trent JM, Fuller GN, Zhang W. Identification
+    of combination gene sets for glioma classification. Mol Cancer Ther. 2002 Nov;1(13):1229-36. PubMed
+    PMID: 12479704.'
+  - 'Kobayashi T, Yamaguchi M, Kim S, Morikawa J, Ogawa S, Ueno S, Suh E, Dougherty E, Shmulevich I, Shiku
+    H, Zhang W. Microarray reveals differences in both tumors and vascular specific gene expression in
+    de novo CD5+ and CD5- diffuse large B-cell lymphomas. Cancer Res. 2003 Jan 1;63(1):60-6. PubMed PMID:
+    12517778.'
+  - 'Joy A, Ramesh A, Smirnov I, Reiser M, Misra A, Shapiro WR, Mills GB, Kim S, Feuerstein BG. AKT pathway
+    genes define 5 prognostic subgroups in glioblastoma. PLoS One. 2014;9(7):e100827. PubMed PMID: 24984002;
+    PubMed Central PMCID: PMC4077731.'
+  - 'Choi W, Porten S, Kim S, Willis D, Plimack ER, Hoffman-Censits J, Roth B, Cheng T, Tran M, Lee IL,
+    Melquist J, Bondaruk J, Majewski T, Zhang S, Pretzsch S, Baggerly K, Siefker-Radtke A, Czerniak B,
+    Dinney CP, McConkey DJ. Identification of distinct basal and luminal subtypes of muscle-invasive bladder
+    cancer with different sensitivities to frontline chemotherapy. Cancer Cell. 2014 Feb 10;25(2):152-65.
+    PubMed PMID: 24525232; PubMed Central PMCID: PMC4011497.'
+  - 'Zheng S, Cherniack AD, Dewal N, Moffitt RA, Danilova L, Murray BA, Lerario AM, Else T, Knijnenburg
+    TA, Ciriello G, Kim S, Assie G, Morozova O, Akbani R, Shih J, Hoadley KA, Choueiri TK, Waldmann J,
+    Mete O, Robertson AG, Wu HT, Raphael BJ, Shao L, Meyerson M, Demeure MJ, Beuschlein F, Gill AJ, Sidhu
+    SB, Almeida MQ, Fragoso MC, Cope LM, Kebebew E, Habra MA, Whitsett TG, Bussey KJ, Rainey WE, Asa SL,
+    Bertherat J, Fassnacht M, Wheeler DA; Cancer Genome Atlas Research Network, Hammer GD, Giordano TJ,
+    Verhaak RG. Comprehensive Pan-Genomic Characterization of Adrenocortical Carcinoma. Cancer Cell. 2016
+    May 9;29(5):723-36. doi: 10.1016/j.ccell.2016.04.002. PubMed PMID: 27165744; PubMed Central PMCID:
+    PMC4864952'
+  - Feng M, Matoso A, Epstein G, Fong M, Park YH, Gabrielson A, Patel S, Czerniak B, Comperat E, Hoffman-Censits
+    J, Kates M, Kim S, McConkey D, Choi W (2023) Identification of Lineage-specific Transcriptional Factor-defined
+    Molecular Subtypes in Small Cell Bladder Cancer. European Urology. 2023. https://doi.org/10.1016/j.eururo.2023.05.023.
+- title: Identification of biomarkers and/or therapeutic targets for cancers
+  narrative: 'High-throughput biological technologies offer the promise of finding biomarkers and therapeutic
+    targets for cancers, a problem known as feature selection in machine learning; however, the number
+    of potential features in high-throughput biological data is far greater than that envisioned in the
+    classical machine learning literature. So, a critical question is: how does the classification accuracy
+    achieved with a selected feature set compare to the accuracy when the best feature set is. My research
+    on a robust estimation of classification (described above) has played a significant role in this research
+    area, hence, I have been involved in many collaborative researches to identify mRNA and miRNAs markers,
+    many of which are now being followed up by other biological and clinical scientists.'
+  key_citations:
+  - 'Arora S, Ranade AR, Tran NL, Nasser S, Sridhar S, Korn RL, Ross JT, Dhruv H, Foss KM, Sibenaller
+    Z, Ryken T, Gotway MB, Kim S, Weiss GJ. MicroRNA-328 is associated with (non-small) cell lung cancer
+    (NSCLC) brain metastasis and mediates NSCLC migration. Int J Cancer. 2011 Dec 1;129(11):2621-31. PubMed
+    PMID: 21448905; PubMed Central PMCID: PMC3154499.'
+  - 'Loftus JC, Ross JT, Paquette KM, Paulino VM, Nasser S, Yang Z, Kloss J, Kim S, Berens ME, Tran NL.
+    miRNA expression profiling in migrating glioblastoma cells: regulation of cell migration and invasion
+    by miR-23b via targeting of Pyk2. PLoS One. 2012;7(6):e39818. PubMed PMID: 22745829; PubMed Central
+    PMCID: PMC3382150.'
+  - 'Baker A, Braggio E, Jacobus S, Jung S, Larson D, Therneau T, Dispenzieri A, Van Wier SA, Ahmann G,
+    Levy J, Perkins L, Kim S, Henderson K, Vesole D, Rajkumar SV, Jelinek DF, Carpten J, Fonseca R. Uncovering
+    the biology of multiple myeloma among African Americans: a comprehensive genomics approach. Blood.
+    2013 Apr 18;121(16):3147-52. PubMed PMID: 23422747; PubMed Central PMCID: PMC3630830.'
+  - 'Burgos KL, Javaherian A, Bomprezzi R, Ghaffari L, Rhodes S, Courtright A, Tembe W, Kim S, Metpally
+    R, Van Keuren-Jensen K. Identification of extracellular miRNA in human cerebrospinal fluid by next-generation
+    sequencing. RNA. 2013 May;19(5):712-22. PubMed PMID: 23525801; PubMed Central PMCID: PMC3677285.'
+- title: Statistical Pattern Recognition
+  narrative: This research falls into more traditional statistical pattern recognition and machine learning
+    research. In 2002, I have co-developed coefficient of determination for non-linear model which in
+    the context of image processing, but later this was extended to network modeling and classification
+    error estimation (Dougherty et al., 2000, Dougherty et. al., 2001). My initial research on model-based,
+    robust error estimation (see Molecular Classification section) was later more formalized into Bayes
+    error estimation (Brun et. al., 2003). Finally, integration of prior-knowledge into data analysis
+    has been also my research area (Tari et. al., 2009), as proposed in the current application.
+  key_citations:
+  - Dougherty E, Kim S, Chen Y. Coefficient of determination in nonlinear signal processing. Signal Processing.
+    2000; 80:2219-2235.
+  - 'Kim S, Dougherty ER, Barrera J, Chen Y, Bittner ML, Trent JM. Strong feature sets from small samples.
+    J Comput Biol. 2002;9(1):127-46. PubMed PMID: 11911798.'
+  - 'Brun M, Sabbagh DL, Kim S, Dougherty ER. Corrected small-sample estimation of the Bayes error. Bioinformatics.
+    2003 May 22;19(8):944-51. PubMed PMID: 12761056.'
+  - 'Tari L, Baral C, Kim S. Fuzzy c-means clustering with prior biological knowledge. J Biomed Inform.
+    2009 Feb;42(1):74-81. PubMed PMID: 18595779; PubMed Central PMCID: PMC2673503.'
+teaching:
+  pvamu:
+  - code: ELEG 6380
+    title: Introduction to Bioinformatics
+    level: Graduate
+    terms: Spring 2023, Spring 2024
+    notes: Python-based computational biology, sequence analysis, differential expression, and regulatory
+      networks.
+  - code: ELEG 6381
+    title: Advanced Bioinformatics
+    level: Graduate
+    terms: Fall 2023
+    notes: Multi-omics integration, network inference, and translational machine learning.
+  - code: ELEG 6913-P24
+    title: 'Special Topics: Computational Biology and Bioinformatics'
+    level: Graduate
+    terms: Fall 2018, Spring 2021
+    notes: ''
+  asu:
+  - code: CSE 591
+    title: Modeling and Analysis of Biological Interactions; Modeling and Inference of Gene Regulatory
+      Networks
+    level: Graduate
+    terms: Spring 2005, Spring 2006, Fall 2006, Fall 2007, Spring 2009
+    notes: ''
+  - code: CSE 485/486/461/462
+    title: Capstone Project
+    level: Undergraduate
+    terms: Fall 2009, Spring 2010 (~40 students)
+    notes: ''
+  - code: CSE 110
+    title: Programming in Java
+    level: Undergraduate
+    terms: Fall 2008 (71 students)
+    notes: ''
+  - code: CSE 310
+    title: Data Structures and Algorithms
+    level: Undergraduate
+    terms: Spring 2008 (34 students)
+    notes: ''
+  - code: CSE 463/598
+    title: Introduction to Human-Computer Interaction
+    level: Undergraduate / Graduate
+    terms: Spring 2007 (22 students)
+    notes: ''
+  - code: ECE 300
+    title: Intermediate Engineering Design
+    level: Undergraduate
+    terms: Fall 2004 (42 students), Fall 2005 (40 students)
+    notes: ''
+honors:
+- date: ''
+  award: Mentoring
+- date: Dec 2009
+  award: The Best Paper Award, 2009 IEEE-BIBM, Washington, DC
+- date: May 2002
+  award: AACR-AstraZeneca Scholarship-in-Training Award, Dublin, Ireland
+- date: Jan. 2000
+  award: Student Travel Award for SPIE Conference 2000, San Jose, CA
+- date: Sept. 1998
+  award: ASAE Transactions Honorable Mention Paper Award (M.S. Thesis paper)
+mentoring:
+  advisors:
+  - role: Graduate Advisor
+    name: Edward Dougherty, PhD (Robert M. Kennedy '26 Chair, and Distinguished Professor of Electrical
+      Engineering at Texas A&M University)
+  - role: Post-doctoral advisor
+    name: Jeffery Trent, PhD (President and Research Director, Translational Genomics Research Institute)
+  postdocs:
+  - name: Xishuang Dong, Ph.D.
+    affiliation: Assistant Professor, Prairie View A&M University
+  - name: Gil Speyer, Ph.D.
+    affiliation: Research Assistant Professor, Translational Genomics Research Institute
+  - name: Sungwon Jung, Ph.D.
+    affiliation: Assistant Professor, Gachon University College of Medicine, Korea
+  - name: Sara Nasser, Ph.D.
+    affiliation: Staff Scientist, Translational Genomics Research Institute
+  - name: Taehoon Chung, Ph.D.
+    affiliation: Research Associate, National University of Singapore
+  phd_students:
+  - name: Ina Sen, Ph.D.
+    affiliation: Paypal, Inc.
+  - name: Archana Ramesh, Ph.D.
+    affiliation: Microsoft Research
+  - name: Michael Verdicchio, Ph.D.
+    affiliation: Associate Professor, The Citadel University
+  ms_students:
+  - name: Siddharth Raghavan
+    affiliation: ''
+  - name: Zachary Henkel
+    affiliation: Microsoft
+  - name: Younghee Tak
+    affiliation: ''
+  - name: Neha Somani
+    affiliation: ''
+  - name: Siddarth G. Selvaraj, Ph.D.
+    affiliation: CEO, Arima Genomics, Inc,
+  - name: Sidharth Gupta
+    affiliation: ''
+  - name: Robert Trevino
+    affiliation: US Air Force Research Laboratory (AFRL)
+  undergraduates:
+  - name: James Long
+    major: Bioengineering
+  - name: Christine Parsons
+    major: Bioengineering
+  - name: Milad Behbahaninia
+    major: Bioengineering
+  - name: Randall Noriega
+    major: Computer Science
+  - name: Robert Fruchtman
+    major: Computer Science
+  - name: Michael Verdicchio
+    major: Computer Systems Engineering
+  - name: Robert Trevino
+    major: Computer Science
+service:
+  societies:
+  - IEEE (Institute of Electrical and Electronics Engineers) — Computer Society, Signal Processing Society
+  - ISCB — International Society for Computational Biology
+  editorial:
+    associate_editor:
+    - Frontiers in Plant Science; Computational Biology (2021 - current)
+    - J. Biological Systems (Oct 2013 – Dec. 2021)
+    - EURASIP J. Bioinformatics and Systems Biology (June 2007 – Dec. 2015)
+    - Molecular Cancer Therapeutics (Spring 2008 – Dec 2012)
+    guest_editor:
+    - "Current Genomics Special Issue on Genomic Signal Processing \n(Summer 2008 – Fall 2009)"
+  journal_review:
+    engineering_cs:
+    - IEEE Transactions on Signal Processing
+    - IEEE Transactions on Information Theory
+    - 'IEEE Transactions of Systems, Man and Cybernetics, Part A: Systems and Human (SMCA)'
+    - Briefing in Bioinformatics
+    - Bioinformatics
+    - Journal of Computational Biology
+    - Journal of Biological Systems
+    - Journal of Biomedical Informatics
+    - Journal of Signal Processing Systems
+    - BMC Bioinformatics
+    - PLoS Computational Biology
+    - EURASIP Journal of Systems Biology and Bioinformatics
+    biomedical:
+    - Cancer Research
+    - Scientific Reports
+    - Molecular Cancer Therapeutics
+    - Genomics
+    - BMC Genomics
+    - PLoS ONE
+  conference_committees:
+  - GENSIPS (2001 – 2013) – Special Session Chair (2006), Publicity Chair (2008)
+  - RECOMB-SB/RG/DREAM (2007-2015)
+  - BIBM (2009-2015)
+  - ACM BCB (2011)
+  - ICMLA (2006-2010)
+  - MLBB (2008)
+  - BioKDD (2008)
+  - RECOMB (2008)
+  - BIBE (2008)
+  - CSB (2007-2008)
+  - PSB (2009)
+  advisory_boards:
+  - Ontario Genomics Institute, Toronto, ON (Canada) (July 2009 – current) – serve as reviewer for scientific
+    proposals submitted to the program coordinated by OGI and Ontario Ministry of Research and Innovation
+    (MRI).
+  grant_review:
+    nih:
+    - ZRG1 BST-D 10 B (July, 2007; Nov., 2007) – SBIR/STTR Bioinformatics Software study section
+    - ZRG1 BST-F (Oct. 2008) – Assays and Detectors study section
+    - ZRG1 BST-D (50) (Feb. 2009) – TCNP bioinformatics core study section
+    - ZRG1 BST-Q (01) (Mar. 2009, Jun. 2009) – R01 Software Update and Maintenance study section
+    - ZRG1 BST-M (58) (CG) (Jun. 2009) – ARRA Challenge Grant special study section
+    - ZRG1 IMST (Jun. 2009 – July 2021) – Various SBIR/STTR Bioinformatics Software study sections
+    - BDMA (Oct. 2009) – Biological Data Management and Analysis study section
+    - NLM-R01-K99 (Jan 2022)
+    - NIDDK-B-K99 (Mar 2023, Oct 2023)
+    - NLM-ZLM1 AS-C (July 2023)
+    - ZGM1-RCB-7SF (Mar 2025)
+    nsf:
+    - Bioinformatics and other informatics (2019)
+    - Systems and Molecular Biology (2023, 2024)
+    other:
+    - PCORI (Aug. 2012, Oct. 2012)
+    - OGI-BCB (Sept. 2012, Feb. 2016)
+    - Phoenix Children Hospital (Feb 2016)
+    - Academy of Finland (July 2016)
+    - AIBS/INBRE Nevada (Feb. 2020, April/August/October 2021)
+    - MJFF (June 2021)
+    - INSERM-MIC (Mar 2022, Mar 2023, Mar 2024, Mar 2025)
+  university_service:
+    pvamu:
+    - '[University] Co-Chair, Information Technology Governance Council (ITGC): Spring 2022 – current'
+    - '[University] Chair, School of Public and Allied Health Research Collaboration Committee, Sept.
+      2023 - current'
+    - '[University] Review for PRISE grants (2021, 2022, 2023)'
+    - '[University] Search Committee for Director of CRI International Food Security (Fall 2020 – Spring
+      2022)'
+    - '[University] Search Committee for Director of Office of Sponsored Program (Jan 2018)'
+    - '[University] Participated in The Quality Education in Minorities (QEM) ALC HBCU Research Action
+      & Practice (RAP) Symposium on behalf of PVAMU (September 11-12, 2018 in Washington, DC)'
+    - '[University] Limited Submission Review Committee (July 2018)'
+    - '[College] Computer Science Department Promotion Committee for Associate Professor to Full Professor
+      (2022)'
+    - '[Department] Post-tenure review committee (Spring 2024)'
+    - '[Department] Curriculum Committee for Computer Engineering (Fall 2021 – current)'
+    - '[Department] PhD Preliminary Exam Appeal Committee (Spring 2021)'
+    - '[Department] Graduate Program Committee (Fall 2019 – current)'
+    asu:
+    - '[University] Faculty search/recruiting committee (Evolutionary Bioinformatics), School of Life
+      Science, Committee Chair: Dr. Jeff Touchman (SoLS, Arizona Biodesign Institute): Fall 2004 – Spring
+      2005'
+    - '[College] Faculty Search Committee for Biomedical Informatics Program (BMI) (Fall 2005 – Fall 2006,
+      Arizona State University)'
+    - '[College] Curriculum Development Committee for BMI (Fall 2005 – Fall 2008, Arizona State University)'
+    - '[College] Graduate Admission Committee (Fall 2007 – Spring 2013, Arizona State University)'
+    - '[Department] Grad Admissions Committee (GAC): 2004 – 2006'
+    - '[Department] TAC (Artificial Intelligence): 2004 – 2006'
+    - '[Department] TAC (Algorithms): 2006'
+talks:
+- year: 2009
+  date: July 7, 2009
+  title: Context-specific biological interactions in cancer,
+  venue: 'Systems Biology: Applications of Pathway Analysis Seminar, The Scripps Research Institute, San
+    Diego, CA'
+  invited: true
+- year: 2009
+  date: Aug 3, 2009
+  title: Contextual genomic regulation in cancer,
+  venue: Translational Research Lunch Discussion, Scottsdale Healthcare, Scottsdale, AZ
+  invited: true
+- year: 2009
+  date: Dec 8, 2009
+  title: Simplist's approach to modelling human aging,
+  venue: Systems Biology of Human Aging, Baltimore, MD
+  invited: true
+- year: 2008
+  date: '2008'
+  title: 'S. Kim. Systems Biology: an Engineer’s View. Symposium on Systems Biology of Aging, Arizona
+    State University, Tempe, AZ, Dec. 6 – 7, 2008 (invited talk)'
+  venue: ''
+  invited: true
+- year: 2007
+  date: Aug 26, 2007
+  title: Mining Molecular Contexts of Cancer via In-Silico Conditioning,
+  venue: The 2007 IEEE Workshop on Statistical Signal Processing, Madison, WI
+  invited: true
+- year: 2007
+  date: '2007'
+  title: T. Gowda, S. Vrudhula and S. Kim. Modeling of Gene Regulatory Networks Using Threshold Logic,
+    DREAM 2, New York, NY, Dec. 3-4, 2007 (invited as one of the best performers in the challenge).
+  venue: ''
+  invited: true
+- year: 2005
+  date: Sept 12, 2005
+  title: A Model for Contextual Regulatory Controls and Identifying Molecular Contexts in Cancers,
+  venue: KRIBB/NGIC, Yusong, Korea
+  invited: true
+- year: 2005
+  date: Sept 7, 2005
+  title: Integrated Computational Approach for Translational Biomedical Research,
+  venue: National Center for Standardization for Herbal Medicine Workshop, Seoul, Korea
+  invited: true
+- year: 2005
+  date: April 25, 2005
+  title: Mathematical Modeling and Computational Simulation of Gene Regulatory Networks,
+  venue: Biomedical Engineering Seminar, University of Arizona, Tucson, AZ
+  invited: true
+- year: 2003
+  date: '2003'
+  title: 'S. Kim, Biological System: not random but contextual, In Recent Progress in Genomics, Proteomics
+    and Bioinformatics, Daejun, Korea, Sept. 4-5, 2003 (invited talk)'
+  venue: ''
+  invited: true
+- year: 2003
+  date: '2003'
+  title: S. Kim, Context-Sensitive Boolean Network to Model Biological Systems, In Discrete Models for
+    Genetic Regulatory Networks, College Station, TX, Nov. 5-6, 2003 (invited talk)
+  venue: ''
+  invited: true
+- year: 2002
+  date: '2002'
+  title: S. Kim, Design and error estimation of classifiers based on small samples. In Bioinformatics
+    Seminar, Training Program in Bioinformatics, Texas A&M University, Dec. 5, 2002 (invited talk).
+  venue: ''
+  invited: true
+- year: 2002
+  date: '2002'
+  title: 'S. Kim, E.R. Dougherty, Y. Chen, M.L. Bittner, K. Carr, and J.M. Trent. Using quality metric
+    in pattern classification and its application to gene expression data. In Oncogenomics: Dissecting
+    Cancer Through Genome Research, AACR, Dublin, Ireland, May, 2002.'
+  venue: ''
+  invited: false
+- year: 2002
+  date: '2002'
+  title: 'S. Kim, Microarrays and Bioinformatics: Biological Story Makings. In Annual Conference for Korean
+    Society of Agricultural Chemistry and Biotechnology, Suwon, Korea, Oct. 2002 (invited plenary talk).'
+  venue: ''
+  invited: true
+- year: 2001
+  date: '2001'
+  title: 'S. Kim, E. R. Dougherty, and J. Barrera, Y. Chen, M. L. Bittner, and J. M. Trent. Finding Robust
+    Linear Expression-Based Classifier, In Microarrays: Optical Technologies and Informatics, Photonics
+    West 2001, SPIE, San Jose, CA, USA, January, 2001.'
+  venue: ''
+  invited: false
+- year: 2001
+  date: '2001'
+  title: S. Kim. Finding Genes for Cancer Classification based on Microarrays with small samples and many
+    computers, In The Second Houston Forum on Cancer Genomics and Informatics, M.D. Anderson Cancer Center,
+    Houston, TX, July 27-28, 2001 (invited).
+  venue: ''
+  invited: true
+- year: 2000
+  date: '2000'
+  title: S. Kim, E. R. Dougherty, M. L. Bittner, Y. Chen, K. Sivakumar, P. S. Meltzer, and J. M. Trent.
+    Automated analysis of multivariate nonlinear gene relations based on cDNA microarray expression data,
+    In Advances in Nucleic Acid and Protein Analyses, Manipulation, and Sequencing, Photonics West 2000,
+    SPIE, San Jose, CA. January, 2000. Paper No. PW 3926-27
+  venue: ''
+  invited: false
+- year: 1998
+  date: '1998'
+  title: S. Kim, S. Batman, and E. R. Dougherty. A Fast Run-Length-Based Algorithm for One-Dimensional
+    Flat Opening, in Proceedings of Parallel and Distributed Methods for Image Processing, SPIE 43rd Annual
+    Conference, San Diego, CA, USA, July, 1998, Paper No. 3452-18.
+  venue: ''
+  invited: false
+- year: 0
+  date: ''
+  title: S. Kim. Context-specific genomic regulation in cancer, ASU PSOC Seminar (invited talk).
+  venue: ''
+  invited: true
+resume:
+  headline: Chief Scientist, Executive Professor & Computational Systems Biology Director
+  executive_summary: Computational systems biologist and AI/bioinformatics leader with 25+ years of academic,
+    translational research institute, and cross-institutional leadership experience. Directed computational
+    biology centers at PVAMU and TGen, secured ~$10M in research and training grants at PVAMU (and contributed
+    to ~$50M in prior multi-institutional awards), authored 125+ peer-reviewed articles (10,400+ citations),
+    and co-invented granted U.S. bioinformatics patents.
+  core_competencies:
+  - area: Computational & AI Methods
+    items: Probabilistic Boolean Networks, Differential Dependency Networks (EDDY), Multi-Omics Integration,
+      Single-Cell RNA-seq, Explainable ML/AI Biomarker Discovery
+  - area: Translational Domains
+    items: Oncology (Bladder, Pancreatic, Glioblastoma, Myeloma), Pulmonary Hypertension & Vascular Biology,
+      Neurodegenerative Biomarkers, Precision Nutrition & Microbiome
+  - area: Leadership & Governance
+    items: Research Center Direction, Multi-PI NIH/DOD/NSF/AHA Program Management, Graduate Curriculum
+      Design, Federal Study Section Review (NIH, NSF, DOD, INSERM)
+  key_appointments:
+  - period: 2016 – Present
+    role: Chief Scientist & Executive Professor; Director, CRI Center for Computational Systems Biology
+    org: Prairie View A&M University
+  - period: 2011 – 2016
+    role: Associate Professor, Integrated Cancer Genomics Division
+    org: Translational Genomics Research Institute (TGen)
+  - period: 2011 – 2016
+    role: Key Faculty, Center for Evolutionary Medicine & Informatics
+    org: Arizona State University (Biodesign Institute)
+  - period: 2004 – 2011
+    role: Assistant Professor, Computer Science & Engineering
+    org: Arizona State University
+  - period: 2001 – 2003
+    role: Visiting Fellow, Cancer Genetics & Computational Biology
+    org: National Human Genome Research Institute (NIH/NHGRI)
+  selected_grants:
+  - title: 'NIH/NIMHD T32: Increasing & Diversifying Future AI-Precision Nutrition Research Workforce'
+    period: 2023 – 2028
+    role: Contact PI
+    partner: PVAMU & Baylor College of Medicine
+  - title: Center for Cardiopulmonary Vascular-Brain Research (CCVBR)
+    period: 2024 – 2028
+    role: Co-Investigator
+    partner: American Heart Association / U. Pittsburgh
+  - title: Single-Cell RNA-seq & Network Analysis of Tyvaso in Group 3 Pulmonary Hypertension
+    period: 2023 – 2026
+    role: Co-PI (Sub-PI)
+    partner: U. Pittsburgh / United Therapeutics
+  - title: Engineering Methanotrophy for Carbon Capture and Utilization
+    period: 2022 – 2024
+    role: PI
+    partner: Sandia National Laboratories
+  - title: Development of Classifiers for Novel Bladder Cancer Subtypes (W81XWH-19-1-0149)
+    period: 2019 – 2024
+    role: PI (MPI)
+    partner: DOD/CDMRP & Johns Hopkins
+  selected_highlights:
+  - 'Shmulevich I, Dougherty ER, Kim S, Zhang W. Probabilistic Boolean Networks: a rule-based uncertainty
+    model for gene regulatory networks. Bioinformatics. 2002;18(2):261-274. (2,100+ citations)'
+  - Choi W, Porten S, Kim S, et al. Identification of distinct basal and luminal subtypes of muscle-invasive
+    bladder cancer. Cancer Cell. 2014;25(2):152-165.
+  - 'Jung S, Kim S. EDDY: a novel statistical gene set test method to detect differential genetic dependencies.
+    Nucleic Acids Res. 2014;42(7):e60.'
+  - Negi V, Yang J, Speyer G, ..., Kim S, Chan SY. Computational repurposing of therapeutic small molecules
+    from cancer to pulmonary hypertension. Science Advances. 2021;7(43):eabh3794.
+  - Tai YY, Yu Q, Tang Y, ..., Kim S, Chan SY. Allele-specific control of lncRNA KMT2E-AS1 promotes hypoxic
+    endothelial pathology in pulmonary hypertension. Science Translational Medicine. 2024;16(729):eadd2029.
+  - 'US Patent 8,911,940 B2 (2014): Methods of Assessing A Risk Of Cancer Progression; US Patent 7,003,403
+    B1 (2006): Quantifying Gene Relatedness via Nonlinear Prediction.'

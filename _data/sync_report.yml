@@ -1,0 +1,157 @@
+last_updated: '2026-12-08'
+content_hash: 0521f45cbe3d32f0
+counts:
+  unified_total: 127
+  myncbi: 126
+  orcid: 80
+  cv_seed: 105
+  scholar_cached: 402
+  scholar_matched: 83
+  missing_from_orcid: 49
+  by_category:
+    journal: 81
+    patent: 7
+    preprint: 1
+    conference: 34
+    book: 4
+  orcid_educations: 3
+  orcid_employments: 4
+  orcid_fundings: 0
+  orcid_peer_reviews: 1
+missing_from_orcid_sample:
+- title: Training Perspectives from the NIH T32 Artificial Intelligence for Precision Nutrition Programs
+  year: 2026
+  category: journal
+  doi: 10.1016/j.tjnut.2026.101796
+  pmid: '42632616'
+- title: Reversal of inflammatory reprogramming by vasodilator agents in pulmonary hypertension
+  year: 2025
+  category: journal
+  doi: 10.1183/23120541.00486-2024
+  pmid: '39811555'
+- title: Allele-specific control of rodent and human lncRNA KMT2E-AS1 promotes hypoxic endothelial pathology
+    in pulmonary hypertension
+  year: 2024
+  category: journal
+  doi: 10.1126/scitranslmed.add2029
+  pmid: '38198571'
+- title: Identification of Lineage-specific Transcriptional Factor-defined Molecular Subtypes in Small
+    Cell Bladder Cancer
+  year: 2024
+  category: journal
+  doi: 10.1016/j.eururo.2023.05.023
+  pmid: '37380560'
+- title: 'Reply to Kentaro Inamura''s Letter to the Editor re: Mingxiao Feng, Andres Matoso, Gabriel Epstein,
+    et al. Identification of Lineage-specific Transcriptional Factor-defined Molecular Subtypes in Small
+    Cell Bladder Cancer. Eur Urol. In press. https://doi.org/10.1016/j.eururo.2023.05.023'
+  year: 2024
+  category: journal
+  doi: 10.1016/j.eururo.2023.08.030
+  pmid: '37775361'
+- title: Therapeutic Small Molecules for Treatment of Pulmonary Hypertension
+  year: 2023
+  category: patent
+  doi: null
+  pmid: null
+- title: 'An Exosome-based Transcriptomic Signature for Noninvasive, Early Detection of Patients With
+    Pancreatic Ductal Adenocarcinoma: A Multicenter Cohort Study'
+  year: 2022
+  category: journal
+  doi: 10.1053/j.gastro.2022.06.090
+  pmid: '35850192'
+- title: 'Calibrated bagging deep learning for image semantic segmentation: A case study on COVID-19 chest
+    X-ray image'
+  year: 2022
+  category: journal
+  doi: 10.1371/journal.pone.0276250
+  pmid: '36383512'
+- title: RNA sequencing of whole blood reveals early alterations in immune cells and gene expression in
+    Parkinson's disease
+  year: 2021
+  category: journal
+  doi: 10.1038/s43587-021-00088-6
+  pmid: '37117765'
+- title: GPU-accelerated differential dependency network analysis
+  year: 2018
+  category: conference
+  doi: 10.1109/pdp2018.2018.00072
+  pmid: null
+- title: 'Transforming Big Data into Cancer-Relevant Insight: An Initial, Multi-Tier Approach to Assess
+    Reproducibility and Relevance'
+  year: 2016
+  category: journal
+  doi: 10.1158/1541-7786.mcr-16-0090
+  pmid: '27401613'
+- title: Methods of Assessing A Risk Of Cancer Progression
+  year: 2014
+  category: patent
+  doi: null
+  pmid: null
+- title: Systems and Methods for Identifying the Relationships between a Plurality of Genes
+  year: 2014
+  category: patent
+  doi: null
+  pmid: null
+- title: Identifying Potential Subtypes of Melanoma based on Pathway Activity Profiles
+  year: 2013
+  category: conference
+  doi: null
+  pmid: null
+- title: 'Threshold Logic Properties and Methods: Applications to Post-CMOS Design Automation and Gene
+    Regulation Modeling'
+  year: 2012
+  category: journal
+  doi: null
+  pmid: null
+- title: Discovery of GBM Molecular Contexts Associated with Patient Survival
+  year: 2012
+  category: patent
+  doi: null
+  pmid: null
+- title: The G protein-coupled receptors in the pufferfish Takifugu rubripes
+  year: 2011
+  category: journal
+  doi: 10.1186/1471-2105-12-s1-s3
+  pmid: null
+- title: Identifying targets for intervention by analyzing basins of attraction
+  year: 2011
+  category: conference
+  doi: 10.1142/9789814335058_0036
+  pmid: '21121062'
+- title: Learning Contextual Gene Set Interaction Networks of Glioblastoma and Identifying Subtype Specificity
+  year: 2011
+  category: conference
+  doi: null
+  pmid: null
+- title: Systematic Validation of Computationally Predicted Interaction Networks with a Literature-Derived
+    Interaction Database
+  year: 2011
+  category: conference
+  doi: null
+  pmid: null
+- title: Handbook of Research on Computational Methodologies in Gene Regulatory Networks
+  year: 2010
+  category: journal
+  doi: null
+  pmid: null
+- title: Clustering context-specific gene regulatory networks
+  year: 2010
+  category: conference
+  doi: 10.1142/9789814295291_0046
+  pmid: '19908396'
+- title: Bryce and S
+  year: 2010
+  category: book
+  doi: null
+  pmid: null
+- title: Prediction of Pair-wise Gene Interaction Using Threshold Logic, Annals of the New York Academy
+    of Sciences
+  year: 2009
+  category: journal
+  doi: null
+  pmid: null
+- title: Context-specific gene regulations in cancer gene expression data
+  year: 2009
+  category: conference
+  doi: null
+  pmid: '19213132'

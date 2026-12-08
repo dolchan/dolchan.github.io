@@ -3,15 +3,9 @@ layout: archive
 title: "CV"
 permalink: /cv-json/
 author_profile: false
-redirect_from:
-  - /resume-json
+redirect_to: /cv/
 ---
 
 {% include base_path %}
 
-{% include cv-template.html %}
-
-<div class="cv-download-links">
-  <a href="{{ base_path }}/files/cv.pdf" class="btn btn--primary">Download CV as PDF</a>
-  <a href="{{ base_path }}" class="btn btn--inverse">View Markdown CV</a>
-</div>
+<p>This page has moved to the <a href="{{ base_path }}/cv/">consolidated Curriculum Vitae</a>. You can also download the <a href="{{ base_path }}/files/Seungchan_Kim_CV.pdf">Full CV (PDF)</a> or <a href="{{ base_path }}/files/Seungchan_Kim_Resume.pdf">2-Page Executive Resume (PDF)</a>.</p>
