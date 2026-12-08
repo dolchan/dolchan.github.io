@@ -1,26 +1,83 @@
 ---
 permalink: /
-title: "About Me"
-excerpt: "About me"
+title: "Seungchan Kim, Ph.D."
+excerpt: "Chief Scientist & Executive Professor · Director, CRI Center for Computational Systems Biology"
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-I am a Chief Scientist and Executive Professor in the Department of Electrical and Computer Engineering and the Director of the CRI Center for Computational Systems Biology at **Prairie View A&M University (PVAMU)**. 
+{% include base_path %}
+{% assign p = site.data.profile %}
+{% assign sr = site.data.sync_report %}
+{% assign ongoing_grants = site.data.grants | where: "status", "ongoing" %}
+{% assign patents = site.data.publications | where: "category", "patent" %}
 
-Prior to this appointment, I led the Biocomputing Unit and served as an Associate Professor at the Integrated Cancer Genomics Division of the **Translational Genomics Research Institute (TGen)** from its inception in 2003 until 2016. I also served as an Assistant Professor in the School of Computing, Informatics, Decision Systems Engineering (CIDSE) at **Arizona State University** from 2004 to 2011.
+<p class="hub-item-authors"><strong>{{ p.role }}</strong> &middot; {{ p.director_title }}<br>
+{{ p.department }}, {{ p.college }}, {{ p.institution }}</p>
 
-My research interests focus on:
-1.  **Mathematical modeling** of molecular networks.
-2.  **Computational methods** to analyze high-throughput multi-omics data to identify disease biomarkers.
-3.  **Computational models** to diagnose patients or predict patient outcomes (e.g., disease subtypes or drug response).
+<div class="hub-download-bar" role="navigation" aria-label="Quick downloads and profiles">
+  <a class="hub-btn hub-btn--primary" href="{{ base_path }}/files/Seungchan_Kim_CV.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> Full Academic CV (PDF)</a>
+  <a class="hub-btn" href="{{ base_path }}/files/Seungchan_Kim_Resume.pdf"><i class="fas fa-file-lines" aria-hidden="true"></i> 2-Page Resume (PDF)</a>
+  <a class="hub-btn" href="{{ base_path }}/biosketch/"><i class="fas fa-id-card" aria-hidden="true"></i> ScienCV &amp; Biosketch</a>
+  <a class="hub-btn" href="{{ p.links.orcid }}" target="_blank" rel="noopener"><i class="ai ai-orcid" aria-hidden="true"></i> ORCID</a>
+  <a class="hub-btn" href="{{ p.links.myncbi }}" target="_blank" rel="noopener"><i class="ai ai-pubmed" aria-hidden="true"></i> MyNCBI</a>
+  <a class="hub-btn" href="{{ p.links.googlescholar }}" target="_blank" rel="noopener"><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar</a>
+</div>
 
-My objective is to understand the underlying mechanisms of complex diseases such as cancer and neurological disorders. Since joining PVAMU in 2017, I have secured approximately $10M in research and training funding.
+<div class="hub-metrics-grid" aria-label="Academic impact summary">
+  <div class="hub-metric-card">
+    <div class="hub-metric-value">{{ sr.counts.unified_total }}</div>
+    <div class="hub-metric-label"><a href="{{ base_path }}/publications/">Consolidated Works</a></div>
+  </div>
+  {% if p.metrics.citations_total %}
+  <div class="hub-metric-card">
+    <div class="hub-metric-value">{{ p.metrics.citations_total }}</div>
+    <div class="hub-metric-label">Google Scholar Citations</div>
+  </div>
+  <div class="hub-metric-card">
+    <div class="hub-metric-value">{{ p.metrics.h_index }} / {{ p.metrics.i10_index }}</div>
+    <div class="hub-metric-label">h-index / i10-index</div>
+  </div>
+  {% endif %}
+  <div class="hub-metric-card">
+    <div class="hub-metric-value">{{ p.funding_summary.pvamu_secured_total }}</div>
+    <div class="hub-metric-label"><a href="{{ base_path }}/grants/">PVAMU Funding ({{ ongoing_grants.size }} Active)</a></div>
+  </div>
+  <div class="hub-metric-card">
+    <div class="hub-metric-value">{{ patents.size }}</div>
+    <div class="hub-metric-label"><a href="{{ base_path }}/publications/?category=patent">Patents &amp; Filings</a></div>
+  </div>
+</div>
 
-**Current Research Projects:**
-* Pulmonary hypertension and cardio-pulmonary vascular-brain research (University of Pittsburgh School of Medicine)
-* Engineering methanogenesis (Sandia National Lab)
-* Diabetes (Texas A&M University)
-* Sorghum/wheat shoot-branching (USDA/NIFA)
+<h2>Biography &amp; Research Mission</h2>
+{% for para in p.summary_paragraphs %}
+<p>{{ para }}</p>
+{% endfor %}
+
+<h2>Research Pillars</h2>
+<div class="hub-pillars-grid">
+  {% for pillar in p.research_pillars %}
+  <div class="hub-pillar-card">
+    <h3>{{ pillar.title }}</h3>
+    <p>{{ pillar.description }}</p>
+  </div>
+  {% endfor %}
+</div>
+
+<h2>Active &amp; Recent Research Programs</h2>
+<ul>
+  {% for proj in p.current_projects %}
+  <li><strong>{{ proj.title }}</strong> — {{ proj.partners }} (<em>{{ proj.sponsor }}</em>)</li>
+  {% endfor %}
+</ul>
+<p><a href="{{ base_path }}/grants/">Explore all {{ site.data.grants.size }} funded research &amp; training grants &rarr;</a></p>
+
+<h2>Recent News &amp; Announcements</h2>
+<ul>
+  {% for post in site.posts limit:3 %}
+  <li><strong>{{ post.date | date: "%Y-%m-%d" }}</strong>: <a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a></li>
+  {% endfor %}
+</ul>
+<p><a href="{{ base_path }}/talks/">View invited talks &amp; presentations &rarr;</a></p>

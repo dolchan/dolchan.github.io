@@ -1,3 +1,6 @@
 <script type="module" src="{{ base_path }}/assets/js/main.min.js"></script>
+{% if page.enable_directory_js %}
+<script src="{{ '/assets/js/directory-filter.js' | relative_url }}" defer></script>
+{% endif %}
 
 {% include analytics.html %}

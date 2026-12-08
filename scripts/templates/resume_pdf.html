@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{ profile.name }} — Executive Resume</title>
+<style>
+  @page {
+    size: letter;
+    margin: 0.48in 0.55in 0.55in 0.55in;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 8.6pt;
+    line-height: 1.34;
+    color: #1e293b;
+    margin: 0;
+  }
+  .header-grid {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 2px solid #1e4e68;
+    padding-bottom: 7px;
+    margin-bottom: 9px;
+  }
+  h1 { font-size: 17.5pt; margin: 0 0 2px 0; color: #0f172a; }
+  .role { font-size: 9.4pt; font-weight: 600; color: #1e4e68; margin: 0; }
+  .inst { font-size: 8.4pt; color: #475569; margin: 1px 0 0 0; }
+  .contact-col { text-align: right; font-size: 8pt; line-height: 1.38; color: #334155; }
+  .contact-col a { color: #1e4e68; text-decoration: none; }
+  .kpi-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin-bottom: 9px;
+  }
+  .kpi {
+    background: #f1f5f9;
+    border-top: 2px solid #1e4e68;
+    padding: 5px 7px;
+    text-align: center;
+  }
+  .kpi-val { font-size: 11pt; font-weight: 700; color: #0f172a; }
+  .kpi-lbl { font-size: 7.2pt; text-transform: uppercase; letter-spacing: 0.03em; color: #475569; }
+  h2 {
+    font-size: 9.8pt;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #1e4e68;
+    border-bottom: 1px solid #cbd5e1;
+    padding-bottom: 1.5px;
+    margin: 8px 0 5px 0;
+    break-after: avoid;
+  }
+  p { margin: 0 0 5px 0; }
+  .comp-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 4px;
+  }
+  .comp-box {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 5px 7px;
+    border-radius: 3px;
+  }
+  .comp-title { font-weight: 700; font-size: 8.2pt; color: #1e4e68; margin-bottom: 2px; }
+  .comp-text { font-size: 7.9pt; color: #334155; }
+  .row { display: flex; gap: 10px; margin-bottom: 3.5px; break-inside: avoid; }
+  .row-date { flex: 0 0 102px; font-weight: 600; color: #334155; font-size: 8.1pt; }
+  .row-body { flex: 1; }
+  ul { margin: 2px 0 5px 0; padding-left: 16px; }
+  li { margin-bottom: 2.5px; }
+  .muted { color: #64748b; }
+</style>
+</head>
+<body>
+  <div class="header-grid">
+    <div>
+      <h1>{{ profile.name }}</h1>
+      <p class="role">{{ cv.resume.headline }}</p>
+      <p class="inst">{{ profile.department }} · {{ profile.institution }}</p>
+    </div>
+    <div class="contact-col">
+      <div><a href="mailto:{{ profile.email }}">{{ profile.email }}</a> · {{ profile.location }}</div>
+      <div><a href="{{ profile.links.website }}">dolchan.github.io</a> · <a href="https://github.com/dolchan">github.com/dolchan</a></div>
+      <div>ORCID: <a href="{{ profile.links.orcid }}">{{ profile.links.orcid_id }}</a></div>
+      <div><a href="{{ profile.links.googlescholar }}">Google Scholar</a> · <a href="{{ profile.links.myncbi }}">MyNCBI</a></div>
+    </div>
+  </div>
+
+  <div class="kpi-strip">
+    <div class="kpi">
+      <div class="kpi-val">{{ counts.unified_total }}+</div>
+      <div class="kpi-lbl">Unified Works</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-val">{% if profile.metrics.citations_total %}{{ "{:,}".format(profile.metrics.citations_total) }}{% else %}10,400+{% endif %}</div>
+      <div class="kpi-lbl">Citations (h-index {{ profile.metrics.h_index or 33 }})</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-val">~$10M / ~$50M</div>
+      <div class="kpi-lbl">PVAMU / Prior Grants</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-val">2 Granted / 5 Pending</div>
+      <div class="kpi-lbl">US Patents</div>
+    </div>
+  </div>
+
+  <h2>Executive Summary</h2>
+  <p>{{ cv.resume.executive_summary }}</p>
+
+  <h2>Core Technical &amp; Leadership Competencies</h2>
+  <div class="comp-grid">
+    {% for c in cv.resume.core_competencies %}
+      <div class="comp-box">
+        <div class="comp-title">{{ c.area }}</div>
+        <div class="comp-text">{{ c.items }}</div>
+      </div>
+    {% endfor %}
+  </div>
+
+  <h2>Leadership &amp; Academic Appointments</h2>
+  {% for a in cv.resume.key_appointments %}
+    <div class="row">
+      <div class="row-date">{{ a.period }}</div>
+      <div class="row-body"><strong>{{ a.role }}</strong>, {{ a.org }}</div>
+    </div>
+  {% endfor %}
+
+  <h2>Highlighted Research &amp; Training Grants</h2>
+  <ul>
+    {% for g in cv.resume.selected_grants %}
+      <li><strong>{{ g.title }}</strong> ({{ g.period }}) — <em>{{ g.role }}</em>, {{ g.partner }}</li>
+    {% endfor %}
+  </ul>
+
+  <h2>Selected Landmark Publications &amp; Patents</h2>
+  <ul>
+    {% for s in cv.resume.selected_highlights %}
+      <li>{{ s }}</li>
+    {% endfor %}
+  </ul>
+
+  <h2>Advisory, Editorial &amp; Federal Review Leadership</h2>
+  <ul>
+    <li><strong>Editorial Boards:</strong> Associate Editor, <em>Frontiers in Plant Science (Computational Biology)</em>, <em>J. Biological Systems</em>, <em>EURASIP J. Bioinformatics &amp; Systems Biology</em>, <em>Molecular Cancer Therapeutics</em>.</li>
+    <li><strong>Federal &amp; International Grant Panels:</strong> NIH (11+ study sections including NLM, NIDDK, BDMA, ZRG1 IMST/BST), NSF (BIO/SMB), DOD, PCORI, Michael J. Fox Foundation, Academy of Finland, INSERM (France).</li>
+    <li><strong>Awards:</strong> IEEE-BIBM Best Paper Award (2009); AACR-AstraZeneca Scholarship-in-Training Award (2002); ASAE Transactions Honorable Mention (1998).</li>
+  </ul>
+
+  <h2>Education &amp; Training</h2>
+  {% for ed in cv.education %}
+    <div class="row">
+      <div class="row-date">{{ ed.period }}</div>
+      <div class="row-body"><strong>{{ ed.degree }}</strong>, {{ ed.institution }}</div>
+    </div>
+  {% endfor %}
+</body>
+</html>

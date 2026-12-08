@@ -1,24 +1,24 @@
 ---
 layout: archive
-title: "Invited Talks"
+title: "Invited Talks & Presentations"
 permalink: /talks/
 author_profile: true
 ---
 
 {% include base_path %}
 
-2009
-======
-* **Dec 8:** "Simplist's approach to modelling human aging," Systems Biology of Human Aging, Baltimore, MD.
-* **Aug 3:** "Contextual genomic regulation in cancer," Translational Research Lunch Discussion, Scottsdale Healthcare, Scottsdale, AZ.
-* **July 7:** "Context-specific biological interactions in cancer," Systems Biology: Applications of Pathway Analysis Seminar, The Scripps Research Institute, San Diego, CA.
+<p>Selected invited seminars, workshops, and keynote presentations consolidated from CV records. For full refereed conference proceedings, see the <a href="{{ base_path }}/publications/?category=conference">Publications Directory</a>.</p>
 
-2007
-======
-* **Aug 26:** "Mining Molecular Contexts of Cancer via In-Silico Conditioning," The 2007 IEEE Workshop on Statistical Signal Processing, Madison, WI.
-
-2005
-======
-* **Sept 12:** "A Model for Contextual Regulatory Controls and Identifying Molecular Contexts in Cancers," KRIBB/NGIC, Yusong, Korea.
-* **Sept 7:** "Integrated Computational Approach for Translational Biomedical Research," National Center for Standardization for Herbal Medicine Workshop, Seoul, Korea.
-* **April 25:** "Mathematical Modeling and Computational Simulation of Gene Regulatory Networks," Biomedical Engineering Seminar, University of Arizona, Tucson, AZ.
+<div class="hub-list">
+  {% for t in site.data.cv.talks %}
+  <article class="hub-item-card">
+    <div class="hub-timeline-row" style="border-bottom: 0; padding: 0;">
+      <div class="hub-timeline-date">{{ t.date | default: t.year }}</div>
+      <div class="hub-timeline-body">
+        <strong>{{ t.title }}</strong>
+        {% if t.venue %}<div class="hub-item-venue" style="margin-bottom: 0;">{{ t.venue }}</div>{% endif %}
+      </div>
+    </div>
+  </article>
+  {% endfor %}
+</div>

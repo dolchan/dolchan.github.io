@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{ profile.name }} — Curriculum Vitae</title>
+<style>
+  @page {
+    size: letter;
+    margin: 0.6in 0.65in 0.68in 0.65in;
+  }
+  @page :first {
+    margin-top: 0.5in;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 9.2pt;
+    line-height: 1.42;
+    color: #1e293b;
+    margin: 0;
+  }
+  header {
+    border-bottom: 2px solid #1e4e68;
+    padding-bottom: 10px;
+    margin-bottom: 14px;
+  }
+  h1 {
+    font-size: 19pt;
+    margin: 0 0 3px 0;
+    color: #0f172a;
+    letter-spacing: -0.01em;
+  }
+  .subtitle {
+    font-size: 10pt;
+    color: #1e4e68;
+    font-weight: 600;
+    margin: 0 0 4px 0;
+  }
+  .affil {
+    font-size: 9pt;
+    color: #475569;
+    margin: 0 0 6px 0;
+  }
+  .contact-row {
+    font-size: 8.3pt;
+    color: #334155;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+  }
+  .contact-row a { color: #1e4e68; text-decoration: none; }
+  .metrics-bar {
+    display: flex;
+    gap: 10px;
+    background: #f1f5f9;
+    border-left: 3px solid #1e4e68;
+    padding: 7px 10px;
+    margin: 10px 0 14px 0;
+    font-size: 8.5pt;
+  }
+  .metrics-bar span { margin-right: 12px; }
+  h2 {
+    font-size: 11.2pt;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #1e4e68;
+    border-bottom: 1px solid #cbd5e1;
+    padding-bottom: 2px;
+    margin: 14px 0 7px 0;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+  h3 {
+    font-size: 9.6pt;
+    color: #0f172a;
+    margin: 8px 0 3px 0;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+  p { margin: 0 0 6px 0; }
+  ul, ol { margin: 3px 0 8px 0; padding-left: 18px; }
+  li { margin-bottom: 3.5px; }
+  .entry-row {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 5px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .entry-date {
+    flex: 0 0 135px;
+    font-weight: 600;
+    color: #334155;
+    font-size: 8.7pt;
+  }
+  .entry-body { flex: 1; }
+  .grant-item {
+    margin-bottom: 7px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .grant-title { font-weight: 600; color: #0f172a; }
+  .grant-meta { font-size: 8.5pt; color: #475569; margin: 1px 0 2px 0; }
+  .grant-desc { font-size: 8.4pt; color: #334155; }
+  .pub-item {
+    margin-bottom: 4.5px;
+    font-size: 8.7pt;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .pub-ids { color: #475569; font-size: 8pt; }
+  .pub-ids a { color: #1e4e68; text-decoration: none; }
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 18px;
+  }
+  .muted { color: #64748b; font-size: 8.3pt; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>{{ profile.name }}</h1>
+    <p class="subtitle">{{ profile.role }} · {{ profile.director_title }}</p>
+    <p class="affil">{{ profile.department }}, {{ profile.college }}, {{ profile.institution }}, {{ profile.location }}</p>
+    <div class="contact-row">
+      <span>Email: <a href="mailto:{{ profile.email }}">{{ profile.email }}</a></span>
+      <span>Web: <a href="{{ profile.links.website }}">{{ profile.links.website }}</a></span>
+      <span>ORCID: <a href="{{ profile.links.orcid }}">{{ profile.links.orcid_id }}</a></span>
+      <span>MyNCBI: <a href="{{ profile.links.myncbi }}">Bibliography</a></span>
+      <span>Google Scholar: <a href="{{ profile.links.googlescholar }}">Profile</a></span>
+    </div>
+  </header>
+
+  <div class="metrics-bar">
+    <span><strong>Total Works:</strong> {{ counts.unified_total }}</span>
+    {% if profile.metrics.citations_total %}
+      <span><strong>Citations:</strong> {{ "{:,}".format(profile.metrics.citations_total) }}</span>
+      <span><strong>h-index:</strong> {{ profile.metrics.h_index }}</span>
+      <span><strong>i10-index:</strong> {{ profile.metrics.i10_index }}</span>
+    {% endif %}
+    <span><strong>Funding Leadership:</strong> {{ profile.funding_summary.pvamu_secured_total }} (PVAMU) · {{ profile.funding_summary.prior_tgen_asu_total }} (Prior)</span>
+    <span class="muted">Updated {{ generated_date }}</span>
+  </div>
+
+  <h2>Summary</h2>
+  {% for para in profile.summary_paragraphs %}
+    <p>{{ para }}</p>
+  {% endfor %}
+
+  <h2>Education &amp; Training</h2>
+  {% for ed in cv.education %}
+    <div class="entry-row">
+      <div class="entry-date">{{ ed.period }}</div>
+      <div class="entry-body">
+        <strong>{{ ed.institution }}</strong> — {{ ed.degree }}
+        {% for d in ed.details %}<br><span class="muted">{{ d }}</span>{% endfor %}
+      </div>
+    </div>
+  {% endfor %}
+
+  <h2>Academic &amp; Research Appointments</h2>
+  {% for exp in cv.experience %}
+    <div class="entry-row">
+      <div class="entry-date">{{ exp.period }}</div>
+      <div class="entry-body">{{ exp.appointment }}</div>
+    </div>
+  {% endfor %}
+
+  <h2>Honors &amp; Awards</h2>
+  {% for h in cv.honors %}
+    <div class="entry-row">
+      <div class="entry-date">{{ h.date }}</div>
+      <div class="entry-body">{{ h.award }}</div>
+    </div>
+  {% endfor %}
+
+  <h2>Contributions to Science</h2>
+  <p>{{ cv.contributions_intro }}</p>
+  {% for c in cv.contributions_to_science %}
+    <h3>{{ loop.index }}. {{ c.title }}</h3>
+    <p>{{ c.narrative }}</p>
+  {% endfor %}
+
+  <h2>Research Support</h2>
+  <h3>Ongoing Research Support</h3>
+  {% for g in ongoing_grants %}
+    <div class="grant-item">
+      <div class="grant-title">{{ g.title }}</div>
+      <div class="grant-meta">{{ g.period }} | {{ g.agency }}{% if g.grant_number %} ({{ g.grant_number }}){% endif %} | PI: {{ g.pi }} | Role: <strong>{{ g.role }}</strong></div>
+      {% if g.description %}<div class="grant-desc">{{ g.description }}</div>{% endif %}
+    </div>
+  {% endfor %}
+
+  <h3>Completed Research Support</h3>
+  {% for g in completed_grants %}
+    <div class="grant-item">
+      <div class="grant-title">{{ g.title }}</div>
+      <div class="grant-meta">{{ g.period }} | {{ g.agency }}{% if g.grant_number %} ({{ g.grant_number }}){% endif %} | PI: {{ g.pi }} | Role: <strong>{{ g.role }}</strong></div>
+    </div>
+  {% endfor %}
+
+  <h2>Teaching Experience</h2>
+  <div class="two-col">
+    <div>
+      <h3>Prairie View A&amp;M University (2017–Present)</h3>
+      <ul>
+        {% for t in cv.teaching.pvamu %}
+          <li><strong>{{ t.code }}</strong>: {{ t.title }} ({{ t.terms }})</li>
+        {% endfor %}
+      </ul>
+    </div>
+    <div>
+      <h3>Arizona State University (2004–2011)</h3>
+      <ul>
+        {% for t in cv.teaching.asu %}
+          <li><strong>{{ t.code }}</strong>: {{ t.title }} ({{ t.terms }})</li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+
+  <h2>Mentoring</h2>
+  <div class="two-col">
+    <div>
+      <h3>Postdoctoral Fellows Supervised</h3>
+      <ul>
+        {% for m in cv.mentoring.postdocs %}<li><strong>{{ m.name }}</strong>{% if m.affiliation %} — {{ m.affiliation }}{% endif %}</li>{% endfor %}
+      </ul>
+      <h3>Ph.D. Dissertations Supervised</h3>
+      <ul>
+        {% for m in cv.mentoring.phd_students %}<li><strong>{{ m.name }}</strong>{% if m.affiliation %} — {{ m.affiliation }}{% endif %}</li>{% endfor %}
+      </ul>
+    </div>
+    <div>
+      <h3>M.S. Theses Supervised</h3>
+      <ul>
+        {% for m in cv.mentoring.ms_students %}<li><strong>{{ m.name }}</strong>{% if m.affiliation %} — {{ m.affiliation }}{% endif %}</li>{% endfor %}
+      </ul>
+      <h3>Undergraduate Researchers (FURI)</h3>
+      <ul>
+        {% for m in cv.mentoring.undergraduates %}<li>{{ m.name }} ({{ m.major }})</li>{% endfor %}
+      </ul>
+    </div>
+  </div>
+
+  <h2>Professional &amp; University Service</h2>
+  <ul>
+    <li><strong>Professional Societies:</strong> {{ cv.service.societies | join("; ") }}</li>
+    <li><strong>Associate &amp; Guest Editor:</strong> {{ (cv.service.editorial.associate_editor + cv.service.editorial.guest_editor) | join("; ") }}</li>
+    <li><strong>Grant Review Panels (NIH):</strong> {{ cv.service.grant_review.nih | join("; ") }}</li>
+    <li><strong>Grant Review Panels (NSF &amp; International):</strong> {{ (cv.service.grant_review.nsf + cv.service.grant_review.other) | join("; ") }}</li>
+    <li><strong>Journal Reviewer:</strong> {{ (cv.service.journal_review.engineering_cs + cv.service.journal_review.biomedical) | join(", ") }}</li>
+    <li><strong>Conference Committees:</strong> {{ cv.service.conference_committees | join("; ") }}</li>
+  </ul>
+
+  <h2>Refereed Journal Articles ({{ journals | length }})</h2>
+  <ol>
+    {% for p in journals %}
+      <li class="pub-item">
+        {% if p.authors %}{{ p.authors_html | safe }}. {% endif %}
+        <strong>{{ p.title }}</strong>.
+        {% if p.venue %}<em>{{ p.venue }}</em>{% endif %}{% if p.year %} ({{ p.year }}){% endif %}{% if p.volume_issue_pages %}, {{ p.volume_issue_pages }}{% endif %}.
+        <span class="pub-ids">
+          {% if p.doi %} <a href="https://doi.org/{{ p.doi }}">doi:{{ p.doi }}</a>{% endif %}
+          {% if p.pmid %} | <a href="https://pubmed.ncbi.nlm.nih.gov/{{ p.pmid }}/">PMID:{{ p.pmid }}</a>{% endif %}
+          {% if p.pmcid %} | {{ p.pmcid }}{% endif %}
+          {% if p.citations and p.citations > 0 %} | Cited by {{ p.citations }}{% endif %}
+        </span>
+      </li>
+    {% endfor %}
+  </ol>
+
+  <h2>Refereed Conference Proceedings ({{ conferences | length }})</h2>
+  <ol>
+    {% for p in conferences %}
+      <li class="pub-item">
+        {% if p.authors %}{{ p.authors_html | safe }}. {% endif %}
+        <strong>{{ p.title }}</strong>.
+        {% if p.venue %}<em>{{ p.venue }}</em>{% endif %}{% if p.year %} ({{ p.year }}){% endif %}.
+        {% if p.doi %}<span class="pub-ids"> doi:{{ p.doi }}</span>{% endif %}
+      </li>
+    {% endfor %}
+  </ol>
+
+  <h2>Patents ({{ patents | length }})</h2>
+  <ol>
+    {% for p in patents %}
+      <li class="pub-item">
+        <strong>{{ p.title }}</strong>.
+        {% if p.authors %}{{ p.authors_html | safe }}. {% endif %}
+        {% if p.patent_number %}{{ p.patent_number }}{% endif %}
+        {% if p.patent_status %} ({{ p.patent_status }}){% endif %}
+        {% if p.year %}, {{ p.year }}{% endif %}.
+      </li>
+    {% endfor %}
+  </ol>
+
+  <h2>Books &amp; Book Chapters ({{ books | length }})</h2>
+  <ol>
+    {% for p in books %}
+      <li class="pub-item">
+        {% if p.authors %}{{ p.authors_html | safe }}. {% endif %}
+        <strong>{{ p.title }}</strong>.
+        {% if p.venue %}<em>{{ p.venue }}</em>{% endif %}{% if p.year %} ({{ p.year }}){% endif %}.
+      </li>
+    {% endfor %}
+  </ol>
+
+  {% if preprints %}
+  <h2>Preprints &amp; Other Works ({{ preprints | length }})</h2>
+  <ol>
+    {% for p in preprints %}
+      <li class="pub-item">
+        {% if p.authors %}{{ p.authors_html | safe }}. {% endif %}
+        <strong>{{ p.title }}</strong>.
+        {% if p.venue %}<em>{{ p.venue }}</em>{% endif %}{% if p.year %} ({{ p.year }}){% endif %}.
+      </li>
+    {% endfor %}
+  </ol>
+  {% endif %}
+
+  <h2>Selected Invited Talks ({{ cv.talks | length }})</h2>
+  <ul>
+    {% for t in cv.talks %}
+      <li class="pub-item"><strong>{{ t.date }}</strong>: {{ t.title }}{% if t.venue %}, <em>{{ t.venue }}</em>{% endif %}</li>
+    {% endfor %}
+  </ul>
+</body>
+</html>

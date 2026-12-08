@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{ profile.name }} — NIH Biosketch Companion Draft</title>
+<style>
+  @page {
+    size: letter;
+    margin: 0.55in 0.6in 0.65in 0.6in;
+  }
+  * { box-sizing: border-box; }
+  body { font-family: Arial, Helvetica, sans-serif; font-size: 9.5pt; line-height: 1.38; color: #111827; margin: 0; }
+  .banner { border: 1.5px solid #1e4e68; padding: 8px 10px; margin-bottom: 10px; background: #f8fafc; }
+  .banner-top { display: flex; justify-content: space-between; font-weight: 700; font-size: 11pt; color: #0f172a; }
+  .meta { font-size: 8.8pt; margin-top: 4px; color: #334155; }
+  h2 { font-size: 10.5pt; background: #1e4e68; color: #ffffff; padding: 3px 8px; margin: 11px 0 6px 0; break-after: avoid; }
+  h3 { font-size: 9.5pt; margin: 7px 0 3px 0; color: #0f172a; break-after: avoid; }
+  table { width: 100%; border-collapse: collapse; margin-bottom: 8px; font-size: 8.8pt; }
+  th, td { border: 1px solid #cbd5e1; padding: 4px 6px; text-align: left; vertical-align: top; }
+  th { background: #e2e8f0; font-weight: 700; }
+  p { margin: 0 0 6px 0; }
+  ol, ul { margin: 3px 0 7px 0; padding-left: 18px; }
+  li { margin-bottom: 3px; font-size: 8.8pt; }
+</style>
+</head>
+<body>
+  <div class="banner">
+    <div class="banner-top">
+      <span>BIOGRAPHICAL SKETCH (COMPANION REFERENCE DRAFT)</span>
+      <span>ORCID: {{ profile.links.orcid_id }}</span>
+    </div>
+    <div class="meta">
+      <strong>NAME:</strong> {{ profile.name }}<br>
+      <strong>POSITION TITLE:</strong> {{ profile.role }}; {{ profile.director_title }}<br>
+      <strong>INSTITUTION:</strong> {{ profile.institution }}, {{ profile.department }}
+    </div>
+  </div>
+
+  <h2>EDUCATION / TRAINING</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Institution and Location</th>
+        <th>Degree / Training</th>
+        <th>Completion / Period</th>
+        <th>Field of Study</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for ed in cv.education %}
+      <tr>
+        <td>{{ ed.institution }}</td>
+        <td>{{ ed.degree.split(' in ')[0] if ' in ' in ed.degree else ed.degree }}</td>
+        <td>{{ ed.period }}</td>
+        <td>{{ ed.degree.split(' in ', 1)[1] if ' in ' in ed.degree else ed.degree }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+
+  <h2>A. Personal Statement</h2>
+  {% for para in profile.summary_paragraphs[:3] %}
+    <p>{{ para }}</p>
+  {% endfor %}
+
+  <h2>B. Positions, Scientific Appointments, and Honors</h2>
+  <h3>Positions and Scientific Appointments</h3>
+  <ul>
+    {% for exp in cv.experience[:10] %}
+      <li><strong>{{ exp.period }}:</strong> {{ exp.appointment }}</li>
+    {% endfor %}
+  </ul>
+  <h3>Honors</h3>
+  <ul>
+    {% for h in cv.honors %}
+      <li><strong>{{ h.date }}:</strong> {{ h.award }}</li>
+    {% endfor %}
+  </ul>
+
+  <h2>C. Contributions to Science</h2>
+  {% for c in cv.contributions_to_science %}
+    <h3>{{ loop.index }}. {{ c.title }}</h3>
+    <p>{{ c.narrative }}</p>
+    <ul>
+      {% for cit in c.key_citations[:4] %}
+        <li>{{ cit }}</li>
+      {% endfor %}
+    </ul>
+  {% endfor %}
+  <p><strong>Complete List of Published Work in MyNCBI Bibliography ({{ counts.myncbi }} items):</strong><br>
+  <a href="{{ profile.links.myncbi }}">{{ profile.links.myncbi }}</a></p>
+
+  <h2>D. Research Support (Ongoing &amp; Recently Completed)</h2>
+  <ul>
+    {% for g in ongoing_grants + completed_grants[:5] %}
+      <li><strong>{{ g.title }}</strong> ({{ g.period }}, {{ g.agency }}) — PI: {{ g.pi }} | Role: {{ g.role }}</li>
+    {% endfor %}
+  </ul>
+</body>
+</html>

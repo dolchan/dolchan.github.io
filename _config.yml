@@ -27,7 +27,7 @@ author:
   avatar           : "SKim.png"
   name             : "Seungchan Kim, Ph.D."
   pronouns         : # example: "she/her"  
-  bio              : "Chief Scientist & Executive Professor"
+  bio              : "Chief Scientist & Executive Professor · Director, CRI CCSB"
   location         : "Prairie View, TX"
   employer         : "Prairie View A&M University"
   uri              : # URL
@@ -42,7 +42,7 @@ author:
   orcid            : "https://orcid.org/0000-0003-4183-4338"
   semantic         : # URL
   ssrn             : # URL
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=seungchan+kim"
+  pubmed           : "https://www.ncbi.nlm.nih.gov/myncbi/seungchan.kim.1/bibliography/public/"
   researchgate     : # URL
   scopus           : # URL
   zotero           : # URL
@@ -191,8 +191,11 @@ exclude:
   - package.json*
   - Rakefile
   - README
+  - scripts
   - tmp
   - vendor
+  - "*.pyc"
+  - __pycache__
 keep_files:
   - .git
   - .svn
