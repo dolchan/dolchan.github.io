@@ -34,6 +34,11 @@ html[data-theme="dark"] {
   --hub-focus: #38bdf8;
 }
 
+.author__avatar img {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
 .visually-hidden:where(:not(:focus-within, :active)) {
   position: absolute !important;
   clip-path: inset(50%) !important;
