@@ -396,10 +396,16 @@ def is_same_work(a: dict[str, Any], b: dict[str, Any]) -> bool:
     return False
 
 
-def choose_better_authors(cur: str, cand: str) -> str:
+def choose_better_authors(cur: str, cand: str, title: str = "", existing_in_myncbi: bool = False) -> str:
     if not cur:
         return cand
     if not cand:
+        return cur
+    if title:
+        title_prefix = norm_title(title)[:22]
+        if title_prefix and title_prefix in norm_title(cand) and title_prefix not in norm_title(cur):
+            return cur
+    if existing_in_myncbi and "..." not in cur:
         return cur
     # Prefer non-truncated author lists over Scholar's '...'
     if "..." in cur and "..." not in cand:
@@ -570,6 +576,7 @@ def main() -> int:
     if args.use_scholar:
         metrics, fetched_scholar = fetch_scholar()
         if metrics and fetched_scholar is not None:
+            metrics["citations_display"] = f"{int(metrics['citations_total']):,}"
             scholar_works = fetched_scholar
             scholar_cache_path.write_text(
                 yaml.safe_dump(
@@ -589,6 +596,16 @@ def main() -> int:
     if not scholar_works and scholar_cache_path.exists():
         cached = yaml.safe_load(scholar_cache_path.read_text(encoding="utf-8")) or {}
         scholar_works = cached.get("works", []) or []
+
+    if profile_data and profile_data.get("metrics") and profile_data["metrics"].get("citations_total"):
+        m = profile_data["metrics"]
+        expected_disp = f"{int(m['citations_total']):,}"
+        if m.get("citations_display") != expected_disp:
+            m["citations_display"] = expected_disp
+            profile_path.write_text(
+                yaml.safe_dump(profile_data, sort_keys=False, allow_unicode=True, width=100),
+                encoding="utf-8",
+            )
 
     # Merge verified sources in richness order: myncbi -> cv -> orcid
     # Then attach Scholar citation counts & URLs onto verified works without importing Scholar homonyms/noise.
@@ -646,7 +663,12 @@ def main() -> int:
                     matched["sources"].append(source_name)
                 matched[f"in_{source_name}"] = True
                 if not attach_only:
-                    matched["authors"] = choose_better_authors(matched["authors"], clean_ws(rec.get("authors")))
+                    matched["authors"] = choose_better_authors(
+                        matched["authors"],
+                        clean_ws(rec.get("authors")),
+                        title=matched["title"],
+                        existing_in_myncbi=bool(matched.get("in_myncbi")),
+                    )
                     matched["venue"] = choose_better_venue(matched["venue"], clean_ws(rec.get("venue")))
                 if not matched.get("year") and rec.get("year"):
                     matched["year"] = rec["year"]

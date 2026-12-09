@@ -29,9 +29,8 @@
     \  note = {PMID: 42632616},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/42632616/}\n}"
 - id: kirillova2025reversal
   title: Reversal of inflammatory reprogramming by vasodilator agents in pulmonary hypertension
-  authors: Kirillova A, Sethuraman M, Dong X, Kirdar A, Speyer G, Aaraj YA, Watson A, Schneider LK, Creager
-    MD, Lafyatis R, Okawa S, Kim S, Chan SY., Reversal of inflammatory reprogramming by vasodilator agents
-    in pulmonary hypertension, ERJ Open Research
+  authors: Kirillova A, Sethuraman M, Dong X, Kirdar A, Speyer G, Al Aaraj Y, Watson A, Schneider LK,
+    Creager MD, Lafyatis R, Okawa S, Kim S, Chan SY
   year: 2025
   venue: ERJ Open Res
   volume_issue_pages: 11(1)
@@ -55,9 +54,8 @@
   bibtex_key: kirillova2025reversal
   bibtex: "@article{kirillova2025reversal,\n  title = {Reversal of inflammatory reprogramming by vasodilator\
     \ agents in pulmonary hypertension},\n  author = {Kirillova A, Sethuraman M, Dong X, Kirdar A, Speyer\
-    \ G, Aaraj YA, Watson A, Schneider LK, Creager MD, Lafyatis R, Okawa S, Kim S, Chan SY., Reversal\
-    \ of inflammatory reprogramming by vasodilator agents in pulmonary hypertension, ERJ Open Research},\n\
-    \  year = {2025},\n  journal = {ERJ Open Res},\n  doi = {10.1183/23120541.00486-2024},\n  note = {PMID:\
+    \ G, Al Aaraj Y, Watson A, Schneider LK, Creager MD, Lafyatis R, Okawa S, Kim S, Chan SY},\n  year\
+    \ = {2025},\n  journal = {ERJ Open Res},\n  doi = {10.1183/23120541.00486-2024},\n  note = {PMID:\
     \ 39811555},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/39811555/}\n}"
 - id: tai2024allele
   title: Allele-specific control of rodent and human lncRNA KMT2E-AS1 promotes hypoxic endothelial pathology
@@ -656,9 +654,9 @@
 - id: bell2018differential
   title: Differential Response of Glioma Stem Cells to Arsenic Trioxide Therapy Is Regulated by MNK1 and
     mRNA Translation
-  authors: Bell J.B., Eckerdt F., Dhruv H. D., Finlay D., Peng S., Kim S., Kroczynska B., Beauchamp E.
-    M., Alley K., Clymer J., Goldman S., Cheng S-Y., James C. D., Nakano I., Horbinski C., Mazer A. P.,
-    Vuori K., Kumthekar P., Raizer J., Berens M. E., Platanias L. C
+  authors: Bell JB, Eckerdt F, Dhruv HD, Finlay D, Peng S, Kim S, Kroczynska B, Beauchamp EM, Alley K,
+    Clymer J, Goldman S, Cheng SY, James CD, Nakano I, Horbinski C, Mazar AP, Vuori K, Kumthekar P, Raizer
+    J, Berens ME, Platanias LC
   year: 2018
   venue: Molecular Cancer Research, 2018 Jan;16(1):32-46
   volume_issue_pages: 16(1):32-46
@@ -683,12 +681,12 @@
   in_scholar: true
   bibtex_key: bell2018differential
   bibtex: "@article{bell2018differential,\n  title = {Differential Response of Glioma Stem Cells to Arsenic\
-    \ Trioxide Therapy Is Regulated by MNK1 and mRNA Translation},\n  author = {Bell J.B., Eckerdt F.,\
-    \ Dhruv H. D., Finlay D., Peng S., Kim S., Kroczynska B., Beauchamp E. M., Alley K., Clymer J., Goldman\
-    \ S., Cheng S-Y., James C. D., Nakano I., Horbinski C., Mazer A. P., Vuori K., Kumthekar P., Raizer\
-    \ J., Berens M. E., Platanias L. C},\n  year = {2018},\n  journal = {Molecular Cancer Research, 2018\
-    \ Jan;16(1):32-46},\n  doi = {10.1158/1541-7786.mcr-17-0397},\n  note = {PMID: 29042487},\n  url =\
-    \ {https://www.ncbi.nlm.nih.gov/pubmed/29042487/}\n}"
+    \ Trioxide Therapy Is Regulated by MNK1 and mRNA Translation},\n  author = {Bell JB, Eckerdt F, Dhruv\
+    \ HD, Finlay D, Peng S, Kim S, Kroczynska B, Beauchamp EM, Alley K, Clymer J, Goldman S, Cheng SY,\
+    \ James CD, Nakano I, Horbinski C, Mazar AP, Vuori K, Kumthekar P, Raizer J, Berens ME, Platanias\
+    \ LC},\n  year = {2018},\n  journal = {Molecular Cancer Research, 2018 Jan;16(1):32-46},\n  doi =\
+    \ {10.1158/1541-7786.mcr-17-0397},\n  note = {PMID: 29042487},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/29042487/}\n\
+    }"
 - id: halperin2018joint
   title: Joint analysis of matched tumor samples with varying tumor contents improves somatic variant
     calling in the absence of a germline sample
@@ -781,9 +779,8 @@
     }"
 - id: halperin2017method
   title: A method to reduce ancestry related germline false positives in tumor only somatic variant calling
-  authors: Halperin, R.F., Carpten, J.D., Manojlovic, Z., Aldrich, J., Keats, J., Byron, S., Liang, W.S.,
-    Russell, M., Enriquez, D., Claasen, A., Cherni, I., Awuah, B., Oppong, J., Wicha, M.S., Newman, L.A.,
-    Jaigge, E., Kim, S., Craig, D.W
+  authors: Halperin RF, Carpten JD, Manojlovic Z, Aldrich J, Keats J, Byron S, Liang WS, Russell M, Enriquez
+    D, Claasen A, Cherni I, Awuah B, Oppong J, Wicha MS, Newman LA, Jaigge E, Kim S, Craig DW
   year: 2017
   venue: BMC Medical Genomics, 2017 Oct; 10:61
   volume_issue_pages: 10(1):61
@@ -808,11 +805,11 @@
   in_scholar: true
   bibtex_key: halperin2017method
   bibtex: "@article{halperin2017method,\n  title = {A method to reduce ancestry related germline false\
-    \ positives in tumor only somatic variant calling},\n  author = {Halperin, R.F., Carpten, J.D., Manojlovic,\
-    \ Z., Aldrich, J., Keats, J., Byron, S., Liang, W.S., Russell, M., Enriquez, D., Claasen, A., Cherni,\
-    \ I., Awuah, B., Oppong, J., Wicha, M.S., Newman, L.A., Jaigge, E., Kim, S., Craig, D.W},\n  year\
-    \ = {2017},\n  journal = {BMC Medical Genomics, 2017 Oct; 10:61},\n  doi = {10.1186/s12920-017-0296-8},\n\
-    \  note = {PMID: 29052513},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/29052513/}\n}"
+    \ positives in tumor only somatic variant calling},\n  author = {Halperin RF, Carpten JD, Manojlovic\
+    \ Z, Aldrich J, Keats J, Byron S, Liang WS, Russell M, Enriquez D, Claasen A, Cherni I, Awuah B, Oppong\
+    \ J, Wicha MS, Newman LA, Jaigge E, Kim S, Craig DW},\n  year = {2017},\n  journal = {BMC Medical\
+    \ Genomics, 2017 Oct; 10:61},\n  doi = {10.1186/s12920-017-0296-8},\n  note = {PMID: 29052513},\n\
+    \  url = {https://www.ncbi.nlm.nih.gov/pubmed/29052513/}\n}"
 - id: tran2017contextualization
   title: Contextualization of drug-mediator relations using evidence networks
   authors: Tran HJ, Speyer G, Kiefer J, Kim S
@@ -845,8 +842,8 @@
     \ = {PMID: 28617226},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/28617226/}\n}"
 - id: vitucci2017genomic
   title: Genomic profiles of low-grade murine gliomas evolve during progression to glioblastoma
-  authors: Vitucci, M., D. M. Irvin, R. S. McNeill, R. S. Schmid, J. M. Simon, H. D. Dhruv, M. B. Siegel,
-    A. M. Werneke, R. E. Bash, S. Kim, M. E. Berens and C. R. Miller
+  authors: Vitucci M, Irvin DM, McNeill RS, Schmid RS, Simon JM, Dhruv HD, Siegel MB, Werneke AM, Bash
+    RE, Kim S, Berens ME, Miller CR
   year: 2017
   venue: Neuro Oncology 19(9):1237-1247 (
   volume_issue_pages: 19(9):1237-1247
@@ -871,15 +868,15 @@
   in_scholar: true
   bibtex_key: vitucci2017genomic
   bibtex: "@article{vitucci2017genomic,\n  title = {Genomic profiles of low-grade murine gliomas evolve\
-    \ during progression to glioblastoma},\n  author = {Vitucci, M., D. M. Irvin, R. S. McNeill, R. S.\
-    \ Schmid, J. M. Simon, H. D. Dhruv, M. B. Siegel, A. M. Werneke, R. E. Bash, S. Kim, M. E. Berens\
-    \ and C. R. Miller},\n  year = {2017},\n  journal = {Neuro Oncology 19(9):1237-1247 (},\n  doi = {10.1093/neuonc/nox050},\n\
-    \  note = {PMID: 28398584},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/28398584/}\n}"
+    \ during progression to glioblastoma},\n  author = {Vitucci M, Irvin DM, McNeill RS, Schmid RS, Simon\
+    \ JM, Dhruv HD, Siegel MB, Werneke AM, Bash RE, Kim S, Berens ME, Miller CR},\n  year = {2017},\n\
+    \  journal = {Neuro Oncology 19(9):1237-1247 (},\n  doi = {10.1093/neuonc/nox050},\n  note = {PMID:\
+    \ 28398584},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/28398584/}\n}"
 - id: yeri2017total
   title: Total Extracellular Small RNA Profiles from Plasma, Saliva, and Urine of Healthy Subjects
-  authors: Yeri, A., A. Courtright, R. Reiman, E. Carlson, T. Beecroft, A. Janss, A. Siniard, R. Richholt,
-    C. Balak, J. Rozowsky, R. Kitchen, E. Hutchins, J. Winarta, R. McCoy, M. Anastasi, S. Kim, M. Huentelman
-    and K. Van Keuren-Jensen
+  authors: Yeri A, Courtright A, Reiman R, Carlson E, Beecroft T, Janss A, Siniard A, Richholt R, Balak
+    C, Rozowsky J, Kitchen R, Hutchins E, Winarta J, McCoy R, Anastasi M, Kim S, Huentelman M, Van Keuren-Jensen
+    K
   year: 2017
   venue: 'Scientific Report 7: 44061'
   volume_issue_pages: 7:44061
@@ -904,11 +901,11 @@
   in_scholar: true
   bibtex_key: yeri2017total
   bibtex: "@article{yeri2017total,\n  title = {Total Extracellular Small RNA Profiles from Plasma, Saliva,\
-    \ and Urine of Healthy Subjects},\n  author = {Yeri, A., A. Courtright, R. Reiman, E. Carlson, T.\
-    \ Beecroft, A. Janss, A. Siniard, R. Richholt, C. Balak, J. Rozowsky, R. Kitchen, E. Hutchins, J.\
-    \ Winarta, R. McCoy, M. Anastasi, S. Kim, M. Huentelman and K. Van Keuren-Jensen},\n  year = {2017},\n\
-    \  journal = {Scientific Report 7: 44061},\n  doi = {10.1038/srep44061},\n  note = {PMID: 28303895},\n\
-    \  url = {https://www.ncbi.nlm.nih.gov/pubmed/28303895/}\n}"
+    \ and Urine of Healthy Subjects},\n  author = {Yeri A, Courtright A, Reiman R, Carlson E, Beecroft\
+    \ T, Janss A, Siniard A, Richholt R, Balak C, Rozowsky J, Kitchen R, Hutchins E, Winarta J, McCoy\
+    \ R, Anastasi M, Kim S, Huentelman M, Van Keuren-Jensen K},\n  year = {2017},\n  journal = {Scientific\
+    \ Report 7: 44061},\n  doi = {10.1038/srep44061},\n  note = {PMID: 28303895},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/28303895/}\n\
+    }"
 - id: speyer2017differential
   title: DIFFERENTIAL PATHWAY DEPENDENCY DISCOVERY ASSOCIATED WITH DRUG RESPONSE ACROSS CANCER CELL LINES
   authors: Speyer G, Mahendra D, Tran HJ, Kiefer J, Schreiber SL, Clemons PA, Dhruv H, Berens M, Kim S
@@ -942,12 +939,12 @@
     \  note = {PMID: 27897001},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/27897001/}\n}"
 - id: zheng2016comprehensive
   title: Comprehensive Pan-Genomic Characterization of Adrenocortical Carcinoma
-  authors: Zheng S., Cherniack A.D., Dewal N., Moffitt R.A., Danilova L., Murray B.A., Lerario A.M., Else
-    T., Knijnenburg T.A., Ciriello G., Kim S., Assie G., Morozova O., Akbani R., Shih J., Hoadley K.A.,
-    Choueiri T.K., Waldmann J., Mete O., Robertson A.G., Raphael B.J., Meyerson M., Demeure M.J., Beuschlein
-    F., Gill A.J., Sidhu S.B., Latronico A.C., Fragoso M.C., Cope L.M., Kebebew E., Habra M.A., Whitsett
-    T.G., Bussey K.J., Rainey W.E., Asa S.L., Bertherat J., Fassnacht M., Wheeler D.A., The Cancer Genome
-    Atlas Research Network, Hammer G.D., Giordano T.J., Verhaak R.G.W
+  authors: Zheng S, Cherniack AD, Dewal N, Moffitt RA, Danilova L, Murray BA, Lerario AM, Else T, Knijnenburg
+    TA, Ciriello G, Kim S, Assie G, Morozova O, Akbani R, Shih J, Hoadley KA, Choueiri TK, Waldmann J,
+    Mete O, Robertson AG, Wu HT, Raphael BJ, Shao L, Meyerson M, Demeure MJ, Beuschlein F, Gill AJ, Sidhu
+    SB, Almeida MQ, Fragoso MCBV, Cope LM, Kebebew E, Habra MA, Whitsett TG, Bussey KJ, Rainey WE, Asa
+    SL, Bertherat J, Fassnacht M, Wheeler DA, Cancer Genome Atlas Research Network, Hammer GD, Giordano
+    TJ, Verhaak RGW
   year: 2016
   venue: Cancer Cell
   volume_issue_pages: 30(2):363
@@ -972,18 +969,17 @@
   in_scholar: true
   bibtex_key: zheng2016comprehensive
   bibtex: "@article{zheng2016comprehensive,\n  title = {Comprehensive Pan-Genomic Characterization of\
-    \ Adrenocortical Carcinoma},\n  author = {Zheng S., Cherniack A.D., Dewal N., Moffitt R.A., Danilova\
-    \ L., Murray B.A., Lerario A.M., Else T., Knijnenburg T.A., Ciriello G., Kim S., Assie G., Morozova\
-    \ O., Akbani R., Shih J., Hoadley K.A., Choueiri T.K., Waldmann J., Mete O., Robertson A.G., Raphael\
-    \ B.J., Meyerson M., Demeure M.J., Beuschlein F., Gill A.J., Sidhu S.B., Latronico A.C., Fragoso M.C.,\
-    \ Cope L.M., Kebebew E., Habra M.A., Whitsett T.G., Bussey K.J., Rainey W.E., Asa S.L., Bertherat\
-    \ J., Fassnacht M., Wheeler D.A., The Cancer Genome Atlas Research Network, Hammer G.D., Giordano\
-    \ T.J., Verhaak R.G.W},\n  year = {2016},\n  journal = {Cancer Cell},\n  doi = {10.1016/j.ccell.2016.07.013},\n\
-    \  note = {PMID: 27505681},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/27505681/}\n}"
+    \ Adrenocortical Carcinoma},\n  author = {Zheng S, Cherniack AD, Dewal N, Moffitt RA, Danilova L,\
+    \ Murray BA, Lerario AM, Else T, Knijnenburg TA, Ciriello G, Kim S, Assie G, Morozova O, Akbani R,\
+    \ Shih J, Hoadley KA, Choueiri TK, Waldmann J, Mete O, Robertson AG, Wu HT, Raphael BJ, Shao L, Meyerson\
+    \ M, Demeure MJ, Beuschlein F, Gill AJ, Sidhu SB, Almeida MQ, Fragoso MCBV, Cope LM, Kebebew E, Habra\
+    \ MA, Whitsett TG, Bussey KJ, Rainey WE, Asa SL, Bertherat J, Fassnacht M, Wheeler DA, Cancer Genome\
+    \ Atlas Research Network, Hammer GD, Giordano TJ, Verhaak RGW},\n  year = {2016},\n  journal = {Cancer\
+    \ Cell},\n  doi = {10.1016/j.ccell.2016.07.013},\n  note = {PMID: 27505681},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/27505681/}\n\
+    }"
 - id: legendre2016pathway
   title: Pathway Implications of Aberrant Global Methylation in Adrenocortical Cancer
-  authors: Legendre C.R., Demeure M.J., Whitsett T.G., Gooden C.G., Bussey K.J., Jung S., Waibhav T.,
-    Kim S., Salhia B
+  authors: Legendre C, Demeure M, Whitsett T, Gooden G, Bussey K, Jung S, Waibhav T, Kim S, Salhia B
   year: 2016
   venue: PLOS ONE
   volume_issue_pages: 11(3)
@@ -1008,10 +1004,9 @@
   in_scholar: true
   bibtex_key: legendre2016pathway
   bibtex: "@article{legendre2016pathway,\n  title = {Pathway Implications of Aberrant Global Methylation\
-    \ in Adrenocortical Cancer},\n  author = {Legendre C.R., Demeure M.J., Whitsett T.G., Gooden C.G.,\
-    \ Bussey K.J., Jung S., Waibhav T., Kim S., Salhia B},\n  year = {2016},\n  journal = {PLOS ONE},\n\
-    \  doi = {10.1371/journal.pone.0150629},\n  url = {https://doi.org/10.1371/journal.pone.0150629}\n\
-    }"
+    \ in Adrenocortical Cancer},\n  author = {Legendre C, Demeure M, Whitsett T, Gooden G, Bussey K, Jung\
+    \ S, Waibhav T, Kim S, Salhia B},\n  year = {2016},\n  journal = {PLOS ONE},\n  doi = {10.1371/journal.pone.0150629},\n\
+    \  url = {https://doi.org/10.1371/journal.pone.0150629}\n}"
 - id: cancer2016transforming
   title: 'Transforming Big Data into Cancer-Relevant Insight: An Initial, Multi-Tier Approach to Assess
     Reproducibility and Relevance'
@@ -1077,9 +1072,8 @@
 - id: tibes2015phase
   title: Phase I study of the novel Cdc2/CDK1 and AKT inhibitor terameprocol in patients with advanced
     leukemias
-  authors: Tibes, R., McDonagh, K.T., Lekakis, L., Bogenberger, J.M., Kim, S., Frazer, N., Mohrland, S.,
-    Bassett, D., Garcia, R., Schroeder, K., Shanmugam, V., Carpten, J., Hagelstrom, R.T., Beaudry, C.,
-    Von Hoff, D., Shea, T.C
+  authors: Tibes R, McDonagh KT, Lekakis L, Bogenberger JM, Kim S, Frazer N, Mohrland S, Bassett D, Garcia
+    R, Schroeder K, Shanmugam V, Carpten J, Hagelstrom RT, Beaudry C, Von Hoff D, Shea TC
   year: 2015
   venue: Investigational New Drugs
   volume_issue_pages: 33(2):389-96
@@ -1103,11 +1097,11 @@
   in_scholar: false
   bibtex_key: tibes2015phase
   bibtex: "@article{tibes2015phase,\n  title = {Phase I study of the novel Cdc2/CDK1 and AKT inhibitor\
-    \ terameprocol in patients with advanced leukemias},\n  author = {Tibes, R., McDonagh, K.T., Lekakis,\
-    \ L., Bogenberger, J.M., Kim, S., Frazer, N., Mohrland, S., Bassett, D., Garcia, R., Schroeder, K.,\
-    \ Shanmugam, V., Carpten, J., Hagelstrom, R.T., Beaudry, C., Von Hoff, D., Shea, T.C},\n  year = {2015},\n\
-    \  journal = {Investigational New Drugs},\n  doi = {10.1007/s10637-014-0198-y},\n  note = {PMID: 25523151},\n\
-    \  url = {https://www.ncbi.nlm.nih.gov/pubmed/25523151/}\n}"
+    \ terameprocol in patients with advanced leukemias},\n  author = {Tibes R, McDonagh KT, Lekakis L,\
+    \ Bogenberger JM, Kim S, Frazer N, Mohrland S, Bassett D, Garcia R, Schroeder K, Shanmugam V, Carpten\
+    \ J, Hagelstrom RT, Beaudry C, Von Hoff D, Shea TC},\n  year = {2015},\n  journal = {Investigational\
+    \ New Drugs},\n  doi = {10.1007/s10637-014-0198-y},\n  note = {PMID: 25523151},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/25523151/}\n\
+    }"
 - id: gonzalez2015cancer
   title: 'Cancer pathways: Automatic extraction, representation, and reasoning in the ''big data'' era'
   authors: Gonzalez, G., Baral, C., Kiefer, J., Kim, S., Ye, J
@@ -1138,8 +1132,7 @@
     \ Ye, J},\n  year = {2015},\n  booktitle = {Pacific Symposium on Biocomputing}\n}"
 - id: joy2014akt
   title: AKT Pathway Genes Define 5 Prognostic Subgroups in Glioblastoma
-  authors: Joy, A., Ramesh, A. Smirnov, I., Reiser, M., Misra, A., Shapiro, W. R., Mills, G. B., Kim,
-    S., Feuerstein, B. F
+  authors: Joy A, Ramesh A, Smirnov I, Reiser M, Misra A, Shapiro W, Mills G, Kim S, Feuerstein B
   year: 2014
   venue: PLoS ONE
   volume_issue_pages: 9(7)
@@ -1164,9 +1157,9 @@
   in_scholar: true
   bibtex_key: joy2014akt
   bibtex: "@article{joy2014akt,\n  title = {AKT Pathway Genes Define 5 Prognostic Subgroups in Glioblastoma},\n\
-    \  author = {Joy, A., Ramesh, A. Smirnov, I., Reiser, M., Misra, A., Shapiro, W. R., Mills, G. B.,\
-    \ Kim, S., Feuerstein, B. F},\n  year = {2014},\n  journal = {PLoS ONE},\n  doi = {10.1371/journal.pone.0100827},\n\
-    \  url = {https://doi.org/10.1371/journal.pone.0100827}\n}"
+    \  author = {Joy A, Ramesh A, Smirnov I, Reiser M, Misra A, Shapiro W, Mills G, Kim S, Feuerstein\
+    \ B},\n  year = {2014},\n  journal = {PLoS ONE},\n  doi = {10.1371/journal.pone.0100827},\n  url =\
+    \ {https://doi.org/10.1371/journal.pone.0100827}\n}"
 - id: jung2014eddy
   title: 'EDDY: a novel statistical gene set test method to detect differential genetic dependencies'
   authors: Jung S, Kim S
@@ -1200,9 +1193,9 @@
 - id: choi2014identification
   title: Identification of distinct basal and luminal subtypes of muscle-invasive bladder cancer with
     different sensitivities to frontline chemotherapy
-  authors: Choi, W., Porten, S., Kim, S., Willis, D., Plimack, E.R., Hoffman-Censits, J., Roth, B., Cheng,
-    T., Tran, M., Lee, I., Melquist, J., Bondaruk, J., Majewski, T., Zhang, S., Pretzsch, S., Baggerly,
-    K., Siefker-Radtke, A., Czerniak, B., Dinney, C., McConkey, D.J
+  authors: Choi W, Porten S, Kim S, Willis D, Plimack ER, Hoffman-Censits J, Roth B, Cheng T, Tran M,
+    Lee IL, Melquist J, Bondaruk J, Majewski T, Zhang S, Pretzsch S, Baggerly K, Siefker-Radtke A, Czerniak
+    B, Dinney CP, McConkey DJ
   year: 2014
   venue: Cancer Cell
   volume_issue_pages: 25(2):152-65
@@ -1228,14 +1221,13 @@
   bibtex_key: choi2014identification
   bibtex: "@article{choi2014identification,\n  title = {Identification of distinct basal and luminal subtypes\
     \ of muscle-invasive bladder cancer with different sensitivities to frontline chemotherapy},\n  author\
-    \ = {Choi, W., Porten, S., Kim, S., Willis, D., Plimack, E.R., Hoffman-Censits, J., Roth, B., Cheng,\
-    \ T., Tran, M., Lee, I., Melquist, J., Bondaruk, J., Majewski, T., Zhang, S., Pretzsch, S., Baggerly,\
-    \ K., Siefker-Radtke, A., Czerniak, B., Dinney, C., McConkey, D.J},\n  year = {2014},\n  journal =\
-    \ {Cancer Cell},\n  doi = {10.1016/j.ccr.2014.01.009},\n  note = {PMID: 24525232},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/24525232/}\n\
-    }"
+    \ = {Choi W, Porten S, Kim S, Willis D, Plimack ER, Hoffman-Censits J, Roth B, Cheng T, Tran M, Lee\
+    \ IL, Melquist J, Bondaruk J, Majewski T, Zhang S, Pretzsch S, Baggerly K, Siefker-Radtke A, Czerniak\
+    \ B, Dinney CP, McConkey DJ},\n  year = {2014},\n  journal = {Cancer Cell},\n  doi = {10.1016/j.ccr.2014.01.009},\n\
+    \  note = {PMID: 24525232},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/24525232/}\n}"
 - id: staren2014initial
   title: Initial Experience with Genomic Profiling of Heavily Pretreated Breast Cancers
-  authors: Staren, E. D., Braun, D., Tan, B., Gupta, D., Kim, S., Kramer, K. Markman, M
+  authors: Staren E, Braun D, Tan B, Gupta D, Kim S, Kramer K, Markman M
   year: 2014
   venue: Annals of Surgical Oncology
   volume_issue_pages: 21(10)
@@ -1260,15 +1252,15 @@
   in_scholar: true
   bibtex_key: staren2014initial
   bibtex: "@article{staren2014initial,\n  title = {Initial Experience with Genomic Profiling of Heavily\
-    \ Pretreated Breast Cancers},\n  author = {Staren, E. D., Braun, D., Tan, B., Gupta, D., Kim, S.,\
-    \ Kramer, K. Markman, M},\n  year = {2014},\n  journal = {Annals of Surgical Oncology},\n  doi = {10.1245/s10434-014-3925-x},\n\
+    \ Pretreated Breast Cancers},\n  author = {Staren E, Braun D, Tan B, Gupta D, Kim S, Kramer K, Markman\
+    \ M},\n  year = {2014},\n  journal = {Annals of Surgical Oncology},\n  doi = {10.1245/s10434-014-3925-x},\n\
     \  url = {https://doi.org/10.1245/s10434-014-3925-x}\n}"
 - id: paoloni2014prospective
   title: Prospective molecular profiling of canine cancers provides a clinically relevant comparative
     model for evaluating personalized medicine (PMed) trials
-  authors: Paoloni, M., Webb, C., Mazcko, C., Cherba, D., Lana, S., Ehrhart, E.J., Charles, B., Fehling,
-    H, Kumar, L., Vail, D., Henson, M., Childress, M., Kitchell, B., Kingsley, C., Kim, S., Neff, M.,
-    Davis, B., Khanna, C. and Trent, J
+  authors: Paoloni M, Webb C, Mazcko C, Cherba D, Hendricks W, Lana S, Ehrhart EJ, Charles B, Fehling
+    H, Kumar L, Vail D, Henson M, Childress M, Kitchell B, Kingsley C, Kim S, Neff M, Davis B, Khanna
+    C, Trent J
   year: 2014
   venue: PLoS One
   volume_issue_pages: 9(3):e90028
@@ -1294,11 +1286,10 @@
   bibtex_key: paoloni2014prospective
   bibtex: "@article{paoloni2014prospective,\n  title = {Prospective molecular profiling of canine cancers\
     \ provides a clinically relevant comparative model for evaluating personalized medicine (PMed) trials},\n\
-    \  author = {Paoloni, M., Webb, C., Mazcko, C., Cherba, D., Lana, S., Ehrhart, E.J., Charles, B.,\
-    \ Fehling, H, Kumar, L., Vail, D., Henson, M., Childress, M., Kitchell, B., Kingsley, C., Kim, S.,\
-    \ Neff, M., Davis, B., Khanna, C. and Trent, J},\n  year = {2014},\n  journal = {PLoS One},\n  doi\
-    \ = {10.1371/journal.pone.0090028},\n  note = {PMID: 24637659},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/24637659/}\n\
-    }"
+    \  author = {Paoloni M, Webb C, Mazcko C, Cherba D, Hendricks W, Lana S, Ehrhart EJ, Charles B, Fehling\
+    \ H, Kumar L, Vail D, Henson M, Childress M, Kitchell B, Kingsley C, Kim S, Neff M, Davis B, Khanna\
+    \ C, Trent J},\n  year = {2014},\n  journal = {PLoS One},\n  doi = {10.1371/journal.pone.0090028},\n\
+    \  note = {PMID: 24637659},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/24637659/}\n}"
 - id: verdicchio2014template
   title: Template-based intervention in Boolean network models of biological systems
   authors: Verdicchio MP, Kim S
@@ -1383,8 +1374,8 @@
     \ = {US Patent Office},\n  note = {Patent US 20140195165 A1 (Pending)}\n}"
 - id: burgos2013identification
   title: Identification of extracellular miRNA in human cerebrospinal fluid by next-generation sequencing
-  authors: Burgos, K.L., Javaherian, A., Bomprezzi R., Ghaffari, L., Rhodes, S., Courtright, A., Tembe,
-    W., Kim, S., Metpally, R., Keuren-Jensen K.V
+  authors: Burgos KL, Javaherian A, Bomprezzi R, Ghaffari L, Rhodes S, Courtright A, Tembe W, Kim S, Metpally
+    R, Van Keuren-Jensen K
   year: 2013
   venue: RNA 19(5):712-22
   volume_issue_pages: 19(5):712-22
@@ -1409,13 +1400,13 @@
   in_scholar: true
   bibtex_key: burgos2013identification
   bibtex: "@article{burgos2013identification,\n  title = {Identification of extracellular miRNA in human\
-    \ cerebrospinal fluid by next-generation sequencing},\n  author = {Burgos, K.L., Javaherian, A., Bomprezzi\
-    \ R., Ghaffari, L., Rhodes, S., Courtright, A., Tembe, W., Kim, S., Metpally, R., Keuren-Jensen K.V},\n\
-    \  year = {2013},\n  journal = {RNA 19(5):712-22},\n  doi = {10.1261/rna.036863.112},\n  note = {PMID:\
-    \ 23525801},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/23525801/}\n}"
+    \ cerebrospinal fluid by next-generation sequencing},\n  author = {Burgos KL, Javaherian A, Bomprezzi\
+    \ R, Ghaffari L, Rhodes S, Courtright A, Tembe W, Kim S, Metpally R, Van Keuren-Jensen K},\n  year\
+    \ = {2013},\n  journal = {RNA 19(5):712-22},\n  doi = {10.1261/rna.036863.112},\n  note = {PMID: 23525801},\n\
+    \  url = {https://www.ncbi.nlm.nih.gov/pubmed/23525801/}\n}"
 - id: jung2013learning
   title: Learning contextual gene set interaction networks of cancer with condition specificity
-  authors: Jung, S., Verdicchio, M., Kiefer, J., Von Hoff D., Berens, M., Bittner, M., Kim, S
+  authors: Jung S, Verdicchio M, Kiefer J, Von Hoff D, Berens M, Bittner M, Kim S
   year: 2013
   venue: BMC Genomics 2/2013 14(1):110
   volume_issue_pages: 14:110
@@ -1440,16 +1431,14 @@
   in_scholar: true
   bibtex_key: jung2013learning
   bibtex: "@article{jung2013learning,\n  title = {Learning contextual gene set interaction networks of\
-    \ cancer with condition specificity},\n  author = {Jung, S., Verdicchio, M., Kiefer, J., Von Hoff\
-    \ D., Berens, M., Bittner, M., Kim, S},\n  year = {2013},\n  journal = {BMC Genomics 2/2013 14(1):110},\n\
-    \  doi = {10.1186/1471-2164-14-110},\n  note = {PMID: 23418942},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/23418942/}\n\
-    }"
+    \ cancer with condition specificity},\n  author = {Jung S, Verdicchio M, Kiefer J, Von Hoff D, Berens\
+    \ M, Bittner M, Kim S},\n  year = {2013},\n  journal = {BMC Genomics 2/2013 14(1):110},\n  doi = {10.1186/1471-2164-14-110},\n\
+    \  note = {PMID: 23418942},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/23418942/}\n}"
 - id: baker2013uncovering
   title: 'Uncovering the biology of multiple myeloma among African Americans: a comprehensive genomics
     approach'
-  authors: Baker A.S., Braggio, E., Jacobus, S., Jung, S., Larson, D., Therneau, T.M., Dispenzieri, A.,
-    Van Wier, S., Ahmann, G.J., Levy, J., Perkins, L.M., Kim, S., Henderson, K.J., Vesole, D.H., Rajkumar,
-    S.V., Jelinek, D.F., Carpten, J., Fonseca, R
+  authors: Baker A, Braggio E, Jacobus S, Jung S, Larson D, Therneau T, Dispenzieri A, Van Wier SA, Ahmann
+    G, Levy J, Perkins L, Kim S, Henderson K, Vesole D, Rajkumar SV, Jelinek DF, Carpten J, Fonseca R
   year: 2013
   venue: Blood 121(16):3147-52
   volume_issue_pages: 121(16):3147-52
@@ -1474,11 +1463,11 @@
   in_scholar: true
   bibtex_key: baker2013uncovering
   bibtex: "@article{baker2013uncovering,\n  title = {Uncovering the biology of multiple myeloma among\
-    \ African Americans: a comprehensive genomics approach},\n  author = {Baker A.S., Braggio, E., Jacobus,\
-    \ S., Jung, S., Larson, D., Therneau, T.M., Dispenzieri, A., Van Wier, S., Ahmann, G.J., Levy, J.,\
-    \ Perkins, L.M., Kim, S., Henderson, K.J., Vesole, D.H., Rajkumar, S.V., Jelinek, D.F., Carpten, J.,\
-    \ Fonseca, R},\n  year = {2013},\n  journal = {Blood 121(16):3147-52},\n  doi = {10.1182/blood-2012-07-443606},\n\
-    \  note = {PMID: 23422747},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/23422747/}\n}"
+    \ African Americans: a comprehensive genomics approach},\n  author = {Baker A, Braggio E, Jacobus\
+    \ S, Jung S, Larson D, Therneau T, Dispenzieri A, Van Wier SA, Ahmann G, Levy J, Perkins L, Kim S,\
+    \ Henderson K, Vesole D, Rajkumar SV, Jelinek DF, Carpten J, Fonseca R},\n  year = {2013},\n  journal\
+    \ = {Blood 121(16):3147-52},\n  doi = {10.1182/blood-2012-07-443606},\n  note = {PMID: 23422747},\n\
+    \  url = {https://www.ncbi.nlm.nih.gov/pubmed/23422747/}\n}"
 - id: jung2013identifying
   title: Identifying Potential Subtypes of Melanoma based on Pathway Activity Profiles
   authors: Jung S, Kim S
@@ -1508,7 +1497,7 @@
     \ = {2-4, 2013, JW Marriott, Seoul, Korea (oral presentation)}\n}"
 - id: jung2012dna
   title: DNA methylation in multiple myeloma is weakly associated with gene transcription
-  authors: Jung, S., Kim, S., Gale, M., Cherni, I., Fonseca, R., Carpten, J., Salhia, B
+  authors: Jung S, Kim S, Gale M, Cherni I, Fonseca R, Carpten J, Salhia B
   year: 2012
   venue: PLoS One 2012;7(12):e52626
   volume_issue_pages: 7(12):e52626
@@ -1533,14 +1522,14 @@
   in_scholar: true
   bibtex_key: jung2012dna
   bibtex: "@article{jung2012dna,\n  title = {DNA methylation in multiple myeloma is weakly associated\
-    \ with gene transcription},\n  author = {Jung, S., Kim, S., Gale, M., Cherni, I., Fonseca, R., Carpten,\
-    \ J., Salhia, B},\n  year = {2012},\n  journal = {PLoS One 2012;7(12):e52626},\n  doi = {10.1371/journal.pone.0052626},\n\
+    \ with gene transcription},\n  author = {Jung S, Kim S, Gale M, Cherni I, Fonseca R, Carpten J, Salhia\
+    \ B},\n  year = {2012},\n  journal = {PLoS One 2012;7(12):e52626},\n  doi = {10.1371/journal.pone.0052626},\n\
     \  note = {PMID: 23285118},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/23285118/}\n}"
 - id: loftus2012mirna
   title: 'miRNA expression profiling in migrating glioblastoma cells: regulation of cell migration and
     invasion by miR-23b via targeting of Pyk2'
-  authors: Loftus, J.C., Ross, J.T., Paquette, K.M., Paulino, V.M., Nasser, S., Yang, Z., Kloss, J., Kim,
-    S, Berens, M.E., Tran, N.L
+  authors: Loftus JC, Ross JT, Paquette KM, Paulino VM, Nasser S, Yang Z, Kloss J, Kim S, Berens ME, Tran
+    NL
   year: 2012
   venue: 'PLoS One 2012, 7(6):e39818. PMCID: 3382150'
   volume_issue_pages: 7(6):e39818
@@ -1566,10 +1555,9 @@
   bibtex_key: loftus2012mirna
   bibtex: "@article{loftus2012mirna,\n  title = {miRNA expression profiling in migrating glioblastoma\
     \ cells: regulation of cell migration and invasion by miR-23b via targeting of Pyk2},\n  author =\
-    \ {Loftus, J.C., Ross, J.T., Paquette, K.M., Paulino, V.M., Nasser, S., Yang, Z., Kloss, J., Kim,\
-    \ S, Berens, M.E., Tran, N.L},\n  year = {2012},\n  journal = {PLoS One 2012, 7(6):e39818. PMCID:\
-    \ 3382150},\n  doi = {10.1371/journal.pone.0039818},\n  note = {PMID: 22745829},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/22745829/}\n\
-    }"
+    \ {Loftus JC, Ross JT, Paquette KM, Paulino VM, Nasser S, Yang Z, Kloss J, Kim S, Berens ME, Tran\
+    \ NL},\n  year = {2012},\n  journal = {PLoS One 2012, 7(6):e39818. PMCID: 3382150},\n  doi = {10.1371/journal.pone.0039818},\n\
+    \  note = {PMID: 22745829},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/22745829/}\n}"
 - id: gowda2012threshold
   title: 'Threshold Logic Properties and Methods: Applications to Post-CMOS Design Automation and Gene
     Regulation Modeling'
@@ -1625,8 +1613,7 @@
     }"
 - id: nasser2011biomarkers
   title: Biomarkers associated with metastasis of lung cancer to brain predict patient survival
-  authors: Nasser, S., Ranade, A.R., Sridhar, S., Haney, L., Korn, R.L., Gotway, M.B., Weiss, G., Kim,
-    S
+  authors: Nasser S, Ranade AR, Sridhar S, Haney L, Korn RL, Gotway MB, Weiss GJ, Kim S
   year: 2011
   venue: International Journal of Data Mining and Bioinformatics
   volume_issue_pages: 5(3):287-307
@@ -1651,15 +1638,15 @@
   in_scholar: true
   bibtex_key: nasser2011biomarkers
   bibtex: "@article{nasser2011biomarkers,\n  title = {Biomarkers associated with metastasis of lung cancer\
-    \ to brain predict patient survival},\n  author = {Nasser, S., Ranade, A.R., Sridhar, S., Haney, L.,\
-    \ Korn, R.L., Gotway, M.B., Weiss, G., Kim, S},\n  year = {2011},\n  journal = {International Journal\
-    \ of Data Mining and Bioinformatics},\n  doi = {10.1504/ijdmb.2011.040385},\n  note = {PMID: 21805824},\n\
-    \  url = {https://www.ncbi.nlm.nih.gov/pubmed/21805824/}\n}"
+    \ to brain predict patient survival},\n  author = {Nasser S, Ranade AR, Sridhar S, Haney L, Korn RL,\
+    \ Gotway MB, Weiss GJ, Kim S},\n  year = {2011},\n  journal = {International Journal of Data Mining\
+    \ and Bioinformatics},\n  doi = {10.1504/ijdmb.2011.040385},\n  note = {PMID: 21805824},\n  url =\
+    \ {https://www.ncbi.nlm.nih.gov/pubmed/21805824/}\n}"
 - id: arora2011microrna
   title: MicroRNA-328 is associated with (non-small) cell lung cancer (NSCLC) brain metastasis and mediates
     NSCLC migration
-  authors: Arora, S., Ranade, A.R., Tran, N.L., Nasser, S., Sridhar, S., Korn, R.L., Ross, J.T.D., Dhruv,
-    H., Nelson, K., Sibenaller, Z., Ryken, T., Gotway, M.B., Kim, S., Weiss, G.J
+  authors: Arora S, Ranade AR, Tran NL, Nasser S, Sridhar S, Korn RL, Ross JT, Dhruv H, Foss KM, Sibenaller
+    Z, Ryken T, Gotway MB, Kim S, Weiss GJ
   year: 2011
   venue: International Journal of Cancer
   volume_issue_pages: 129(11):2621-31
@@ -1684,10 +1671,10 @@
   in_scholar: true
   bibtex_key: arora2011microrna
   bibtex: "@article{arora2011microrna,\n  title = {MicroRNA-328 is associated with (non-small) cell lung\
-    \ cancer (NSCLC) brain metastasis and mediates NSCLC migration},\n  author = {Arora, S., Ranade, A.R.,\
-    \ Tran, N.L., Nasser, S., Sridhar, S., Korn, R.L., Ross, J.T.D., Dhruv, H., Nelson, K., Sibenaller,\
-    \ Z., Ryken, T., Gotway, M.B., Kim, S., Weiss, G.J},\n  year = {2011},\n  journal = {International\
-    \ Journal of Cancer},\n  doi = {10.1002/ijc.25939},\n  note = {PMID: 21448905},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/21448905/}\n\
+    \ cancer (NSCLC) brain metastasis and mediates NSCLC migration},\n  author = {Arora S, Ranade AR,\
+    \ Tran NL, Nasser S, Sridhar S, Korn RL, Ross JT, Dhruv H, Foss KM, Sibenaller Z, Ryken T, Gotway\
+    \ MB, Kim S, Weiss GJ},\n  year = {2011},\n  journal = {International Journal of Cancer},\n  doi =\
+    \ {10.1002/ijc.25939},\n  note = {PMID: 21448905},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/21448905/}\n\
     }"
 - id: sarkar2011g
   title: The G protein-coupled receptors in the pufferfish Takifugu rubripes
@@ -1861,7 +1848,7 @@
     \ in Gene Regulatory Networks},\n  author = {Bryce D, Kim S},\n  year = {2010}\n}"
 - id: bryce2010planning
   title: Planning Interventions in Biological Networks
-  authors: Bryce, D., Verdicchio, M., Kim, S
+  authors: Bryce D, Kim S
   year: 2010
   venue: ACM Transactions on Intelligent Systems and Technology
   volume_issue_pages: 1(2)
@@ -1886,8 +1873,8 @@
   in_scholar: true
   bibtex_key: bryce2010planning
   bibtex: "@article{bryce2010planning,\n  title = {Planning Interventions in Biological Networks},\n \
-    \ author = {Bryce, D., Verdicchio, M., Kim, S},\n  year = {2010},\n  journal = {ACM Transactions on\
-    \ Intelligent Systems and Technology},\n  doi = {10.1145/1869397.1869400},\n  url = {https://doi.org/10.1145/1869397.1869400}\n\
+    \ author = {Bryce D, Kim S},\n  year = {2010},\n  journal = {ACM Transactions on Intelligent Systems\
+    \ and Technology},\n  doi = {10.1145/1869397.1869400},\n  url = {https://doi.org/10.1145/1869397.1869400}\n\
     }"
 - id: ramesh2010clustering
   title: Clustering context-specific gene regulatory networks
@@ -2093,7 +2080,7 @@
     \  url = {https://www.ncbi.nlm.nih.gov/pubmed/19348649/}\n}"
 - id: sen2009context
   title: Context-specific gene regulations in cancer gene expression data
-  authors: Sen, I., Verdicchio, M., Jung, S., Trevino, R., Bittner, M. and Kim, S
+  authors: Sen I, Verdicchio MP, Jung S, Trevino R, Bittner M, Kim S
   year: 2009
   venue: Jan 5-9, 2009, Big Island, Hawaii, US
   volume_issue_pages: :75-86
@@ -2117,13 +2104,12 @@
   in_scholar: true
   bibtex_key: sen2009context
   bibtex: "@inproceedings{sen2009context,\n  title = {Context-specific gene regulations in cancer gene\
-    \ expression data},\n  author = {Sen, I., Verdicchio, M., Jung, S., Trevino, R., Bittner, M. and Kim,\
-    \ S},\n  year = {2009},\n  booktitle = {Jan 5-9, 2009, Big Island, Hawaii, US},\n  note = {PMID: 19213132},\n\
+    \ expression data},\n  author = {Sen I, Verdicchio MP, Jung S, Trevino R, Bittner M, Kim S},\n  year\
+    \ = {2009},\n  booktitle = {Jan 5-9, 2009, Big Island, Hawaii, US},\n  note = {PMID: 19213132},\n\
     \  url = {https://www.ncbi.nlm.nih.gov/pubmed/19213132/}\n}"
 - id: nasser2009identifying
   title: Identifying miRNA and imaging features associated with metastasis of lung cancer to the brain
-  authors: Nasser, S., Ranade, A. R., Sridhart, S., Haney, L., Korn, R. L., Gotway, M. B., Weiss, G. J.,
-    Kim, S
+  authors: Nasser S, Ranade A, Sridhart S, Haney L, Korn R, Gotway M, Weiss G, Kim S
   year: 2009
   venue: (best paper award)
   volume_issue_pages: ''
@@ -2147,13 +2133,12 @@
   in_scholar: true
   bibtex_key: nasser2009identifying
   bibtex: "@inproceedings{nasser2009identifying,\n  title = {Identifying miRNA and imaging features associated\
-    \ with metastasis of lung cancer to the brain},\n  author = {Nasser, S., Ranade, A. R., Sridhart,\
-    \ S., Haney, L., Korn, R. L., Gotway, M. B., Weiss, G. J., Kim, S},\n  year = {2009},\n  booktitle\
-    \ = {(best paper award)}\n}"
+    \ with metastasis of lung cancer to the brain},\n  author = {Nasser S, Ranade A, Sridhart S, Haney\
+    \ L, Korn R, Gotway M, Weiss G, Kim S},\n  year = {2009},\n  booktitle = {(best paper award)}\n}"
 - id: nasser2009silico
   title: In-silico conditioning of microRNA to identify potential biomarkers from serum for pancreatic
     cancer
-  authors: Nasser, S., Weiss, G. J., Ranade, A. R., and Kim, S
+  authors: Nasser S, Weiss G, Ranade A, Kim S
   year: 2009
   venue: IEEE GENSIPS 2009, May 17-19, 2009, Minneapolis, MN, USA
   volume_issue_pages: ''
@@ -2177,12 +2162,12 @@
   in_scholar: true
   bibtex_key: nasser2009silico
   bibtex: "@inproceedings{nasser2009silico,\n  title = {In-silico conditioning of microRNA to identify\
-    \ potential biomarkers from serum for pancreatic cancer},\n  author = {Nasser, S., Weiss, G. J., Ranade,\
-    \ A. R., and Kim, S},\n  year = {2009},\n  booktitle = {IEEE GENSIPS 2009, May 17-19, 2009, Minneapolis,\
-    \ MN, USA}\n}"
+    \ potential biomarkers from serum for pancreatic cancer},\n  author = {Nasser S, Weiss G, Ranade A,\
+    \ Kim S},\n  year = {2009},\n  booktitle = {IEEE GENSIPS 2009, May 17-19, 2009, Minneapolis, MN, USA}\n\
+    }"
 - id: stephan2008adrenocortical
   title: Adrenocortical carcinoma survival rates correlated to genomic copy number variants
-  authors: Stephan, E.A, Chung, T-H, Grant, C.S., Kim, S. Von Hoff, D.D., Trent J.M. and Demeure, M.J
+  authors: Stephan EA, Chung TH, Grant CS, Kim S, Von Hoff DD, Trent JM, Demeure MJ
   year: 2008
   venue: Molecular Cancer Therapeutics
   volume_issue_pages: 7(2):425-31
@@ -2207,13 +2192,13 @@
   in_scholar: true
   bibtex_key: stephan2008adrenocortical
   bibtex: "@article{stephan2008adrenocortical,\n  title = {Adrenocortical carcinoma survival rates correlated\
-    \ to genomic copy number variants},\n  author = {Stephan, E.A, Chung, T-H, Grant, C.S., Kim, S. Von\
-    \ Hoff, D.D., Trent J.M. and Demeure, M.J},\n  year = {2008},\n  journal = {Molecular Cancer Therapeutics},\n\
-    \  doi = {10.1158/1535-7163.mct-07-0267},\n  note = {PMID: 18281524},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/18281524/}\n\
+    \ to genomic copy number variants},\n  author = {Stephan EA, Chung TH, Grant CS, Kim S, Von Hoff DD,\
+    \ Trent JM, Demeure MJ},\n  year = {2008},\n  journal = {Molecular Cancer Therapeutics},\n  doi =\
+    \ {10.1158/1535-7163.mct-07-0267},\n  note = {PMID: 18281524},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/18281524/}\n\
     }"
 - id: tembe2008parallel
   title: Parallel programming to identify cellular contexts
-  authors: Tembe, W., Zhang, S., Raghavan, S., Lowey, J., Kim, S., Suh, E
+  authors: Tembe W, Zhang S, Raghavan S, Lowey J, Kim S, Suh E
   year: 2008
   venue: IEEE GENSIPS 2008, Jun 8-10, 2008, Phoenix, AZ, USA
   volume_issue_pages: ''
@@ -2237,8 +2222,8 @@
   in_scholar: true
   bibtex_key: tembe2008parallel
   bibtex: "@inproceedings{tembe2008parallel,\n  title = {Parallel programming to identify cellular contexts},\n\
-    \  author = {Tembe, W., Zhang, S., Raghavan, S., Lowey, J., Kim, S., Suh, E},\n  year = {2008},\n\
-    \  booktitle = {IEEE GENSIPS 2008, Jun 8-10, 2008, Phoenix, AZ, USA}\n}"
+    \  author = {Tembe W, Zhang S, Raghavan S, Lowey J, Kim S, Suh E},\n  year = {2008},\n  booktitle\
+    \ = {IEEE GENSIPS 2008, Jun 8-10, 2008, Phoenix, AZ, USA}\n}"
 - id: gowda2008threshold
   title: Threshold logic gene regulatory model-Prediction of dorsal-ventral patterning and hardware-based
     simulation of drosophila
@@ -2271,7 +2256,7 @@
     \ Madeira – Portugal}\n}"
 - id: brun2007comparison
   title: Comparison of Gene Regulatory Networks via Steady-State Trajectories
-  authors: Brun, M., Kim, S., Choi, W. and Dougherty, E.R
+  authors: Brun M, Kim S, Choi W, Dougherty E
   year: 2007
   venue: EURASIP Journal on Bioinformatics and Systems Biology
   volume_issue_pages: '2007'
@@ -2296,9 +2281,9 @@
   in_scholar: true
   bibtex_key: brun2007comparison
   bibtex: "@article{brun2007comparison,\n  title = {Comparison of Gene Regulatory Networks via Steady-State\
-    \ Trajectories},\n  author = {Brun, M., Kim, S., Choi, W. and Dougherty, E.R},\n  year = {2007},\n\
-    \  journal = {EURASIP Journal on Bioinformatics and Systems Biology},\n  doi = {10.1155/2007/82702},\n\
-    \  url = {https://doi.org/10.1155/2007/82702}\n}"
+    \ Trajectories},\n  author = {Brun M, Kim S, Choi W, Dougherty E},\n  year = {2007},\n  journal =\
+    \ {EURASIP Journal on Bioinformatics and Systems Biology},\n  doi = {10.1155/2007/82702},\n  url =\
+    \ {https://doi.org/10.1155/2007/82702}\n}"
 - id: kim2007computational
   title: 'Computational Systems Bioinformatics: (Volume 6)'
   authors: Kim S, Sen I, Bittner M
@@ -2326,8 +2311,8 @@
     \  author = {Kim S, Sen I, Bittner M},\n  year = {2007}\n}"
 - id: liu2007germline
   title: Germline copy number polymorphisms involving larger than 100 kb are uncommon in normal subjects
-  authors: Liu, W., Chang, B., Li, T., Dimitrov, L., Kim, S., Kim, J.W., Turner, A.R., Meyers, D.A., Trent,
-    J.M., Zheng, S.L., Isaacs, W.B. and Xu, J
+  authors: Liu W, Chang B, Li T, Dimitrov L, Kim S, Kim JW, Turner AR, Meyers DA, Trent JM, Zheng SL,
+    Isaacs WB, Xu J
   year: 2007
   venue: Prostate
   volume_issue_pages: 67(3):227-33
@@ -2352,15 +2337,15 @@
   in_scholar: true
   bibtex_key: liu2007germline
   bibtex: "@article{liu2007germline,\n  title = {Germline copy number polymorphisms involving larger than\
-    \ 100 kb are uncommon in normal subjects},\n  author = {Liu, W., Chang, B., Li, T., Dimitrov, L.,\
-    \ Kim, S., Kim, J.W., Turner, A.R., Meyers, D.A., Trent, J.M., Zheng, S.L., Isaacs, W.B. and Xu, J},\n\
-    \  year = {2007},\n  journal = {Prostate},\n  doi = {10.1002/pros.20441},\n  note = {PMID: 17192880},\n\
-    \  url = {https://www.ncbi.nlm.nih.gov/pubmed/17192880/}\n}"
+    \ 100 kb are uncommon in normal subjects},\n  author = {Liu W, Chang B, Li T, Dimitrov L, Kim S, Kim\
+    \ JW, Turner AR, Meyers DA, Trent JM, Zheng SL, Isaacs WB, Xu J},\n  year = {2007},\n  journal = {Prostate},\n\
+    \  doi = {10.1002/pros.20441},\n  note = {PMID: 17192880},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/17192880/}\n\
+    }"
 - id: chng2007molecular
   title: Molecular dissection of hyperdiploid multiple myeloma by gene expression profiling
-  authors: Chng, W.J., Kumar, S., Wier, S.V., Ahmann, G.J., Price-Troska, T., Henderson, K., Chung, T.-H.,
-    Kim, S., Mulligan, G., Bryant, B., Carpten, J., Gertz, M., Rajkumar, S.V., Lacy, M., Dispenzieri,
-    A., Kyle, R.A., Greipp, P.R., Bergsagel, P.L. and Fonseca, R
+  authors: Chng WJ, Kumar S, Vanwier S, Ahmann G, Price-Troska T, Henderson K, Chung TH, Kim S, Mulligan
+    G, Bryant B, Carpten J, Gertz M, Rajkumar SV, Lacy M, Dispenzieri A, Kyle R, Greipp P, Bergsagel PL,
+    Fonseca R
   year: 2007
   venue: Cancer Research
   volume_issue_pages: 67(7):2982-9
@@ -2385,14 +2370,14 @@
   in_scholar: true
   bibtex_key: chng2007molecular
   bibtex: "@article{chng2007molecular,\n  title = {Molecular dissection of hyperdiploid multiple myeloma\
-    \ by gene expression profiling},\n  author = {Chng, W.J., Kumar, S., Wier, S.V., Ahmann, G.J., Price-Troska,\
-    \ T., Henderson, K., Chung, T.-H., Kim, S., Mulligan, G., Bryant, B., Carpten, J., Gertz, M., Rajkumar,\
-    \ S.V., Lacy, M., Dispenzieri, A., Kyle, R.A., Greipp, P.R., Bergsagel, P.L. and Fonseca, R},\n  year\
-    \ = {2007},\n  journal = {Cancer Research},\n  doi = {10.1158/0008-5472.can-06-4046},\n  note = {PMID:\
-    \ 17409404},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/17409404/}\n}"
+    \ by gene expression profiling},\n  author = {Chng WJ, Kumar S, Vanwier S, Ahmann G, Price-Troska\
+    \ T, Henderson K, Chung TH, Kim S, Mulligan G, Bryant B, Carpten J, Gertz M, Rajkumar SV, Lacy M,\
+    \ Dispenzieri A, Kyle R, Greipp P, Bergsagel PL, Fonseca R},\n  year = {2007},\n  journal = {Cancer\
+    \ Research},\n  doi = {10.1158/0008-5472.can-06-4046},\n  note = {PMID: 17409404},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/17409404/}\n\
+    }"
 - id: kim2007learning
   title: Learning Context-Specific Gene Regulatory Networks via In-Silico Conditioning
-  authors: Kim, S., Sen, I., Raghavan, S., Dougherty, E.R. and Bittner, M.L
+  authors: Kim S, Roy I, Raghavan S, Dougherty E, Bittner M
   year: 2007
   venue: IEEE GENSIPS 2007, Jun 10-12, 2007, Tuusula, Finland
   volume_issue_pages: ''
@@ -2416,8 +2401,8 @@
   in_scholar: true
   bibtex_key: kim2007learning
   bibtex: "@inproceedings{kim2007learning,\n  title = {Learning Context-Specific Gene Regulatory Networks\
-    \ via In-Silico Conditioning},\n  author = {Kim, S., Sen, I., Raghavan, S., Dougherty, E.R. and Bittner,\
-    \ M.L},\n  year = {2007},\n  booktitle = {IEEE GENSIPS 2007, Jun 10-12, 2007, Tuusula, Finland}\n}"
+    \ via In-Silico Conditioning},\n  author = {Kim S, Roy I, Raghavan S, Dougherty E, Bittner M},\n \
+    \ year = {2007},\n  booktitle = {IEEE GENSIPS 2007, Jun 10-12, 2007, Tuusula, Finland}\n}"
 - id: henkel2007learning
   title: Learning Gene Regulatory Networks with the Finite State Linear Model, DREAM 2, Dec
   authors: Henkel, Z. and Kim, S
@@ -2758,8 +2743,7 @@
     \  author = {Kim, S., Stafford, P., Bittner, M.L., Suh, E.B},\n  year = {2005}\n}"
 - id: silva2005feature
   title: Feature selection algorithms to find strong genes
-  authors: Silva, P.J.S., Hashimoto, R.F., Kim, S., Barrera, J., Brandao, L.O., Suh, E. and Dougherty,
-    E.R
+  authors: Silva PJ, Hashimoto RF, Kim S, Barrera J, Brandao LO, Suh E, Dougherty E
   year: 2005
   venue: Pattern Recognition Letters
   volume_issue_pages: '26'
@@ -2784,12 +2768,12 @@
   in_scholar: true
   bibtex_key: silva2005feature
   bibtex: "@article{silva2005feature,\n  title = {Feature selection algorithms to find strong genes},\n\
-    \  author = {Silva, P.J.S., Hashimoto, R.F., Kim, S., Barrera, J., Brandao, L.O., Suh, E. and Dougherty,\
-    \ E.R},\n  year = {2005},\n  journal = {Pattern Recognition Letters},\n  doi = {10.1016/j.patrec.2004.11.017},\n\
-    \  url = {https://doi.org/10.1016/j.patrec.2004.11.017}\n}"
-- id: singh2005lecture
+    \  author = {Silva PJ, Hashimoto RF, Kim S, Barrera J, Brandao LO, Suh E, Dougherty E},\n  year =\
+    \ {2005},\n  journal = {Pattern Recognition Letters},\n  doi = {10.1016/j.patrec.2004.11.017},\n \
+    \ url = {https://doi.org/10.1016/j.patrec.2004.11.017}\n}"
+- id: zhang2005lecture
   title: Lecture Notes in Computer Science [Internet]
-  authors: Singh P, Bhimavarapu R, Davulcu H, Baral C, Kim S, Liu H, Bittner M, Ramakrishnan I
+  authors: Zhang X, Baral C, Kim S
   year: 2005
   venue: ''
   volume_issue_pages: ''
@@ -2809,10 +2793,9 @@
   in_orcid: false
   in_cv: false
   in_scholar: false
-  bibtex_key: singh2005lecture
-  bibtex: "@article{singh2005lecture,\n  title = {Lecture Notes in Computer Science [Internet]},\n  author\
-    \ = {Singh P, Bhimavarapu R, Davulcu H, Baral C, Kim S, Liu H, Bittner M, Ramakrishnan I},\n  year\
-    \ = {2005}\n}"
+  bibtex_key: zhang2005lecture
+  bibtex: "@article{zhang2005lecture,\n  title = {Lecture Notes in Computer Science [Internet]},\n  author\
+    \ = {Zhang X, Baral C, Kim S},\n  year = {2005}\n}"
 - id: zhang2005machine
   title: 'Machine Learning, Knowledge Discovery and Data Mining-An Algorithm to Learn Causal Relations
     Between Genes from Steady State Data: Simulation and Its Application to Melanoma Dataset'
@@ -2875,10 +2858,9 @@
     \ X, Baral C, Kim S},\n  year = {2005},\n  booktitle = {Lecture Notes in Computer Science (including\
     \ subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)},\n  doi\
     \ = {10.1007/11527770_69},\n  url = {https://doi.org/10.1007/11527770_69}\n}"
-- id: baral2005biolog
+- id: singh2005biolog
   title: 'BioLog: A Browser Based Collaboration and Resource Navigation Assistant for BioMedical Researchers'
-  authors: Baral, C., Singh, P., Bhimavarapu, R., Davulcu, H., Liu, H., Kim, S., Bittner, M. and Ramakrishnan,
-    I
+  authors: Singh P, Bhimavarapu R, Davulcu H, Baral C, Kim S, Liu H, Bittner M, Ramakrishnan I
   year: 2005
   venue: In Ludascher, B. and Raschid, L. (eds), Data Integration for the Life Sciences (DILS 2005). Springer,
     San Diego, CA, 19-30
@@ -2901,16 +2883,15 @@
   in_orcid: true
   in_cv: true
   in_scholar: false
-  bibtex_key: baral2005biolog
-  bibtex: "@inproceedings{baral2005biolog,\n  title = {BioLog: A Browser Based Collaboration and Resource\
-    \ Navigation Assistant for BioMedical Researchers},\n  author = {Baral, C., Singh, P., Bhimavarapu,\
-    \ R., Davulcu, H., Liu, H., Kim, S., Bittner, M. and Ramakrishnan, I},\n  year = {2005},\n  booktitle\
-    \ = {In Ludascher, B. and Raschid, L. (eds), Data Integration for the Life Sciences (DILS 2005). Springer,\
-    \ San Diego, CA, 19-30},\n  doi = {10.1007/11530084_4},\n  url = {https://doi.org/10.1007/11530084_4}\n\
-    }"
+  bibtex_key: singh2005biolog
+  bibtex: "@inproceedings{singh2005biolog,\n  title = {BioLog: A Browser Based Collaboration and Resource\
+    \ Navigation Assistant for BioMedical Researchers},\n  author = {Singh P, Bhimavarapu R, Davulcu H,\
+    \ Baral C, Kim S, Liu H, Bittner M, Ramakrishnan I},\n  year = {2005},\n  booktitle = {In Ludascher,\
+    \ B. and Raschid, L. (eds), Data Integration for the Life Sciences (DILS 2005). Springer, San Diego,\
+    \ CA, 19-30},\n  doi = {10.1007/11530084_4},\n  url = {https://doi.org/10.1007/11530084_4}\n}"
 - id: kim2005cellular
   title: Cellular contexts from gene expression profile
-  authors: Kim, S, Dougherty, E.R., Whitmore, J., Suh, E., and Bittner, M
+  authors: Kim S, Dougherty E, Whitmore J, Suh E, Bittner M
   year: 2005
   venue: IEEE International Workshop on Genomic Signal Processing and Statistics, New Port, RI, May 22-24,
     2005
@@ -2935,9 +2916,9 @@
   in_scholar: true
   bibtex_key: kim2005cellular
   bibtex: "@inproceedings{kim2005cellular,\n  title = {Cellular contexts from gene expression profile},\n\
-    \  author = {Kim, S, Dougherty, E.R., Whitmore, J., Suh, E., and Bittner, M},\n  year = {2005},\n\
-    \  booktitle = {IEEE International Workshop on Genomic Signal Processing and Statistics, New Port,\
-    \ RI, May 22-24, 2005}\n}"
+    \  author = {Kim S, Dougherty E, Whitmore J, Suh E, Bittner M},\n  year = {2005},\n  booktitle = {IEEE\
+    \ International Workshop on Genomic Signal Processing and Statistics, New Port, RI, May 22-24, 2005}\n\
+    }"
 - id: kim2005integrated
   title: Integrated approach for computational systems biology
   authors: ''
@@ -3051,7 +3032,7 @@
     \ E, Kim S, Bittner M, Chen Y, Martino R},\n  year = {2004}\n}"
 - id: hashimoto2004growing
   title: Growing genetic regulatory networks from seed genes
-  authors: Hashimoto, R.F., Kim, S., Shmulevich, I., Zhang, W., Bittner, M.L. and Dougherty, E.R
+  authors: Hashimoto RF, Kim S, Shmulevich I, Zhang W, Bittner ML, Dougherty ER
   year: 2004
   venue: Bioinformatics
   volume_issue_pages: 20(8):1241-7
@@ -3076,9 +3057,9 @@
   in_scholar: true
   bibtex_key: hashimoto2004growing
   bibtex: "@article{hashimoto2004growing,\n  title = {Growing genetic regulatory networks from seed genes},\n\
-    \  author = {Hashimoto, R.F., Kim, S., Shmulevich, I., Zhang, W., Bittner, M.L. and Dougherty, E.R},\n\
-    \  year = {2004},\n  journal = {Bioinformatics},\n  doi = {10.1093/bioinformatics/bth074},\n  note\
-    \ = {PMID: 14871865},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/14871865/}\n}"
+    \  author = {Hashimoto RF, Kim S, Shmulevich I, Zhang W, Bittner ML, Dougherty ER},\n  year = {2004},\n\
+    \  journal = {Bioinformatics},\n  doi = {10.1093/bioinformatics/bth074},\n  note = {PMID: 14871865},\n\
+    \  url = {https://www.ncbi.nlm.nih.gov/pubmed/14871865/}\n}"
 - id: kobayashi2003gene
   title: '[Gene expression profiling of de novo CD5-positive diffuse large B-cell lymphoma]'
   authors: Kobayashi T, Kim S, Zhang W, Yamaguchi M, Ueno S, Morikawa J, Shiku H
@@ -3110,7 +3091,7 @@
     }"
 - id: brun2003corrected
   title: Corrected small-sample estimation of the Bayes error
-  authors: Brun, M., Sabbagh, D.L., Kim, S. and Dougherty, E.R
+  authors: Brun M, Sabbagh DL, Kim S, Dougherty ER
   year: 2003
   venue: Bioinformatics
   volume_issue_pages: 19(8):944-51
@@ -3135,14 +3116,14 @@
   in_scholar: true
   bibtex_key: brun2003corrected
   bibtex: "@article{brun2003corrected,\n  title = {Corrected small-sample estimation of the Bayes error},\n\
-    \  author = {Brun, M., Sabbagh, D.L., Kim, S. and Dougherty, E.R},\n  year = {2003},\n  journal =\
-    \ {Bioinformatics},\n  doi = {10.1093/bioinformatics/btg144},\n  note = {PMID: 12761056},\n  url =\
-    \ {https://www.ncbi.nlm.nih.gov/pubmed/12761056/}\n}"
+    \  author = {Brun M, Sabbagh DL, Kim S, Dougherty ER},\n  year = {2003},\n  journal = {Bioinformatics},\n\
+    \  doi = {10.1093/bioinformatics/btg144},\n  note = {PMID: 12761056},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/12761056/}\n\
+    }"
 - id: bomprezzi2003gene
   title: 'Gene expression profile in multiple sclerosis patients and healthy controls: identifying pathways
     relevant to disease'
-  authors: Bomprezzi, R., Ringner, M., Kim, S., Bittner, M., Khan, J., Chen, Y., Elkahloun, A., Yu, A.,
-    Bielekova, B., Meltzer, P., Martin, R., McFarland, H. and Trent, J
+  authors: Bomprezzi R, Ringnér M, Kim S, Bittner ML, Khan J, Chen Y, Elkahloun A, Yu A, Bielekova B,
+    Meltzer PS, Martin R, McFarland HF, Trent JM
   year: 2003
   venue: Human Molecular Genetics
   volume_issue_pages: 12(17):2191-9
@@ -3167,16 +3148,15 @@
   in_scholar: true
   bibtex_key: bomprezzi2003gene
   bibtex: "@article{bomprezzi2003gene,\n  title = {Gene expression profile in multiple sclerosis patients\
-    \ and healthy controls: identifying pathways relevant to disease},\n  author = {Bomprezzi, R., Ringner,\
-    \ M., Kim, S., Bittner, M., Khan, J., Chen, Y., Elkahloun, A., Yu, A., Bielekova, B., Meltzer, P.,\
-    \ Martin, R., McFarland, H. and Trent, J},\n  year = {2003},\n  journal = {Human Molecular Genetics},\n\
-    \  doi = {10.1093/hmg/ddg221},\n  note = {PMID: 12915464},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/12915464/}\n\
-    }"
+    \ and healthy controls: identifying pathways relevant to disease},\n  author = {Bomprezzi R, Ringnér\
+    \ M, Kim S, Bittner ML, Khan J, Chen Y, Elkahloun A, Yu A, Bielekova B, Meltzer PS, Martin R, McFarland\
+    \ HF, Trent JM},\n  year = {2003},\n  journal = {Human Molecular Genetics},\n  doi = {10.1093/hmg/ddg221},\n\
+    \  note = {PMID: 12915464},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/12915464/}\n}"
 - id: morikawa2003identification
   title: Identification of signature genes by microarray for acute myeloid leukemia without maturation
     and acute promyelocytic leukemia with t(15;17)(q22;q12)(PML/RARalpha)
-  authors: Morikawa, J., Li, H., Kim, S., Nishi, K., Ueno, S., Suh, E., Dougherty, E., Shmulevich, I.,
-    Shiku, H., Zhang, W. and Kobayashi, T
+  authors: Morikawa J, Li H, Kim S, Nishi K, Ueno S, Suh E, Dougherty E, Shmulevich I, Shiku H, Zhang
+    W, Kobayashi T
   year: 2003
   venue: Int J Oncol
   volume_issue_pages: 23(3):617-25
@@ -3201,9 +3181,9 @@
   bibtex_key: morikawa2003identification
   bibtex: "@article{morikawa2003identification,\n  title = {Identification of signature genes by microarray\
     \ for acute myeloid leukemia without maturation and acute promyelocytic leukemia with t(15;17)(q22;q12)(PML/RARalpha)},\n\
-    \  author = {Morikawa, J., Li, H., Kim, S., Nishi, K., Ueno, S., Suh, E., Dougherty, E., Shmulevich,\
-    \ I., Shiku, H., Zhang, W. and Kobayashi, T},\n  year = {2003},\n  journal = {Int J Oncol},\n  note\
-    \ = {PMID: 12888896},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/12888896/}\n}"
+    \  author = {Morikawa J, Li H, Kim S, Nishi K, Ueno S, Suh E, Dougherty E, Shmulevich I, Shiku H,\
+    \ Zhang W, Kobayashi T},\n  year = {2003},\n  journal = {Int J Oncol},\n  note = {PMID: 12888896},\n\
+    \  url = {https://www.ncbi.nlm.nih.gov/pubmed/12888896/}\n}"
 - id: kobayashi2003microarray
   title: Microarray reveals differences in both tumors and vascular specific gene expression in de novo
     CD5<sup>+</sup> and CD5<sup>-</sup> diffuse large B-cell lymphomas
@@ -3240,7 +3220,7 @@
     }"
 - id: kim2002can
   title: Can Markov chain models mimic biological regulation?
-  authors: Kim, S., Li, H., Dougherty, E.R., Cao, L., Chen, Y., Bittner, M.L. and Suh, E.B
+  authors: Kim S, Li H, Dougherty E, Cao N, Chen Y, Bittner M, Suh E
   year: 2002
   venue: Journal of Biological Systems
   volume_issue_pages: '10'
@@ -3265,9 +3245,9 @@
   in_scholar: true
   bibtex_key: kim2002can
   bibtex: "@article{kim2002can,\n  title = {Can Markov chain models mimic biological regulation?},\n \
-    \ author = {Kim, S., Li, H., Dougherty, E.R., Cao, L., Chen, Y., Bittner, M.L. and Suh, E.B},\n  year\
-    \ = {2002},\n  journal = {Journal of Biological Systems},\n  doi = {10.1142/s0218339002000676},\n\
-    \  url = {https://doi.org/10.1142/s0218339002000676}\n}"
+    \ author = {Kim S, Li H, Dougherty E, Cao N, Chen Y, Bittner M, Suh E},\n  year = {2002},\n  journal\
+    \ = {Journal of Biological Systems},\n  doi = {10.1142/s0218339002000676},\n  url = {https://doi.org/10.1142/s0218339002000676}\n\
+    }"
 - id: kim2002identification
   title: Identification of combination gene sets for glioma classification
   authors: Kim, S., Dougherty, E.R., Shmulevich, I., Hess, K.R., Hamilton, S.R., Trent, J.M., Fuller,
@@ -3301,8 +3281,7 @@
     }"
 - id: dougherty2002inference
   title: Inference from clustering with application to gene-expression microarrays
-  authors: Dougherty, E.R., Barrera, J., Brun, M., Kim, S., Cesar, R.M., Chen, Y., Bittner, M. and Trent,
-    J.M
+  authors: Dougherty ER, Barrera J, Brun M, Kim S, Cesar RM, Chen Y, Bittner M, Trent JM
   year: 2002
   venue: Journal of Computational Biology
   volume_issue_pages: 9(1):105-26
@@ -3327,13 +3306,13 @@
   in_scholar: true
   bibtex_key: dougherty2002inference
   bibtex: "@article{dougherty2002inference,\n  title = {Inference from clustering with application to\
-    \ gene-expression microarrays},\n  author = {Dougherty, E.R., Barrera, J., Brun, M., Kim, S., Cesar,\
-    \ R.M., Chen, Y., Bittner, M. and Trent, J.M},\n  year = {2002},\n  journal = {Journal of Computational\
-    \ Biology},\n  doi = {10.1089/10665270252833217},\n  note = {PMID: 11911797},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/11911797/}\n\
+    \ gene-expression microarrays},\n  author = {Dougherty ER, Barrera J, Brun M, Kim S, Cesar RM, Chen\
+    \ Y, Bittner M, Trent JM},\n  year = {2002},\n  journal = {Journal of Computational Biology},\n  doi\
+    \ = {10.1089/10665270252833217},\n  note = {PMID: 11911797},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/11911797/}\n\
     }"
 - id: shmulevich2002probabilistic
   title: 'Probabilistic Boolean Networks: a rule-based uncertainty model for gene regulatory networks'
-  authors: Shmulevich, I., Dougherty, E.R., Kim, S. and Zhang, W
+  authors: Shmulevich I, Dougherty ER, Kim S, Zhang W
   year: 2002
   venue: Bioinformatics
   volume_issue_pages: 18(2):261-74
@@ -3358,12 +3337,12 @@
   in_scholar: true
   bibtex_key: shmulevich2002probabilistic
   bibtex: "@article{shmulevich2002probabilistic,\n  title = {Probabilistic Boolean Networks: a rule-based\
-    \ uncertainty model for gene regulatory networks},\n  author = {Shmulevich, I., Dougherty, E.R., Kim,\
-    \ S. and Zhang, W},\n  year = {2002},\n  journal = {Bioinformatics},\n  doi = {10.1093/bioinformatics/18.2.261},\n\
+    \ uncertainty model for gene regulatory networks},\n  author = {Shmulevich I, Dougherty ER, Kim S,\
+    \ Zhang W},\n  year = {2002},\n  journal = {Bioinformatics},\n  doi = {10.1093/bioinformatics/18.2.261},\n\
     \  note = {PMID: 11847074},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/11847074/}\n}"
 - id: kim2002strong
   title: Strong feature sets from small samples
-  authors: Kim, S., Dougherty, E.R., Barrera, J., Chen, Y., Bittner, M.L. and Trent, J.M
+  authors: Kim S, Dougherty ER, Barrera J, Chen Y, Bittner ML, Trent JM
   year: 2002
   venue: Journal of Computational Biology
   volume_issue_pages: 9(1):127-46
@@ -3387,10 +3366,10 @@
   in_cv: true
   in_scholar: true
   bibtex_key: kim2002strong
-  bibtex: "@article{kim2002strong,\n  title = {Strong feature sets from small samples},\n  author = {Kim,\
-    \ S., Dougherty, E.R., Barrera, J., Chen, Y., Bittner, M.L. and Trent, J.M},\n  year = {2002},\n \
-    \ journal = {Journal of Computational Biology},\n  doi = {10.1089/10665270252833226},\n  note = {PMID:\
-    \ 11911798},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/11911798/}\n}"
+  bibtex: "@article{kim2002strong,\n  title = {Strong feature sets from small samples},\n  author = {Kim\
+    \ S, Dougherty ER, Barrera J, Chen Y, Bittner ML, Trent JM},\n  year = {2002},\n  journal = {Journal\
+    \ of Computational Biology},\n  doi = {10.1089/10665270252833226},\n  note = {PMID: 11911798},\n \
+    \ url = {https://www.ncbi.nlm.nih.gov/pubmed/11911798/}\n}"
 - id: balagurunathan2002granulometric
   title: Granulometric classifiers from small samples
   authors: Balagurunathan Y, Hashimoto R, Kim S, Barrera J, Dougherty E
@@ -3453,7 +3432,7 @@
     \ edited by W. Zhang and Il Shmulevich}\n}"
 - id: dougherty2001multiresolution
   title: Multiresolution Analysis for Optimal Binary Filters
-  authors: Dougherty, E.R., Barrera, J., Mozelle, G., Kim, S. and Brun, M
+  authors: Dougherty E, Barrera J, Mozelle G, Kim S, Brun M
   year: 2001
   venue: Journal of Mathematical Imaging and Vision
   volume_issue_pages: '14'
@@ -3478,9 +3457,9 @@
   in_scholar: true
   bibtex_key: dougherty2001multiresolution
   bibtex: "@article{dougherty2001multiresolution,\n  title = {Multiresolution Analysis for Optimal Binary\
-    \ Filters},\n  author = {Dougherty, E.R., Barrera, J., Mozelle, G., Kim, S. and Brun, M},\n  year\
-    \ = {2001},\n  journal = {Journal of Mathematical Imaging and Vision},\n  doi = {10.1023/a:1008311431244},\n\
-    \  url = {https://doi.org/10.1023/a:1008311431244}\n}"
+    \ Filters},\n  author = {Dougherty E, Barrera J, Mozelle G, Kim S, Brun M},\n  year = {2001},\n  journal\
+    \ = {Journal of Mathematical Imaging and Vision},\n  doi = {10.1023/a:1008311431244},\n  url = {https://doi.org/10.1023/a:1008311431244}\n\
+    }"
 - id: kim2001finding
   title: Finding robust linear expression-based classifiers
   authors: Kim S, Dougherty E, Barrera J, Chen Y, Bittner M, Trent J
@@ -3660,8 +3639,7 @@
     }"
 - id: kim2000multivariate
   title: Multivariate measurement of gene expression relationships
-  authors: Kim, S., Dougherty, E.R., Bittner, M.L., Chen, Y., Sivakumar, K.L., Meltzer, P.S. and Trent,
-    J.M
+  authors: Kim S, Dougherty ER, Chen Y, Sivakumar K, Meltzer P, Trent JM, Bittner M
   year: 2000
   venue: Genomics
   volume_issue_pages: 67(2):201-9
@@ -3686,9 +3664,9 @@
   in_scholar: true
   bibtex_key: kim2000multivariate
   bibtex: "@article{kim2000multivariate,\n  title = {Multivariate measurement of gene expression relationships},\n\
-    \  author = {Kim, S., Dougherty, E.R., Bittner, M.L., Chen, Y., Sivakumar, K.L., Meltzer, P.S. and\
-    \ Trent, J.M},\n  year = {2000},\n  journal = {Genomics},\n  doi = {10.1006/geno.2000.6241},\n  note\
-    \ = {PMID: 10903845},\n  url = {https://www.ncbi.nlm.nih.gov/pubmed/10903845/}\n}"
+    \  author = {Kim S, Dougherty ER, Chen Y, Sivakumar K, Meltzer P, Trent JM, Bittner M},\n  year =\
+    \ {2000},\n  journal = {Genomics},\n  doi = {10.1006/geno.2000.6241},\n  note = {PMID: 10903845},\n\
+    \  url = {https://www.ncbi.nlm.nih.gov/pubmed/10903845/}\n}"
 - id: kim2000automated
   title: Automated analysis of multivariate nonlinear gene relations based on cDNA microarray expression
     data
@@ -3724,7 +3702,7 @@
     }"
 - id: dougherty2000multiresolution
   title: Multiresolution filter design
-  authors: Dougherty, E.R., Kim, S., Mozelle, G., Barrera, J. and Brun, M
+  authors: Dougherty E, Barrera J, Mozelle G, Kim S, Brun M
   year: 2000
   venue: 'In Dougherty, E.R. (ed), Proceedings of SPIE: Nonlinear Image Processing XI'
   volume_issue_pages: ''
@@ -3749,12 +3727,11 @@
   in_scholar: true
   bibtex_key: dougherty2000multiresolution
   bibtex: "@inproceedings{dougherty2000multiresolution,\n  title = {Multiresolution filter design},\n\
-    \  author = {Dougherty, E.R., Kim, S., Mozelle, G., Barrera, J. and Brun, M},\n  year = {2000},\n\
-    \  booktitle = {In Dougherty, E.R. (ed), Proceedings of SPIE: Nonlinear Image Processing XI}\n}"
+    \  author = {Dougherty E, Barrera J, Mozelle G, Kim S, Brun M},\n  year = {2000},\n  booktitle = {In\
+    \ Dougherty, E.R. (ed), Proceedings of SPIE: Nonlinear Image Processing XI}\n}"
 - id: baeg1999unsupervised
   title: Unsupervised Morphological Granulometric Texture Segmentation of Digital Mammograms
-  authors: Baeg, S., Batman, S. Dougherty, E. R., Kamat, V. G., Kehtarnavaz, N., Kim, S., Popov, A., Sivakumar,
-    K. and Shah. R
+  authors: Baeg S, Batman S, Dougherty E, Kamat V, Kehtarnavaz N, Kim S, Popov A, Sivakumar K, Shah R
   year: 1999
   venue: Journal of Electronic Imaging
   volume_issue_pages: 8(1)
@@ -3779,10 +3756,9 @@
   in_scholar: true
   bibtex_key: baeg1999unsupervised
   bibtex: "@article{baeg1999unsupervised,\n  title = {Unsupervised Morphological Granulometric Texture\
-    \ Segmentation of Digital Mammograms},\n  author = {Baeg, S., Batman, S. Dougherty, E. R., Kamat,\
-    \ V. G., Kehtarnavaz, N., Kim, S., Popov, A., Sivakumar, K. and Shah. R},\n  year = {1999},\n  journal\
-    \ = {Journal of Electronic Imaging},\n  doi = {10.1117/1.482685},\n  url = {https://doi.org/10.1117/1.482685}\n\
-    }"
+    \ Segmentation of Digital Mammograms},\n  author = {Baeg S, Batman S, Dougherty E, Kamat V, Kehtarnavaz\
+    \ N, Kim S, Popov A, Sivakumar K, Shah R},\n  year = {1999},\n  journal = {Journal of Electronic Imaging},\n\
+    \  doi = {10.1117/1.482685},\n  url = {https://doi.org/10.1117/1.482685}\n}"
 - id: kim1998fast
   title: Fast run-length-based algorithm for one-dimensional flat opening
   authors: Kim S, Batman S, Dougherty E

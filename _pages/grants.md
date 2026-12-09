@@ -6,38 +6,37 @@ author_profile: true
 enable_directory_js: true
 ---
 
-{% include base_path %}
 {% assign p = site.data.profile %}
 {% assign ongoing = site.data.grants | where: "status", "ongoing" %}
 {% assign completed = site.data.grants | where: "status", "completed" %}
 
-<div class="hub-metrics-grid" aria-label="Funding portfolio summary">
-  <div class="hub-metric-card">
-    <div class="hub-metric-value">{{ p.funding_summary.pvamu_secured_total }}</div>
-    <div class="hub-metric-label">Secured at PVAMU ({{ p.funding_summary.pvamu_secured_breakdown }})</div>
+<div class="hub-stats-strip" aria-label="Funding portfolio summary">
+  <div class="hub-stat">
+    <div class="hub-stat-value">{{ p.funding_summary.pvamu_secured_total }}</div>
+    <div class="hub-stat-label">Secured at PVAMU ({{ p.funding_summary.pvamu_secured_breakdown }})</div>
   </div>
-  <div class="hub-metric-card">
-    <div class="hub-metric-value">{{ p.funding_summary.pvamu_proposals_submitted }}</div>
-    <div class="hub-metric-label">Proposals Submitted at PVAMU ({{ p.funding_summary.pvamu_pi_proposals }} as PI)</div>
+  <div class="hub-stat">
+    <div class="hub-stat-value">{{ p.funding_summary.pvamu_proposals_submitted }}</div>
+    <div class="hub-stat-label">Proposals Submitted at PVAMU ({{ p.funding_summary.pvamu_pi_proposals }} PI)</div>
   </div>
-  <div class="hub-metric-card">
-    <div class="hub-metric-value">{{ p.funding_summary.prior_tgen_asu_total }}</div>
-    <div class="hub-metric-label">Prior TGen / ASU Grants ({{ p.funding_summary.prior_tgen_asu_grants }} awards)</div>
+  <div class="hub-stat">
+    <div class="hub-stat-value">{{ p.funding_summary.prior_tgen_asu_total }}</div>
+    <div class="hub-stat-label">Prior TGen / ASU Grants ({{ p.funding_summary.prior_tgen_asu_grants }} awards)</div>
   </div>
-  <div class="hub-metric-card">
-    <div class="hub-metric-value">{{ ongoing.size }} / {{ completed.size }}</div>
-    <div class="hub-metric-label">Ongoing / Completed Grants</div>
+  <div class="hub-stat">
+    <div class="hub-stat-value">{{ ongoing.size }} / {{ completed.size }}</div>
+    <div class="hub-stat-label">Ongoing / Completed</div>
   </div>
 </div>
 
 <div data-directory-root data-item-noun="grants">
   <div class="hub-filter-bar" role="search" aria-label="Filter research grants">
-    <div class="hub-filter-row">
+    <div class="hub-filter-grid hub-filter-grid--2col">
       <div class="hub-field">
         <label for="grant-search">Search title, agency, PI, or keywords</label>
         <input id="grant-search" type="search" data-filter-search placeholder="e.g. NIH, DOD, NSF, nutrition, bladder, pulmonary...">
       </div>
-      <div class="hub-field" style="flex: 0 1 170px;">
+      <div class="hub-field">
         <label for="grant-role">Role</label>
         <select id="grant-role" data-filter-role>
           <option value="all">All roles</option>
@@ -66,15 +65,15 @@ enable_directory_js: true
       data-search="{{ g.title | escape }} {{ g.agency | escape }} {{ g.grant_number | escape }} {{ g.pi | escape }} {{ g.role | escape }} {{ g.description | escape }}">
       <h2 class="hub-item-title">{{ g.title }}</h2>
       <div class="hub-item-venue">
-        <strong>{{ g.agency }}</strong>{% if g.grant_number %} &middot; {{ g.grant_number }}{% endif %} &middot; {{ g.period }}
+        <strong>{{ g.agency }}</strong>{% if g.grant_number and g.grant_number != "" %} &middot; {{ g.grant_number }}{% endif %} &middot; {{ g.period }}
       </div>
-      <div class="hub-item-meta" style="margin-bottom: 0.45rem;">
+      <div class="hub-item-meta">
         <span class="hub-badge {% if g.status == 'ongoing' %}hub-badge--ongoing{% endif %}">{{ g.status }}</span>
         <span class="hub-badge">Role: {{ g.role }}</span>
         <span class="hub-item-authors" style="margin: 0;">PI: {{ g.pi }}</span>
       </div>
-      {% if g.description %}
-      <details class="hub-details hub-details--compact">
+      {% if g.description and g.description != "" %}
+      <details class="hub-bib-inline">
         <summary>Project Summary</summary>
         <p style="margin: 0.45rem 0 0.2rem 0; font-size: 0.85rem;">{{ g.description }}</p>
       </details>

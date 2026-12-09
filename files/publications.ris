@@ -32,16 +32,14 @@ AU  - Sethuraman M
 AU  - Dong X
 AU  - Kirdar A
 AU  - Speyer G
-AU  - Aaraj YA
+AU  - Al Aaraj Y
 AU  - Watson A
 AU  - Schneider LK
 AU  - Creager MD
 AU  - Lafyatis R
 AU  - Okawa S
 AU  - Kim S
-AU  - Chan SY.
-AU  - Reversal of inflammatory reprogramming by vasodilator agents in pulmonary hypertension
-AU  - ERJ Open Research
+AU  - Chan SY
 PY  - 2025
 JO  - ERJ Open Res
 DO  - 10.1183/23120541.00486-2024
@@ -531,27 +529,27 @@ ER  -
 
 TY  - JOUR
 TI  - Differential Response of Glioma Stem Cells to Arsenic Trioxide Therapy Is Regulated by MNK1 and mRNA Translation
-AU  - Bell J.B.
-AU  - Eckerdt F.
-AU  - Dhruv H. D.
-AU  - Finlay D.
-AU  - Peng S.
-AU  - Kim S.
-AU  - Kroczynska B.
-AU  - Beauchamp E. M.
-AU  - Alley K.
-AU  - Clymer J.
-AU  - Goldman S.
-AU  - Cheng S-Y.
-AU  - James C. D.
-AU  - Nakano I.
-AU  - Horbinski C.
-AU  - Mazer A. P.
-AU  - Vuori K.
-AU  - Kumthekar P.
-AU  - Raizer J.
-AU  - Berens M. E.
-AU  - Platanias L. C
+AU  - Bell JB
+AU  - Eckerdt F
+AU  - Dhruv HD
+AU  - Finlay D
+AU  - Peng S
+AU  - Kim S
+AU  - Kroczynska B
+AU  - Beauchamp EM
+AU  - Alley K
+AU  - Clymer J
+AU  - Goldman S
+AU  - Cheng SY
+AU  - James CD
+AU  - Nakano I
+AU  - Horbinski C
+AU  - Mazar AP
+AU  - Vuori K
+AU  - Kumthekar P
+AU  - Raizer J
+AU  - Berens ME
+AU  - Platanias LC
 PY  - 2018
 JO  - Molecular Cancer Research, 2018 Jan;16(1):32-46
 DO  - 10.1158/1541-7786.mcr-17-0397
@@ -608,36 +606,24 @@ ER  -
 
 TY  - JOUR
 TI  - A method to reduce ancestry related germline false positives in tumor only somatic variant calling
-AU  - Halperin
-AU  - R.F.
-AU  - Carpten
-AU  - J.D.
-AU  - Manojlovic
-AU  - Z.
-AU  - Aldrich
-AU  - J.
-AU  - Keats
-AU  - J.
-AU  - Byron
-AU  - S.
-AU  - Liang
-AU  - W.S.
-AU  - Russell
-AU  - M.
-AU  - Enriquez
-AU  - D.
-AU  - Claasen
-AU  - A.
-AU  - Cherni
-AU  - I.
-AU  - Awuah
-AU  - B.
-AU  - Oppong
-AU  - J.
-AU  - Wicha
-AU  - M.S.
-AU  - Newman
-AU  - L.A.
+AU  - Halperin RF
+AU  - Carpten JD
+AU  - Manojlovic Z
+AU  - Aldrich J
+AU  - Keats J
+AU  - Byron S
+AU  - Liang WS
+AU  - Russell M
+AU  - Enriquez D
+AU  - Claasen A
+AU  - Cherni I
+AU  - Awuah B
+AU  - Oppong J
+AU  - Wicha MS
+AU  - Newman LA
+AU  - Jaigge E
+AU  - Kim S
+AU  - Craig DW
 PY  - 2017
 JO  - BMC Medical Genomics, 2017 Oct; 10:61
 DO  - 10.1186/s12920-017-0296-8
@@ -660,18 +646,18 @@ ER  -
 
 TY  - JOUR
 TI  - Genomic profiles of low-grade murine gliomas evolve during progression to glioblastoma
-AU  - Vitucci
-AU  - M.
-AU  - D. M. Irvin
-AU  - R. S. McNeill
-AU  - R. S. Schmid
-AU  - J. M. Simon
-AU  - H. D. Dhruv
-AU  - M. B. Siegel
-AU  - A. M. Werneke
-AU  - R. E. Bash
-AU  - S. Kim
-AU  - M. E. Berens and C. R. Miller
+AU  - Vitucci M
+AU  - Irvin DM
+AU  - McNeill RS
+AU  - Schmid RS
+AU  - Simon JM
+AU  - Dhruv HD
+AU  - Siegel MB
+AU  - Werneke AM
+AU  - Bash RE
+AU  - Kim S
+AU  - Berens ME
+AU  - Miller CR
 PY  - 2017
 JO  - Neuro Oncology 19(9):1237-1247 (
 DO  - 10.1093/neuonc/nox050
@@ -681,24 +667,24 @@ ER  -
 
 TY  - JOUR
 TI  - Total Extracellular Small RNA Profiles from Plasma, Saliva, and Urine of Healthy Subjects
-AU  - Yeri
-AU  - A.
-AU  - A. Courtright
-AU  - R. Reiman
-AU  - E. Carlson
-AU  - T. Beecroft
-AU  - A. Janss
-AU  - A. Siniard
-AU  - R. Richholt
-AU  - C. Balak
-AU  - J. Rozowsky
-AU  - R. Kitchen
-AU  - E. Hutchins
-AU  - J. Winarta
-AU  - R. McCoy
-AU  - M. Anastasi
-AU  - S. Kim
-AU  - M. Huentelman and K. Van Keuren-Jensen
+AU  - Yeri A
+AU  - Courtright A
+AU  - Reiman R
+AU  - Carlson E
+AU  - Beecroft T
+AU  - Janss A
+AU  - Siniard A
+AU  - Richholt R
+AU  - Balak C
+AU  - Rozowsky J
+AU  - Kitchen R
+AU  - Hutchins E
+AU  - Winarta J
+AU  - McCoy R
+AU  - Anastasi M
+AU  - Kim S
+AU  - Huentelman M
+AU  - Van Keuren-Jensen K
 PY  - 2017
 JO  - Scientific Report 7: 44061
 DO  - 10.1038/srep44061
@@ -726,36 +712,36 @@ ER  -
 
 TY  - JOUR
 TI  - Comprehensive Pan-Genomic Characterization of Adrenocortical Carcinoma
-AU  - Zheng S.
-AU  - Cherniack A.D.
-AU  - Dewal N.
-AU  - Moffitt R.A.
-AU  - Danilova L.
-AU  - Murray B.A.
-AU  - Lerario A.M.
-AU  - Else T.
-AU  - Knijnenburg T.A.
-AU  - Ciriello G.
-AU  - Kim S.
-AU  - Assie G.
-AU  - Morozova O.
-AU  - Akbani R.
-AU  - Shih J.
-AU  - Hoadley K.A.
-AU  - Choueiri T.K.
-AU  - Waldmann J.
-AU  - Mete O.
-AU  - Robertson A.G.
-AU  - Raphael B.J.
-AU  - Meyerson M.
-AU  - Demeure M.J.
-AU  - Beuschlein F.
-AU  - Gill A.J.
-AU  - Sidhu S.B.
-AU  - Latronico A.C.
-AU  - Fragoso M.C.
-AU  - Cope L.M.
-AU  - Kebebew E.
+AU  - Zheng S
+AU  - Cherniack AD
+AU  - Dewal N
+AU  - Moffitt RA
+AU  - Danilova L
+AU  - Murray BA
+AU  - Lerario AM
+AU  - Else T
+AU  - Knijnenburg TA
+AU  - Ciriello G
+AU  - Kim S
+AU  - Assie G
+AU  - Morozova O
+AU  - Akbani R
+AU  - Shih J
+AU  - Hoadley KA
+AU  - Choueiri TK
+AU  - Waldmann J
+AU  - Mete O
+AU  - Robertson AG
+AU  - Wu HT
+AU  - Raphael BJ
+AU  - Shao L
+AU  - Meyerson M
+AU  - Demeure MJ
+AU  - Beuschlein F
+AU  - Gill AJ
+AU  - Sidhu SB
+AU  - Almeida MQ
+AU  - Fragoso MCBV
 PY  - 2016
 JO  - Cancer Cell
 DO  - 10.1016/j.ccell.2016.07.013
@@ -765,14 +751,14 @@ ER  -
 
 TY  - JOUR
 TI  - Pathway Implications of Aberrant Global Methylation in Adrenocortical Cancer
-AU  - Legendre C.R.
-AU  - Demeure M.J.
-AU  - Whitsett T.G.
-AU  - Gooden C.G.
-AU  - Bussey K.J.
-AU  - Jung S.
-AU  - Waibhav T.
-AU  - Kim S.
+AU  - Legendre C
+AU  - Demeure M
+AU  - Whitsett T
+AU  - Gooden G
+AU  - Bussey K
+AU  - Jung S
+AU  - Waibhav T
+AU  - Kim S
 AU  - Salhia B
 PY  - 2016
 JO  - PLOS ONE
@@ -806,36 +792,22 @@ ER  -
 
 TY  - JOUR
 TI  - Phase I study of the novel Cdc2/CDK1 and AKT inhibitor terameprocol in patients with advanced leukemias
-AU  - Tibes
-AU  - R.
-AU  - McDonagh
-AU  - K.T.
-AU  - Lekakis
-AU  - L.
-AU  - Bogenberger
-AU  - J.M.
-AU  - Kim
-AU  - S.
-AU  - Frazer
-AU  - N.
-AU  - Mohrland
-AU  - S.
-AU  - Bassett
-AU  - D.
-AU  - Garcia
-AU  - R.
-AU  - Schroeder
-AU  - K.
-AU  - Shanmugam
-AU  - V.
-AU  - Carpten
-AU  - J.
-AU  - Hagelstrom
-AU  - R.T.
-AU  - Beaudry
-AU  - C.
-AU  - Von Hoff
-AU  - D.
+AU  - Tibes R
+AU  - McDonagh KT
+AU  - Lekakis L
+AU  - Bogenberger JM
+AU  - Kim S
+AU  - Frazer N
+AU  - Mohrland S
+AU  - Bassett D
+AU  - Garcia R
+AU  - Schroeder K
+AU  - Shanmugam V
+AU  - Carpten J
+AU  - Hagelstrom RT
+AU  - Beaudry C
+AU  - Von Hoff D
+AU  - Shea TC
 PY  - 2015
 JO  - Investigational New Drugs
 DO  - 10.1007/s10637-014-0198-y
@@ -861,23 +833,15 @@ ER  -
 
 TY  - JOUR
 TI  - AKT Pathway Genes Define 5 Prognostic Subgroups in Glioblastoma
-AU  - Joy
-AU  - A.
-AU  - Ramesh
-AU  - A. Smirnov
-AU  - I.
-AU  - Reiser
-AU  - M.
-AU  - Misra
-AU  - A.
-AU  - Shapiro
-AU  - W. R.
-AU  - Mills
-AU  - G. B.
-AU  - Kim
-AU  - S.
-AU  - Feuerstein
-AU  - B. F
+AU  - Joy A
+AU  - Ramesh A
+AU  - Smirnov I
+AU  - Reiser M
+AU  - Misra A
+AU  - Shapiro W
+AU  - Mills G
+AU  - Kim S
+AU  - Feuerstein B
 PY  - 2014
 JO  - PLoS ONE
 DO  - 10.1371/journal.pone.0100827
@@ -897,36 +861,26 @@ ER  -
 
 TY  - JOUR
 TI  - Identification of distinct basal and luminal subtypes of muscle-invasive bladder cancer with different sensitivities to frontline chemotherapy
-AU  - Choi
-AU  - W.
-AU  - Porten
-AU  - S.
-AU  - Kim
-AU  - S.
-AU  - Willis
-AU  - D.
-AU  - Plimack
-AU  - E.R.
-AU  - Hoffman-Censits
-AU  - J.
-AU  - Roth
-AU  - B.
-AU  - Cheng
-AU  - T.
-AU  - Tran
-AU  - M.
-AU  - Lee
-AU  - I.
-AU  - Melquist
-AU  - J.
-AU  - Bondaruk
-AU  - J.
-AU  - Majewski
-AU  - T.
-AU  - Zhang
-AU  - S.
-AU  - Pretzsch
-AU  - S.
+AU  - Choi W
+AU  - Porten S
+AU  - Kim S
+AU  - Willis D
+AU  - Plimack ER
+AU  - Hoffman-Censits J
+AU  - Roth B
+AU  - Cheng T
+AU  - Tran M
+AU  - Lee IL
+AU  - Melquist J
+AU  - Bondaruk J
+AU  - Majewski T
+AU  - Zhang S
+AU  - Pretzsch S
+AU  - Baggerly K
+AU  - Siefker-Radtke A
+AU  - Czerniak B
+AU  - Dinney CP
+AU  - McConkey DJ
 PY  - 2014
 JO  - Cancer Cell
 DO  - 10.1016/j.ccr.2014.01.009
@@ -936,19 +890,13 @@ ER  -
 
 TY  - JOUR
 TI  - Initial Experience with Genomic Profiling of Heavily Pretreated Breast Cancers
-AU  - Staren
-AU  - E. D.
-AU  - Braun
-AU  - D.
-AU  - Tan
-AU  - B.
-AU  - Gupta
-AU  - D.
-AU  - Kim
-AU  - S.
-AU  - Kramer
-AU  - K. Markman
-AU  - M
+AU  - Staren E
+AU  - Braun D
+AU  - Tan B
+AU  - Gupta D
+AU  - Kim S
+AU  - Kramer K
+AU  - Markman M
 PY  - 2014
 JO  - Annals of Surgical Oncology
 DO  - 10.1245/s10434-014-3925-x
@@ -957,36 +905,26 @@ ER  -
 
 TY  - JOUR
 TI  - Prospective molecular profiling of canine cancers provides a clinically relevant comparative model for evaluating personalized medicine (PMed) trials
-AU  - Paoloni
-AU  - M.
-AU  - Webb
-AU  - C.
-AU  - Mazcko
-AU  - C.
-AU  - Cherba
-AU  - D.
-AU  - Lana
-AU  - S.
-AU  - Ehrhart
-AU  - E.J.
-AU  - Charles
-AU  - B.
-AU  - Fehling
-AU  - H
-AU  - Kumar
-AU  - L.
-AU  - Vail
-AU  - D.
-AU  - Henson
-AU  - M.
-AU  - Childress
-AU  - M.
-AU  - Kitchell
-AU  - B.
-AU  - Kingsley
-AU  - C.
-AU  - Kim
-AU  - S.
+AU  - Paoloni M
+AU  - Webb C
+AU  - Mazcko C
+AU  - Cherba D
+AU  - Hendricks W
+AU  - Lana S
+AU  - Ehrhart EJ
+AU  - Charles B
+AU  - Fehling H
+AU  - Kumar L
+AU  - Vail D
+AU  - Henson M
+AU  - Childress M
+AU  - Kitchell B
+AU  - Kingsley C
+AU  - Kim S
+AU  - Neff M
+AU  - Davis B
+AU  - Khanna C
+AU  - Trent J
 PY  - 2014
 JO  - PLoS One
 DO  - 10.1371/journal.pone.0090028
@@ -1026,24 +964,16 @@ ER  -
 
 TY  - JOUR
 TI  - Identification of extracellular miRNA in human cerebrospinal fluid by next-generation sequencing
-AU  - Burgos
-AU  - K.L.
-AU  - Javaherian
-AU  - A.
-AU  - Bomprezzi R.
-AU  - Ghaffari
-AU  - L.
-AU  - Rhodes
-AU  - S.
-AU  - Courtright
-AU  - A.
-AU  - Tembe
-AU  - W.
-AU  - Kim
-AU  - S.
-AU  - Metpally
-AU  - R.
-AU  - Keuren-Jensen K.V
+AU  - Burgos KL
+AU  - Javaherian A
+AU  - Bomprezzi R
+AU  - Ghaffari L
+AU  - Rhodes S
+AU  - Courtright A
+AU  - Tembe W
+AU  - Kim S
+AU  - Metpally R
+AU  - Van Keuren-Jensen K
 PY  - 2013
 JO  - RNA 19(5):712-22
 DO  - 10.1261/rna.036863.112
@@ -1053,19 +983,13 @@ ER  -
 
 TY  - JOUR
 TI  - Learning contextual gene set interaction networks of cancer with condition specificity
-AU  - Jung
-AU  - S.
-AU  - Verdicchio
-AU  - M.
-AU  - Kiefer
-AU  - J.
-AU  - Von Hoff D.
-AU  - Berens
-AU  - M.
-AU  - Bittner
-AU  - M.
-AU  - Kim
-AU  - S
+AU  - Jung S
+AU  - Verdicchio M
+AU  - Kiefer J
+AU  - Von Hoff D
+AU  - Berens M
+AU  - Bittner M
+AU  - Kim S
 PY  - 2013
 JO  - BMC Genomics 2/2013 14(1):110
 DO  - 10.1186/1471-2164-14-110
@@ -1075,36 +999,24 @@ ER  -
 
 TY  - JOUR
 TI  - Uncovering the biology of multiple myeloma among African Americans: a comprehensive genomics approach
-AU  - Baker A.S.
-AU  - Braggio
-AU  - E.
-AU  - Jacobus
-AU  - S.
-AU  - Jung
-AU  - S.
-AU  - Larson
-AU  - D.
-AU  - Therneau
-AU  - T.M.
-AU  - Dispenzieri
-AU  - A.
-AU  - Van Wier
-AU  - S.
-AU  - Ahmann
-AU  - G.J.
-AU  - Levy
-AU  - J.
-AU  - Perkins
-AU  - L.M.
-AU  - Kim
-AU  - S.
-AU  - Henderson
-AU  - K.J.
-AU  - Vesole
-AU  - D.H.
-AU  - Rajkumar
-AU  - S.V.
-AU  - Jelinek
+AU  - Baker A
+AU  - Braggio E
+AU  - Jacobus S
+AU  - Jung S
+AU  - Larson D
+AU  - Therneau T
+AU  - Dispenzieri A
+AU  - Van Wier SA
+AU  - Ahmann G
+AU  - Levy J
+AU  - Perkins L
+AU  - Kim S
+AU  - Henderson K
+AU  - Vesole D
+AU  - Rajkumar SV
+AU  - Jelinek DF
+AU  - Carpten J
+AU  - Fonseca R
 PY  - 2013
 JO  - Blood 121(16):3147-52
 DO  - 10.1182/blood-2012-07-443606
@@ -1122,20 +1034,13 @@ ER  -
 
 TY  - JOUR
 TI  - DNA methylation in multiple myeloma is weakly associated with gene transcription
-AU  - Jung
-AU  - S.
-AU  - Kim
-AU  - S.
-AU  - Gale
-AU  - M.
-AU  - Cherni
-AU  - I.
-AU  - Fonseca
-AU  - R.
-AU  - Carpten
-AU  - J.
-AU  - Salhia
-AU  - B
+AU  - Jung S
+AU  - Kim S
+AU  - Gale M
+AU  - Cherni I
+AU  - Fonseca R
+AU  - Carpten J
+AU  - Salhia B
 PY  - 2012
 JO  - PLoS One 2012;7(12):e52626
 DO  - 10.1371/journal.pone.0052626
@@ -1145,26 +1050,16 @@ ER  -
 
 TY  - JOUR
 TI  - miRNA expression profiling in migrating glioblastoma cells: regulation of cell migration and invasion by miR-23b via targeting of Pyk2
-AU  - Loftus
-AU  - J.C.
-AU  - Ross
-AU  - J.T.
-AU  - Paquette
-AU  - K.M.
-AU  - Paulino
-AU  - V.M.
-AU  - Nasser
-AU  - S.
-AU  - Yang
-AU  - Z.
-AU  - Kloss
-AU  - J.
-AU  - Kim
-AU  - S
-AU  - Berens
-AU  - M.E.
-AU  - Tran
-AU  - N.L
+AU  - Loftus JC
+AU  - Ross JT
+AU  - Paquette KM
+AU  - Paulino VM
+AU  - Nasser S
+AU  - Yang Z
+AU  - Kloss J
+AU  - Kim S
+AU  - Berens ME
+AU  - Tran NL
 PY  - 2012
 JO  - PLoS One 2012, 7(6):e39818. PMCID: 3382150
 DO  - 10.1371/journal.pone.0039818
@@ -1188,22 +1083,14 @@ ER  -
 
 TY  - JOUR
 TI  - Biomarkers associated with metastasis of lung cancer to brain predict patient survival
-AU  - Nasser
-AU  - S.
-AU  - Ranade
-AU  - A.R.
-AU  - Sridhar
-AU  - S.
-AU  - Haney
-AU  - L.
-AU  - Korn
-AU  - R.L.
-AU  - Gotway
-AU  - M.B.
-AU  - Weiss
-AU  - G.
-AU  - Kim
-AU  - S
+AU  - Nasser S
+AU  - Ranade AR
+AU  - Sridhar S
+AU  - Haney L
+AU  - Korn RL
+AU  - Gotway MB
+AU  - Weiss GJ
+AU  - Kim S
 PY  - 2011
 JO  - International Journal of Data Mining and Bioinformatics
 DO  - 10.1504/ijdmb.2011.040385
@@ -1213,34 +1100,20 @@ ER  -
 
 TY  - JOUR
 TI  - MicroRNA-328 is associated with (non-small) cell lung cancer (NSCLC) brain metastasis and mediates NSCLC migration
-AU  - Arora
-AU  - S.
-AU  - Ranade
-AU  - A.R.
-AU  - Tran
-AU  - N.L.
-AU  - Nasser
-AU  - S.
-AU  - Sridhar
-AU  - S.
-AU  - Korn
-AU  - R.L.
-AU  - Ross
-AU  - J.T.D.
-AU  - Dhruv
-AU  - H.
-AU  - Nelson
-AU  - K.
-AU  - Sibenaller
-AU  - Z.
-AU  - Ryken
-AU  - T.
-AU  - Gotway
-AU  - M.B.
-AU  - Kim
-AU  - S.
-AU  - Weiss
-AU  - G.J
+AU  - Arora S
+AU  - Ranade AR
+AU  - Tran NL
+AU  - Nasser S
+AU  - Sridhar S
+AU  - Korn RL
+AU  - Ross JT
+AU  - Dhruv H
+AU  - Foss KM
+AU  - Sibenaller Z
+AU  - Ryken T
+AU  - Gotway MB
+AU  - Kim S
+AU  - Weiss GJ
 PY  - 2011
 JO  - International Journal of Cancer
 DO  - 10.1002/ijc.25939
@@ -1312,12 +1185,8 @@ ER  -
 
 TY  - JOUR
 TI  - Planning Interventions in Biological Networks
-AU  - Bryce
-AU  - D.
-AU  - Verdicchio
-AU  - M.
-AU  - Kim
-AU  - S
+AU  - Bryce D
+AU  - Kim S
 PY  - 2010
 JO  - ACM Transactions on Intelligent Systems and Technology
 DO  - 10.1145/1869397.1869400
@@ -1406,17 +1275,12 @@ ER  -
 
 TY  - CONF
 TI  - Context-specific gene regulations in cancer gene expression data
-AU  - Sen
-AU  - I.
-AU  - Verdicchio
-AU  - M.
-AU  - Jung
-AU  - S.
-AU  - Trevino
-AU  - R.
-AU  - Bittner
-AU  - M. and Kim
-AU  - S
+AU  - Sen I
+AU  - Verdicchio MP
+AU  - Jung S
+AU  - Trevino R
+AU  - Bittner M
+AU  - Kim S
 PY  - 2009
 JO  - Jan 5-9, 2009, Big Island, Hawaii, US
 AN  - PMID:19213132
@@ -1425,53 +1289,37 @@ ER  -
 
 TY  - CONF
 TI  - Identifying miRNA and imaging features associated with metastasis of lung cancer to the brain
-AU  - Nasser
-AU  - S.
-AU  - Ranade
-AU  - A. R.
-AU  - Sridhart
-AU  - S.
-AU  - Haney
-AU  - L.
-AU  - Korn
-AU  - R. L.
-AU  - Gotway
-AU  - M. B.
-AU  - Weiss
-AU  - G. J.
-AU  - Kim
-AU  - S
+AU  - Nasser S
+AU  - Ranade A
+AU  - Sridhart S
+AU  - Haney L
+AU  - Korn R
+AU  - Gotway M
+AU  - Weiss G
+AU  - Kim S
 PY  - 2009
 JO  - (best paper award)
 ER  -
 
 TY  - CONF
 TI  - In-silico conditioning of microRNA to identify potential biomarkers from serum for pancreatic cancer
-AU  - Nasser
-AU  - S.
-AU  - Weiss
-AU  - G. J.
-AU  - Ranade
-AU  - A. R.
-AU  - and Kim
-AU  - S
+AU  - Nasser S
+AU  - Weiss G
+AU  - Ranade A
+AU  - Kim S
 PY  - 2009
 JO  - IEEE GENSIPS 2009, May 17-19, 2009, Minneapolis, MN, USA
 ER  -
 
 TY  - JOUR
 TI  - Adrenocortical carcinoma survival rates correlated to genomic copy number variants
-AU  - Stephan
-AU  - E.A
-AU  - Chung
-AU  - T-H
-AU  - Grant
-AU  - C.S.
-AU  - Kim
-AU  - S. Von Hoff
-AU  - D.D.
-AU  - Trent J.M. and Demeure
-AU  - M.J
+AU  - Stephan EA
+AU  - Chung TH
+AU  - Grant CS
+AU  - Kim S
+AU  - Von Hoff DD
+AU  - Trent JM
+AU  - Demeure MJ
 PY  - 2008
 JO  - Molecular Cancer Therapeutics
 DO  - 10.1158/1535-7163.mct-07-0267
@@ -1481,18 +1329,12 @@ ER  -
 
 TY  - CONF
 TI  - Parallel programming to identify cellular contexts
-AU  - Tembe
-AU  - W.
-AU  - Zhang
-AU  - S.
-AU  - Raghavan
-AU  - S.
-AU  - Lowey
-AU  - J.
-AU  - Kim
-AU  - S.
-AU  - Suh
-AU  - E
+AU  - Tembe W
+AU  - Zhang S
+AU  - Raghavan S
+AU  - Lowey J
+AU  - Kim S
+AU  - Suh E
 PY  - 2008
 JO  - IEEE GENSIPS 2008, Jun 8-10, 2008, Phoenix, AZ, USA
 ER  -
@@ -1509,13 +1351,10 @@ ER  -
 
 TY  - JOUR
 TI  - Comparison of Gene Regulatory Networks via Steady-State Trajectories
-AU  - Brun
-AU  - M.
-AU  - Kim
-AU  - S.
-AU  - Choi
-AU  - W. and Dougherty
-AU  - E.R
+AU  - Brun M
+AU  - Kim S
+AU  - Choi W
+AU  - Dougherty E
 PY  - 2007
 JO  - EURASIP Journal on Bioinformatics and Systems Biology
 DO  - 10.1155/2007/82702
@@ -1532,29 +1371,18 @@ ER  -
 
 TY  - JOUR
 TI  - Germline copy number polymorphisms involving larger than 100 kb are uncommon in normal subjects
-AU  - Liu
-AU  - W.
-AU  - Chang
-AU  - B.
-AU  - Li
-AU  - T.
-AU  - Dimitrov
-AU  - L.
-AU  - Kim
-AU  - S.
-AU  - Kim
-AU  - J.W.
-AU  - Turner
-AU  - A.R.
-AU  - Meyers
-AU  - D.A.
-AU  - Trent
-AU  - J.M.
-AU  - Zheng
-AU  - S.L.
-AU  - Isaacs
-AU  - W.B. and Xu
-AU  - J
+AU  - Liu W
+AU  - Chang B
+AU  - Li T
+AU  - Dimitrov L
+AU  - Kim S
+AU  - Kim JW
+AU  - Turner AR
+AU  - Meyers DA
+AU  - Trent JM
+AU  - Zheng SL
+AU  - Isaacs WB
+AU  - Xu J
 PY  - 2007
 JO  - Prostate
 DO  - 10.1002/pros.20441
@@ -1564,36 +1392,25 @@ ER  -
 
 TY  - JOUR
 TI  - Molecular dissection of hyperdiploid multiple myeloma by gene expression profiling
-AU  - Chng
-AU  - W.J.
-AU  - Kumar
-AU  - S.
-AU  - Wier
-AU  - S.V.
-AU  - Ahmann
-AU  - G.J.
-AU  - Price-Troska
-AU  - T.
-AU  - Henderson
-AU  - K.
-AU  - Chung
-AU  - T.-H.
-AU  - Kim
-AU  - S.
-AU  - Mulligan
-AU  - G.
-AU  - Bryant
-AU  - B.
-AU  - Carpten
-AU  - J.
-AU  - Gertz
-AU  - M.
-AU  - Rajkumar
-AU  - S.V.
-AU  - Lacy
-AU  - M.
-AU  - Dispenzieri
-AU  - A.
+AU  - Chng WJ
+AU  - Kumar S
+AU  - Vanwier S
+AU  - Ahmann G
+AU  - Price-Troska T
+AU  - Henderson K
+AU  - Chung TH
+AU  - Kim S
+AU  - Mulligan G
+AU  - Bryant B
+AU  - Carpten J
+AU  - Gertz M
+AU  - Rajkumar SV
+AU  - Lacy M
+AU  - Dispenzieri A
+AU  - Kyle R
+AU  - Greipp P
+AU  - Bergsagel PL
+AU  - Fonseca R
 PY  - 2007
 JO  - Cancer Research
 DO  - 10.1158/0008-5472.can-06-4046
@@ -1603,15 +1420,11 @@ ER  -
 
 TY  - CONF
 TI  - Learning Context-Specific Gene Regulatory Networks via In-Silico Conditioning
-AU  - Kim
-AU  - S.
-AU  - Sen
-AU  - I.
-AU  - Raghavan
-AU  - S.
-AU  - Dougherty
-AU  - E.R. and Bittner
-AU  - M.L
+AU  - Kim S
+AU  - Roy I
+AU  - Raghavan S
+AU  - Dougherty E
+AU  - Bittner M
 PY  - 2007
 JO  - IEEE GENSIPS 2007, Jun 10-12, 2007, Tuusula, Finland
 ER  -
@@ -1744,19 +1557,13 @@ ER  -
 
 TY  - JOUR
 TI  - Feature selection algorithms to find strong genes
-AU  - Silva
-AU  - P.J.S.
-AU  - Hashimoto
-AU  - R.F.
-AU  - Kim
-AU  - S.
-AU  - Barrera
-AU  - J.
-AU  - Brandao
-AU  - L.O.
-AU  - Suh
-AU  - E. and Dougherty
-AU  - E.R
+AU  - Silva PJ
+AU  - Hashimoto RF
+AU  - Kim S
+AU  - Barrera J
+AU  - Brandao LO
+AU  - Suh E
+AU  - Dougherty E
 PY  - 2005
 JO  - Pattern Recognition Letters
 DO  - 10.1016/j.patrec.2004.11.017
@@ -1765,14 +1572,9 @@ ER  -
 
 TY  - JOUR
 TI  - Lecture Notes in Computer Science [Internet]
-AU  - Singh P
-AU  - Bhimavarapu R
-AU  - Davulcu H
+AU  - Zhang X
 AU  - Baral C
 AU  - Kim S
-AU  - Liu H
-AU  - Bittner M
-AU  - Ramakrishnan I
 PY  - 2005
 ER  -
 
@@ -1798,21 +1600,14 @@ ER  -
 
 TY  - CONF
 TI  - BioLog: A Browser Based Collaboration and Resource Navigation Assistant for BioMedical Researchers
-AU  - Baral
-AU  - C.
-AU  - Singh
-AU  - P.
-AU  - Bhimavarapu
-AU  - R.
-AU  - Davulcu
-AU  - H.
-AU  - Liu
-AU  - H.
-AU  - Kim
-AU  - S.
-AU  - Bittner
-AU  - M. and Ramakrishnan
-AU  - I
+AU  - Singh P
+AU  - Bhimavarapu R
+AU  - Davulcu H
+AU  - Baral C
+AU  - Kim S
+AU  - Liu H
+AU  - Bittner M
+AU  - Ramakrishnan I
 PY  - 2005
 JO  - In Ludascher, B. and Raschid, L. (eds), Data Integration for the Life Sciences (DILS 2005). Springer, San Diego, CA, 19-30
 DO  - 10.1007/11530084_4
@@ -1821,16 +1616,11 @@ ER  -
 
 TY  - CONF
 TI  - Cellular contexts from gene expression profile
-AU  - Kim
-AU  - S
-AU  - Dougherty
-AU  - E.R.
-AU  - Whitmore
-AU  - J.
-AU  - Suh
-AU  - E.
-AU  - and Bittner
-AU  - M
+AU  - Kim S
+AU  - Dougherty E
+AU  - Whitmore J
+AU  - Suh E
+AU  - Bittner M
 PY  - 2005
 JO  - IEEE International Workshop on Genomic Signal Processing and Statistics, New Port, RI, May 22-24, 2005
 ER  -
@@ -1873,17 +1663,12 @@ ER  -
 
 TY  - JOUR
 TI  - Growing genetic regulatory networks from seed genes
-AU  - Hashimoto
-AU  - R.F.
-AU  - Kim
-AU  - S.
-AU  - Shmulevich
-AU  - I.
-AU  - Zhang
-AU  - W.
-AU  - Bittner
-AU  - M.L. and Dougherty
-AU  - E.R
+AU  - Hashimoto RF
+AU  - Kim S
+AU  - Shmulevich I
+AU  - Zhang W
+AU  - Bittner ML
+AU  - Dougherty ER
 PY  - 2004
 JO  - Bioinformatics
 DO  - 10.1093/bioinformatics/bth074
@@ -1908,13 +1693,10 @@ ER  -
 
 TY  - JOUR
 TI  - Corrected small-sample estimation of the Bayes error
-AU  - Brun
-AU  - M.
-AU  - Sabbagh
-AU  - D.L.
-AU  - Kim
-AU  - S. and Dougherty
-AU  - E.R
+AU  - Brun M
+AU  - Sabbagh DL
+AU  - Kim S
+AU  - Dougherty ER
 PY  - 2003
 JO  - Bioinformatics
 DO  - 10.1093/bioinformatics/btg144
@@ -1924,31 +1706,19 @@ ER  -
 
 TY  - JOUR
 TI  - Gene expression profile in multiple sclerosis patients and healthy controls: identifying pathways relevant to disease
-AU  - Bomprezzi
-AU  - R.
-AU  - Ringner
-AU  - M.
-AU  - Kim
-AU  - S.
-AU  - Bittner
-AU  - M.
-AU  - Khan
-AU  - J.
-AU  - Chen
-AU  - Y.
-AU  - Elkahloun
-AU  - A.
-AU  - Yu
-AU  - A.
-AU  - Bielekova
-AU  - B.
-AU  - Meltzer
-AU  - P.
-AU  - Martin
-AU  - R.
-AU  - McFarland
-AU  - H. and Trent
-AU  - J
+AU  - Bomprezzi R
+AU  - Ringnér M
+AU  - Kim S
+AU  - Bittner ML
+AU  - Khan J
+AU  - Chen Y
+AU  - Elkahloun A
+AU  - Yu A
+AU  - Bielekova B
+AU  - Meltzer PS
+AU  - Martin R
+AU  - McFarland HF
+AU  - Trent JM
 PY  - 2003
 JO  - Human Molecular Genetics
 DO  - 10.1093/hmg/ddg221
@@ -1958,27 +1728,17 @@ ER  -
 
 TY  - JOUR
 TI  - Identification of signature genes by microarray for acute myeloid leukemia without maturation and acute promyelocytic leukemia with t(15;17)(q22;q12)(PML/RARalpha)
-AU  - Morikawa
-AU  - J.
-AU  - Li
-AU  - H.
-AU  - Kim
-AU  - S.
-AU  - Nishi
-AU  - K.
-AU  - Ueno
-AU  - S.
-AU  - Suh
-AU  - E.
-AU  - Dougherty
-AU  - E.
-AU  - Shmulevich
-AU  - I.
-AU  - Shiku
-AU  - H.
-AU  - Zhang
-AU  - W. and Kobayashi
-AU  - T
+AU  - Morikawa J
+AU  - Li H
+AU  - Kim S
+AU  - Nishi K
+AU  - Ueno S
+AU  - Suh E
+AU  - Dougherty E
+AU  - Shmulevich I
+AU  - Shiku H
+AU  - Zhang W
+AU  - Kobayashi T
 PY  - 2003
 JO  - Int J Oncol
 AN  - PMID:12888896
@@ -2017,19 +1777,13 @@ ER  -
 
 TY  - JOUR
 TI  - Can Markov chain models mimic biological regulation?
-AU  - Kim
-AU  - S.
-AU  - Li
-AU  - H.
-AU  - Dougherty
-AU  - E.R.
-AU  - Cao
-AU  - L.
-AU  - Chen
-AU  - Y.
-AU  - Bittner
-AU  - M.L. and Suh
-AU  - E.B
+AU  - Kim S
+AU  - Li H
+AU  - Dougherty E
+AU  - Cao N
+AU  - Chen Y
+AU  - Bittner M
+AU  - Suh E
 PY  - 2002
 JO  - Journal of Biological Systems
 DO  - 10.1142/s0218339002000676
@@ -2060,21 +1814,14 @@ ER  -
 
 TY  - JOUR
 TI  - Inference from clustering with application to gene-expression microarrays
-AU  - Dougherty
-AU  - E.R.
-AU  - Barrera
-AU  - J.
-AU  - Brun
-AU  - M.
-AU  - Kim
-AU  - S.
-AU  - Cesar
-AU  - R.M.
-AU  - Chen
-AU  - Y.
-AU  - Bittner
-AU  - M. and Trent
-AU  - J.M
+AU  - Dougherty ER
+AU  - Barrera J
+AU  - Brun M
+AU  - Kim S
+AU  - Cesar RM
+AU  - Chen Y
+AU  - Bittner M
+AU  - Trent JM
 PY  - 2002
 JO  - Journal of Computational Biology
 DO  - 10.1089/10665270252833217
@@ -2084,13 +1831,10 @@ ER  -
 
 TY  - JOUR
 TI  - Probabilistic Boolean Networks: a rule-based uncertainty model for gene regulatory networks
-AU  - Shmulevich
-AU  - I.
-AU  - Dougherty
-AU  - E.R.
-AU  - Kim
-AU  - S. and Zhang
-AU  - W
+AU  - Shmulevich I
+AU  - Dougherty ER
+AU  - Kim S
+AU  - Zhang W
 PY  - 2002
 JO  - Bioinformatics
 DO  - 10.1093/bioinformatics/18.2.261
@@ -2100,17 +1844,12 @@ ER  -
 
 TY  - JOUR
 TI  - Strong feature sets from small samples
-AU  - Kim
-AU  - S.
-AU  - Dougherty
-AU  - E.R.
-AU  - Barrera
-AU  - J.
-AU  - Chen
-AU  - Y.
-AU  - Bittner
-AU  - M.L. and Trent
-AU  - J.M
+AU  - Kim S
+AU  - Dougherty ER
+AU  - Barrera J
+AU  - Chen Y
+AU  - Bittner ML
+AU  - Trent JM
 PY  - 2002
 JO  - Journal of Computational Biology
 DO  - 10.1089/10665270252833226
@@ -2140,15 +1879,11 @@ ER  -
 
 TY  - JOUR
 TI  - Multiresolution Analysis for Optimal Binary Filters
-AU  - Dougherty
-AU  - E.R.
-AU  - Barrera
-AU  - J.
-AU  - Mozelle
-AU  - G.
-AU  - Kim
-AU  - S. and Brun
-AU  - M
+AU  - Dougherty E
+AU  - Barrera J
+AU  - Mozelle G
+AU  - Kim S
+AU  - Brun M
 PY  - 2001
 JO  - Journal of Mathematical Imaging and Vision
 DO  - 10.1023/a:1008311431244
@@ -2245,19 +1980,13 @@ ER  -
 
 TY  - JOUR
 TI  - Multivariate measurement of gene expression relationships
-AU  - Kim
-AU  - S.
-AU  - Dougherty
-AU  - E.R.
-AU  - Bittner
-AU  - M.L.
-AU  - Chen
-AU  - Y.
-AU  - Sivakumar
-AU  - K.L.
-AU  - Meltzer
-AU  - P.S. and Trent
-AU  - J.M
+AU  - Kim S
+AU  - Dougherty ER
+AU  - Chen Y
+AU  - Sivakumar K
+AU  - Meltzer P
+AU  - Trent JM
+AU  - Bittner M
 PY  - 2000
 JO  - Genomics
 DO  - 10.1006/geno.2000.6241
@@ -2280,36 +2009,26 @@ ER  -
 
 TY  - CONF
 TI  - Multiresolution filter design
-AU  - Dougherty
-AU  - E.R.
-AU  - Kim
-AU  - S.
-AU  - Mozelle
-AU  - G.
-AU  - Barrera
-AU  - J. and Brun
-AU  - M
+AU  - Dougherty E
+AU  - Barrera J
+AU  - Mozelle G
+AU  - Kim S
+AU  - Brun M
 PY  - 2000
 JO  - In Dougherty, E.R. (ed), Proceedings of SPIE: Nonlinear Image Processing XI
 ER  -
 
 TY  - JOUR
 TI  - Unsupervised Morphological Granulometric Texture Segmentation of Digital Mammograms
-AU  - Baeg
-AU  - S.
-AU  - Batman
-AU  - S. Dougherty
-AU  - E. R.
-AU  - Kamat
-AU  - V. G.
-AU  - Kehtarnavaz
-AU  - N.
-AU  - Kim
-AU  - S.
-AU  - Popov
-AU  - A.
-AU  - Sivakumar
-AU  - K. and Shah. R
+AU  - Baeg S
+AU  - Batman S
+AU  - Dougherty E
+AU  - Kamat V
+AU  - Kehtarnavaz N
+AU  - Kim S
+AU  - Popov A
+AU  - Sivakumar K
+AU  - Shah R
 PY  - 1999
 JO  - Journal of Electronic Imaging
 DO  - 10.1117/1.482685

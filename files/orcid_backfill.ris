@@ -32,16 +32,14 @@ AU  - Sethuraman M
 AU  - Dong X
 AU  - Kirdar A
 AU  - Speyer G
-AU  - Aaraj YA
+AU  - Al Aaraj Y
 AU  - Watson A
 AU  - Schneider LK
 AU  - Creager MD
 AU  - Lafyatis R
 AU  - Okawa S
 AU  - Kim S
-AU  - Chan SY.
-AU  - Reversal of inflammatory reprogramming by vasodilator agents in pulmonary hypertension
-AU  - ERJ Open Research
+AU  - Chan SY
 PY  - 2025
 JO  - ERJ Open Res
 DO  - 10.1183/23120541.00486-2024
@@ -371,17 +369,12 @@ ER  -
 
 TY  - CONF
 TI  - Context-specific gene regulations in cancer gene expression data
-AU  - Sen
-AU  - I.
-AU  - Verdicchio
-AU  - M.
-AU  - Jung
-AU  - S.
-AU  - Trevino
-AU  - R.
-AU  - Bittner
-AU  - M. and Kim
-AU  - S
+AU  - Sen I
+AU  - Verdicchio MP
+AU  - Jung S
+AU  - Trevino R
+AU  - Bittner M
+AU  - Kim S
 PY  - 2009
 JO  - Jan 5-9, 2009, Big Island, Hawaii, US
 AN  - PMID:19213132
@@ -390,54 +383,36 @@ ER  -
 
 TY  - CONF
 TI  - Identifying miRNA and imaging features associated with metastasis of lung cancer to the brain
-AU  - Nasser
-AU  - S.
-AU  - Ranade
-AU  - A. R.
-AU  - Sridhart
-AU  - S.
-AU  - Haney
-AU  - L.
-AU  - Korn
-AU  - R. L.
-AU  - Gotway
-AU  - M. B.
-AU  - Weiss
-AU  - G. J.
-AU  - Kim
-AU  - S
+AU  - Nasser S
+AU  - Ranade A
+AU  - Sridhart S
+AU  - Haney L
+AU  - Korn R
+AU  - Gotway M
+AU  - Weiss G
+AU  - Kim S
 PY  - 2009
 JO  - (best paper award)
 ER  -
 
 TY  - CONF
 TI  - In-silico conditioning of microRNA to identify potential biomarkers from serum for pancreatic cancer
-AU  - Nasser
-AU  - S.
-AU  - Weiss
-AU  - G. J.
-AU  - Ranade
-AU  - A. R.
-AU  - and Kim
-AU  - S
+AU  - Nasser S
+AU  - Weiss G
+AU  - Ranade A
+AU  - Kim S
 PY  - 2009
 JO  - IEEE GENSIPS 2009, May 17-19, 2009, Minneapolis, MN, USA
 ER  -
 
 TY  - CONF
 TI  - Parallel programming to identify cellular contexts
-AU  - Tembe
-AU  - W.
-AU  - Zhang
-AU  - S.
-AU  - Raghavan
-AU  - S.
-AU  - Lowey
-AU  - J.
-AU  - Kim
-AU  - S.
-AU  - Suh
-AU  - E
+AU  - Tembe W
+AU  - Zhang S
+AU  - Raghavan S
+AU  - Lowey J
+AU  - Kim S
+AU  - Suh E
 PY  - 2008
 JO  - IEEE GENSIPS 2008, Jun 8-10, 2008, Phoenix, AZ, USA
 ER  -
@@ -462,15 +437,11 @@ ER  -
 
 TY  - CONF
 TI  - Learning Context-Specific Gene Regulatory Networks via In-Silico Conditioning
-AU  - Kim
-AU  - S.
-AU  - Sen
-AU  - I.
-AU  - Raghavan
-AU  - S.
-AU  - Dougherty
-AU  - E.R. and Bittner
-AU  - M.L
+AU  - Kim S
+AU  - Roy I
+AU  - Raghavan S
+AU  - Dougherty E
+AU  - Bittner M
 PY  - 2007
 JO  - IEEE GENSIPS 2007, Jun 10-12, 2007, Tuusula, Finland
 ER  -
@@ -559,14 +530,9 @@ ER  -
 
 TY  - JOUR
 TI  - Lecture Notes in Computer Science [Internet]
-AU  - Singh P
-AU  - Bhimavarapu R
-AU  - Davulcu H
+AU  - Zhang X
 AU  - Baral C
 AU  - Kim S
-AU  - Liu H
-AU  - Bittner M
-AU  - Ramakrishnan I
 PY  - 2005
 ER  -
 
@@ -581,16 +547,11 @@ ER  -
 
 TY  - CONF
 TI  - Cellular contexts from gene expression profile
-AU  - Kim
-AU  - S
-AU  - Dougherty
-AU  - E.R.
-AU  - Whitmore
-AU  - J.
-AU  - Suh
-AU  - E.
-AU  - and Bittner
-AU  - M
+AU  - Kim S
+AU  - Dougherty E
+AU  - Whitmore J
+AU  - Suh E
+AU  - Bittner M
 PY  - 2005
 JO  - IEEE International Workshop on Genomic Signal Processing and Statistics, New Port, RI, May 22-24, 2005
 ER  -
@@ -616,27 +577,17 @@ ER  -
 
 TY  - JOUR
 TI  - Identification of signature genes by microarray for acute myeloid leukemia without maturation and acute promyelocytic leukemia with t(15;17)(q22;q12)(PML/RARalpha)
-AU  - Morikawa
-AU  - J.
-AU  - Li
-AU  - H.
-AU  - Kim
-AU  - S.
-AU  - Nishi
-AU  - K.
-AU  - Ueno
-AU  - S.
-AU  - Suh
-AU  - E.
-AU  - Dougherty
-AU  - E.
-AU  - Shmulevich
-AU  - I.
-AU  - Shiku
-AU  - H.
-AU  - Zhang
-AU  - W. and Kobayashi
-AU  - T
+AU  - Morikawa J
+AU  - Li H
+AU  - Kim S
+AU  - Nishi K
+AU  - Ueno S
+AU  - Suh E
+AU  - Dougherty E
+AU  - Shmulevich I
+AU  - Shiku H
+AU  - Zhang W
+AU  - Kobayashi T
 PY  - 2003
 JO  - Int J Oncol
 AN  - PMID:12888896

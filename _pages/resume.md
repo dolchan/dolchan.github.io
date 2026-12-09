@@ -5,35 +5,34 @@ permalink: /resume/
 author_profile: true
 ---
 
-{% include base_path %}
 {% assign p = site.data.profile %}
 {% assign r = site.data.cv.resume %}
 {% assign sr = site.data.sync_report %}
 
-<p class="hub-item-authors"><strong>{{ r.headline }}</strong></p>
+<p class="hub-lead"><strong>{{ r.headline }}</strong></p>
 
 <div class="hub-download-bar" role="navigation" aria-label="Resume actions">
   <a class="hub-btn hub-btn--primary" href="{{ site.baseurl }}/files/Seungchan_Kim_Resume.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download 2-Page Resume (PDF)</a>
-  <a class="hub-btn" href="{{ site.baseurl }}/cv/"><i class="fas fa-scroll" aria-hidden="true"></i> Switch to Full Academic CV</a>
+  <a class="hub-btn" href="{{ site.baseurl }}/cv/"><i class="fas fa-scroll" aria-hidden="true"></i> Full Academic CV</a>
   <a class="hub-btn" href="{{ site.baseurl }}/files/Seungchan_Kim_CV.pdf"><i class="fas fa-download" aria-hidden="true"></i> Full CV PDF</a>
 </div>
 
-<div class="hub-metrics-grid" aria-label="Executive metrics">
-  <div class="hub-metric-card">
-    <div class="hub-metric-value">{{ sr.counts.unified_total }}+</div>
-    <div class="hub-metric-label">Consolidated Works</div>
+<div class="hub-stats-strip" aria-label="Executive metrics">
+  <div class="hub-stat">
+    <div class="hub-stat-value">{{ sr.counts.unified_total }}+</div>
+    <div class="hub-stat-label">Consolidated Works</div>
   </div>
-  <div class="hub-metric-card">
-    <div class="hub-metric-value">{{ p.metrics.citations_total | default: "10,400+" }}</div>
-    <div class="hub-metric-label">Citations (h-index {{ p.metrics.h_index | default: 33 }})</div>
+  <div class="hub-stat">
+    <div class="hub-stat-value">{% if p.metrics.citations_total %}{% assign c_num = p.metrics.citations_total | plus: 0 %}{% if c_num >= 1000 %}{{ c_num | divided_by: 1000 }},{% assign rem = c_num | modulo: 1000 %}{% if rem < 10 %}00{% elsif rem < 100 %}0{% endif %}{{ rem }}{% else %}{{ c_num }}{% endif %}{% else %}10,400+{% endif %}</div>
+    <div class="hub-stat-label">Citations (h-index {{ p.metrics.h_index | default: 33 }})</div>
   </div>
-  <div class="hub-metric-card">
-    <div class="hub-metric-value">{{ p.funding_summary.pvamu_secured_total }} / {{ p.funding_summary.prior_tgen_asu_total }}</div>
-    <div class="hub-metric-label">PVAMU / Prior Funding</div>
+  <div class="hub-stat">
+    <div class="hub-stat-value">{{ p.funding_summary.pvamu_secured_total }} / {{ p.funding_summary.prior_tgen_asu_total }}</div>
+    <div class="hub-stat-label">PVAMU / Prior Funding</div>
   </div>
-  <div class="hub-metric-card">
-    <div class="hub-metric-value">2 Granted / 5 Pending</div>
-    <div class="hub-metric-label">US Patents</div>
+  <div class="hub-stat">
+    <div class="hub-stat-value">2 Granted / 5 Pending</div>
+    <div class="hub-stat-label">US Patents</div>
   </div>
 </div>
 

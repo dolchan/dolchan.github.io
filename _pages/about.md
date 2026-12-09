@@ -8,46 +8,42 @@ redirect_from:
   - /about.html
 ---
 
-{% include base_path %}
 {% assign p = site.data.profile %}
 {% assign sr = site.data.sync_report %}
 {% assign ongoing_grants = site.data.grants | where: "status", "ongoing" %}
 {% assign patents = site.data.publications | where: "category", "patent" %}
 
-<p class="hub-item-authors"><strong>{{ p.role }}</strong> &middot; {{ p.director_title }}<br>
+<p class="hub-lead"><strong>{{ p.role }}</strong> &middot; {{ p.director_title }}<br>
 {{ p.department }}, {{ p.college }}, {{ p.institution }}</p>
 
-<div class="hub-download-bar" role="navigation" aria-label="Quick downloads and profiles">
-  <a class="hub-btn hub-btn--primary" href="{{ site.baseurl }}/files/Seungchan_Kim_CV.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> Full Academic CV (PDF)</a>
-  <a class="hub-btn" href="{{ site.baseurl }}/files/Seungchan_Kim_Resume.pdf"><i class="fas fa-file-lines" aria-hidden="true"></i> 2-Page Resume (PDF)</a>
+<div class="hub-download-bar" role="navigation" aria-label="Curriculum vitae and biosketch downloads">
+  <a class="hub-btn hub-btn--primary" href="{{ site.baseurl }}/files/Seungchan_Kim_CV.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> Curriculum Vitae (PDF)</a>
+  <a class="hub-btn" href="{{ site.baseurl }}/files/Seungchan_Kim_Resume.pdf"><i class="fas fa-file-lines" aria-hidden="true"></i> Executive Resume (PDF)</a>
   <a class="hub-btn" href="{{ site.baseurl }}/biosketch/"><i class="fas fa-id-card" aria-hidden="true"></i> ScienCV &amp; Biosketch</a>
-  <a class="hub-btn" href="{{ p.links.orcid }}" target="_blank" rel="noopener"><i class="ai ai-orcid" aria-hidden="true"></i> ORCID</a>
-  <a class="hub-btn" href="{{ p.links.myncbi }}" target="_blank" rel="noopener"><i class="ai ai-pubmed" aria-hidden="true"></i> MyNCBI</a>
-  <a class="hub-btn" href="{{ p.links.googlescholar }}" target="_blank" rel="noopener"><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar</a>
 </div>
 
-<div class="hub-metrics-grid" aria-label="Academic impact summary">
-  <div class="hub-metric-card">
-    <div class="hub-metric-value">{{ sr.counts.unified_total }}</div>
-    <div class="hub-metric-label"><a href="{{ site.baseurl }}/publications/">Consolidated Works</a></div>
+<div class="hub-stats-strip" aria-label="Academic impact summary">
+  <div class="hub-stat">
+    <div class="hub-stat-value">{{ sr.counts.unified_total }}</div>
+    <div class="hub-stat-label"><a href="{{ site.baseurl }}/publications/">Consolidated Works</a></div>
   </div>
   {% if p.metrics.citations_total %}
-  <div class="hub-metric-card">
-    <div class="hub-metric-value">{{ p.metrics.citations_total }}</div>
-    <div class="hub-metric-label">Google Scholar Citations</div>
+  <div class="hub-stat">
+    <div class="hub-stat-value">{% assign c_num = p.metrics.citations_total | plus: 0 %}{% if c_num >= 1000 %}{{ c_num | divided_by: 1000 }},{% assign rem = c_num | modulo: 1000 %}{% if rem < 10 %}00{% elsif rem < 100 %}0{% endif %}{{ rem }}{% else %}{{ c_num }}{% endif %}</div>
+    <div class="hub-stat-label">Scholar Citations</div>
   </div>
-  <div class="hub-metric-card">
-    <div class="hub-metric-value">{{ p.metrics.h_index }} / {{ p.metrics.i10_index }}</div>
-    <div class="hub-metric-label">h-index / i10-index</div>
+  <div class="hub-stat">
+    <div class="hub-stat-value">{{ p.metrics.h_index }} / {{ p.metrics.i10_index }}</div>
+    <div class="hub-stat-label">h-index / i10-index</div>
   </div>
   {% endif %}
-  <div class="hub-metric-card">
-    <div class="hub-metric-value">{{ p.funding_summary.pvamu_secured_total }}</div>
-    <div class="hub-metric-label"><a href="{{ site.baseurl }}/grants/">PVAMU Funding ({{ ongoing_grants.size }} Active)</a></div>
+  <div class="hub-stat">
+    <div class="hub-stat-value">{{ p.funding_summary.pvamu_secured_total }}</div>
+    <div class="hub-stat-label"><a href="{{ site.baseurl }}/grants/">PVAMU Funding ({{ ongoing_grants.size }} Active)</a></div>
   </div>
-  <div class="hub-metric-card">
-    <div class="hub-metric-value">{{ patents.size }}</div>
-    <div class="hub-metric-label"><a href="{{ site.baseurl }}/publications/?category=patent">Patents &amp; Filings</a></div>
+  <div class="hub-stat">
+    <div class="hub-stat-value">{{ patents.size }}</div>
+    <div class="hub-stat-label"><a href="{{ site.baseurl }}/publications/?category=patent">Patents &amp; Filings</a></div>
   </div>
 </div>
 
